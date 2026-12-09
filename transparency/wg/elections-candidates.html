@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Board Election Candidates, December 2026 | Nobodies Collective</title>
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../style.css">
+    <style>
+        .meeting-page { padding: 8rem 0 4rem; }
+        .back-link { display: inline-block; margin-bottom: 2rem; color: var(--color-primary); text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+        .cand-intro { max-width: 800px; line-height: 1.7; margin-bottom: 1rem; }
+        .cand-intro p { margin: 0 0 1rem; }
+        .cand-section { max-width: 800px; }
+        .cand-section h2 { margin: 2.5rem 0 0.5rem; font-size: 1.4rem; }
+        .cand-section > p { color: var(--color-text-muted); margin: 0 0 1.25rem; }
+        .cand-card { border: 1px solid var(--color-border); border-radius: 10px; padding: 1.25rem 1.5rem; margin-bottom: 1.25rem; background: var(--color-bg-secondary); scroll-margin-top: 6rem; }
+        .cand-card h3 { margin: 0 0 0.2rem; font-size: 1.2rem; }
+        .cand-playa { margin: 0 0 0.4rem; color: var(--color-accent); font-weight: 500; }
+        .cand-roles { margin: 0 0 0.9rem; color: var(--color-text-muted); font-size: 0.9rem; }
+        .cand-link { display: inline-block; margin-bottom: 0.9rem; color: var(--color-primary); font-weight: 600; }
+        .cand-small { margin: 0.4rem 0 0; color: var(--color-text-muted); font-size: 0.9rem; }
+        .cand-small a { color: var(--color-text-muted); }
+        .cand-video { position: relative; width: 100%; padding-top: 56.25%; border-radius: 8px; overflow: hidden; background: #000; }
+        .cand-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+        .ballot { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; max-width: 800px; margin: 2rem 0 1rem; }
+        .ballot-role { border: 1px solid var(--color-border); border-radius: 14px; background: var(--color-bg-alt); padding: 1.25rem 1.25rem 0.75rem; }
+        .ballot-role-head { display: flex; align-items: baseline; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.9rem; padding-bottom: 0.75rem; border-bottom: 2px solid var(--color-accent); }
+        .ballot-role-head h2 { margin: 0; font-size: 1.15rem; }
+        .ballot-seats { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--color-accent); white-space: nowrap; }
+        .ballot-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.5rem; }
+        .ballot-list li { margin: 0; }
+        .ballot-role { padding-bottom: 1.25rem; }
+        .ballot-cand { display: flex; align-items: center; gap: 0.8rem; padding: 0.6rem 0.75rem; border-radius: 10px; background: var(--color-bg); border: 1px solid transparent; text-decoration: none; color: inherit; transition: border-color 0.15s, transform 0.15s; }
+        .ballot-cand:hover { border-color: var(--color-accent); transform: translateX(2px); }
+        .ballot-initials { flex: none; width: 2.4rem; height: 2.4rem; border-radius: 50%; display: grid; place-items: center; background: var(--color-accent); color: #fff; font-weight: 700; font-size: 0.9rem; letter-spacing: 0.02em; }
+        .ballot-who { flex: 1; min-width: 0; }
+        .ballot-name { display: block; font-weight: 600; line-height: 1.3; }
+        .ballot-playa { display: block; font-size: 0.85rem; color: var(--color-text-muted); line-height: 1.3; }
+        .ballot-tags { display: flex; gap: 0.3rem; margin-top: 0.35rem; }
+        .ballot-tag { font-size: 0.7rem; font-weight: 600; padding: 0.15rem 0.45rem; border-radius: 999px; border: 1px solid var(--color-border); color: var(--color-text-muted); background: var(--color-bg-alt); }
+        .ballot-arrow { flex: none; color: var(--color-accent); font-weight: 700; }
+    </style>
+</head>
+<body>
+    <div id="shared-header" data-prefix="../.."></div>
+    <script src="../../header.js"></script>
+    <main>
+        <section class="meeting-page">
+            <div class="container">
+<a class="back-link" href="elections.html">Board Elections December 2026</a>
+<h1>Candidates for the board</h1>
+<div class="cand-intro">
+<p>Three board seats are up for election at the General Assembly on <strong>Wednesday 16 December 2026</strong>: the secretary (one seat) and two vocales (non-executive board members). These are the members who applied, with their written applications and videos as they sent them. Written applications and videos were optional.</p>
+<p>José Carrillo (Pepe) is standing for both roles, so he appears in both lists.</p>
+</div>
+<nav class="ballot" aria-label="Roles and candidates">
+<section class="ballot-role">
+<div class="ballot-role-head"><h2>Secretary</h2><span class="ballot-seats">1 seat</span></div>
+<ul class="ballot-list">
+<li><a class="ballot-cand" href="#secretary-jose-carrillo"><span class="ballot-initials" aria-hidden="true">JC</span><span class="ballot-who"><span class="ballot-name">José Carrillo</span><span class="ballot-playa">Intergalactic (Pepe)</span><span class="ballot-tags"><span class="ballot-tag">PDF</span><span class="ballot-tag">Video</span></span></span><span class="ballot-arrow" aria-hidden="true">&darr;</span></a></li>
+</ul>
+</section>
+<section class="ballot-role">
+<div class="ballot-role-head"><h2>Vocal</h2><span class="ballot-seats">2 seats</span></div>
+<ul class="ballot-list">
+<li><a class="ballot-cand" href="#vocal-yllza-brahimi"><span class="ballot-initials" aria-hidden="true">YB</span><span class="ballot-who"><span class="ballot-name">Yllza Brahimi</span><span class="ballot-playa">Queen of Hearts</span><span class="ballot-tags"><span class="ballot-tag">PDF</span></span></span><span class="ballot-arrow" aria-hidden="true">&darr;</span></a></li>
+<li><a class="ballot-cand" href="#vocal-jose-carrillo"><span class="ballot-initials" aria-hidden="true">JC</span><span class="ballot-who"><span class="ballot-name">José Carrillo</span><span class="ballot-playa">Intergalactic (Pepe)</span><span class="ballot-tags"><span class="ballot-tag">PDF</span><span class="ballot-tag">Video</span></span></span><span class="ballot-arrow" aria-hidden="true">&darr;</span></a></li>
+<li><a class="ballot-cand" href="#vocal-ellen-kendall"><span class="ballot-initials" aria-hidden="true">EK</span><span class="ballot-who"><span class="ballot-name">Ellen Kendall</span><span class="ballot-playa">Dr Plantes</span><span class="ballot-tags"><span class="ballot-tag">PDF</span><span class="ballot-tag">Video</span></span></span><span class="ballot-arrow" aria-hidden="true">&darr;</span></a></li>
+<li><a class="ballot-cand" href="#vocal-cayce-marshall"><span class="ballot-initials" aria-hidden="true">CM</span><span class="ballot-who"><span class="ballot-name">Cayce Marshall</span><span class="ballot-tags"><span class="ballot-tag">PDF</span></span></span><span class="ballot-arrow" aria-hidden="true">&darr;</span></a></li>
+<li><a class="ballot-cand" href="#vocal-toby-walpert"><span class="ballot-initials" aria-hidden="true">TW</span><span class="ballot-who"><span class="ballot-name">Toby Walpert</span><span class="ballot-playa">Cupcake</span><span class="ballot-tags"><span class="ballot-tag">PDF</span></span></span><span class="ballot-arrow" aria-hidden="true">&darr;</span></a></li>
+</ul>
+</section>
+</nav>
+<div class="cand-section">
+<h2 id="secretary">Secretary (one seat)</h2>
+<p>One candidate.</p>
+<article class="cand-card" id="secretary-jose-carrillo">
+<h3>José Carrillo</h3>
+<p class="cand-playa">Intergalactic (Pepe)</p><p class="cand-roles">Standing for: Secretary and Vocal</p>
+<a class="cand-link" href="https://drive.google.com/file/d/1xd0rMlGZmnoprU3NU6K7wIIzsvK4x65R/view" target="_blank" rel="noopener noreferrer">Read the written application (PDF)</a><div class="cand-video"><iframe src="https://drive.google.com/file/d/18DjtMGpEJzCtHVlafd7jRY8Jk6LppUO2/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Video"></iframe></div><p class="cand-small"><a href="https://drive.google.com/file/d/18DjtMGpEJzCtHVlafd7jRY8Jk6LppUO2/view" target="_blank" rel="noopener noreferrer">Open the video in Google Drive</a></p>
+</article>
+</div>
+<div class="cand-section">
+<h2 id="vocal">Vocal (two seats)</h2>
+<p>Five candidates, listed by surname.</p>
+<article class="cand-card" id="vocal-yllza-brahimi">
+<h3>Yllza Brahimi</h3>
+<p class="cand-playa">Queen of Hearts</p><p class="cand-roles">Standing for: Vocal</p>
+<a class="cand-link" href="https://drive.google.com/file/d/1SlaAekP4wpz9f8ZCACbAmi-6ymoIVu-r/view" target="_blank" rel="noopener noreferrer">Read the written application (PDF)</a><p class="cand-small">No video submitted.</p>
+</article>
+<article class="cand-card" id="vocal-jose-carrillo">
+<h3>José Carrillo</h3>
+<p class="cand-playa">Intergalactic (Pepe)</p><p class="cand-roles">Standing for: Secretary and Vocal</p>
+<a class="cand-link" href="https://drive.google.com/file/d/1xd0rMlGZmnoprU3NU6K7wIIzsvK4x65R/view" target="_blank" rel="noopener noreferrer">Read the written application (PDF)</a><div class="cand-video"><iframe src="https://drive.google.com/file/d/18DjtMGpEJzCtHVlafd7jRY8Jk6LppUO2/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Video"></iframe></div><p class="cand-small"><a href="https://drive.google.com/file/d/18DjtMGpEJzCtHVlafd7jRY8Jk6LppUO2/view" target="_blank" rel="noopener noreferrer">Open the video in Google Drive</a></p>
+</article>
+<article class="cand-card" id="vocal-ellen-kendall">
+<h3>Ellen Kendall</h3>
+<p class="cand-playa">Dr Plantes</p><p class="cand-roles">Standing for: Vocal</p>
+<a class="cand-link" href="https://drive.google.com/file/d/1jAnYCoEq3Oc_oWyAOmR19gyNAh0v8VPS/view" target="_blank" rel="noopener noreferrer">Read the written application (PDF)</a><div class="cand-video"><iframe src="https://drive.google.com/file/d/1VkgVGYKp_vxo_yN6_EoBjCezBf0BWXK6/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Video"></iframe></div><p class="cand-small"><a href="https://drive.google.com/file/d/1VkgVGYKp_vxo_yN6_EoBjCezBf0BWXK6/view" target="_blank" rel="noopener noreferrer">Open the video in Google Drive</a></p>
+</article>
+<article class="cand-card" id="vocal-cayce-marshall">
+<h3>Cayce Marshall</h3>
+<p class="cand-roles">Standing for: Vocal</p>
+<a class="cand-link" href="https://drive.google.com/file/d/1jPOlSN6V99yvCzH7yIsG045ibKJWKPAT/view" target="_blank" rel="noopener noreferrer">Read the written application (PDF)</a><p class="cand-small">No video submitted.</p>
+</article>
+<article class="cand-card" id="vocal-toby-walpert">
+<h3>Toby Walpert</h3>
+<p class="cand-playa">Cupcake</p><p class="cand-roles">Standing for: Vocal</p>
+<a class="cand-link" href="https://drive.google.com/file/d/1J6-UXpzYGChlCXaQSuQ0Lcdn8L8m21b2/view" target="_blank" rel="noopener noreferrer">Read the written application (PDF)</a><p class="cand-small">No video submitted.</p>
+</article>
+</div>
+<div class="cand-intro">
+<p>Questions for the candidates or about the election can go in the <a href="https://discord.com/channels/1462886445583962245/1562145328696926320" target="_blank" rel="noopener noreferrer">#elections channel on Discord</a>. How the election works, and what the board does, is on the <a href="elections.html">Board Elections page</a>.</p>
+</div>
+            </div>
+        </section>
+    </main>
+    <div id="shared-footer" data-prefix="../.."></div>
+    <script src="../../footer.js"></script>
+    <script src="../../script.js"></script>
+</body>
+</html>
