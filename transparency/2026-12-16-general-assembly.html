@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+
+    <title>General Assembly - December 16, 2026 | Nobodies Collective</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .meeting-page { padding: 8rem 0 4rem; }
+        .meeting-header { margin-bottom: 2rem; }
+        .meeting-header h1 { margin-bottom: 0.5rem; }
+        .meeting-meta { color: var(--color-text-muted); margin-bottom: 1rem; }
+        .meeting-meta span { margin-right: 1.5rem; }
+        .back-link { display: inline-block; margin-bottom: 2rem; color: var(--color-primary); text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+        .meeting-content { max-width: 800px; }
+        .meeting-content h2 { margin-top: 2.5rem; margin-bottom: 1rem; font-size: 1.5rem; }
+        .meeting-content h3 { margin-top: 2rem; margin-bottom: 0.75rem; font-size: 1.2rem; }
+        .meeting-content p { margin-bottom: 1rem; line-height: 1.7; }
+        .meeting-content ul, .meeting-content ol { margin-bottom: 1rem; padding-left: 1.5rem; }
+        .meeting-content li { margin-bottom: 0.5rem; line-height: 1.6; }
+        .attendees { background: var(--color-bg-secondary); padding: 1rem 1.5rem; border-radius: 8px; margin-bottom: 2rem; }
+        .attendees strong { display: block; margin-bottom: 0.5rem; }
+        .resource-links { background: var(--color-bg-secondary); padding: 1.25rem 1.5rem; border-radius: 8px; margin-bottom: 2rem; }
+        .resource-links h3 { margin: 0 0 0.75rem 0; font-size: 1rem; }
+        .resource-links ul { list-style: none; padding: 0; margin: 0; }
+        .resource-links li { margin-bottom: 0.5rem; }
+        .resource-links a { color: var(--color-accent); font-weight: 500; }
+        .resource-links a:hover { text-decoration: underline; }
+        .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin-bottom: 2rem; border-radius: 8px; }
+        .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 8px; }
+        .action-table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+        .action-table th, .action-table td { text-align: left; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--color-border); }
+        .action-table th { font-weight: 600; }
+        .key-points { background: var(--color-bg-alt); border-left: 4px solid var(--color-accent); border-radius: 0 var(--radius) var(--radius) 0; padding: 1.25rem 1.5rem 0.5rem; margin: 1.5rem 0 2rem; }
+        .key-points h2 { margin-top: 0; font-size: 1.25rem; }
+        .key-points li { margin-bottom: 0.65rem; }
+        .meeting-figure { margin: 1.5rem 0 2rem; }
+        .meeting-figure img { width: 100%; height: auto; display: block; border: 1px solid var(--color-border); border-radius: 8px; }
+        .meeting-figure figcaption { font-size: 0.85rem; color: var(--color-text-muted); margin-top: 0.5rem; font-style: italic; }
+        .lang-toggle { display: flex; justify-content: center; gap: 0.5rem; margin: 0 0 2rem; flex-wrap: wrap; }
+        .lang-toggle button { padding: 0.75rem 1.5rem; font-family: var(--font-body); font-size: 0.875rem; font-weight: 500; border: 1px solid var(--color-border); background: var(--color-bg-alt); color: var(--color-text-muted); border-radius: var(--radius); cursor: pointer; transition: all 0.2s; }
+        .lang-toggle button.active, .lang-toggle button:hover { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+        .lang-content { display: none; }
+        .lang-content.active { display: block; }
+        .lang-note { font-style: italic; color: var(--color-text-muted); margin-bottom: 2rem; padding: 1rem 1.5rem; background: var(--color-bg-alt); border-radius: var(--radius); font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <div id="shared-header" data-prefix=".."></div>
+    <script src="../header.js"></script>
+
+    <main>
+        <section class="meeting-page">
+            <div class="container">
+                <a href="../transparency.html" class="back-link">&larr; Back to Transparency</a>
+
+                <div class="meeting-header">
+                    <h1>General Assembly &mdash; Budget, Voting Regulation and Board Terms</h1>
+                    <div class="meeting-meta">
+                        <span><strong>Date:</strong> Wednesday 16 December 2026, 19:00 CET (~30 min, video call)</span>
+                    </div>
+                </div>
+
+                <!-- ==================== ENGLISH ==================== -->
+
+                <div class="lang-toggle">
+                    <button class="active" data-lang="en">English</button>
+                    <button data-lang="es">Espa&ntilde;ol</button>
+                    <button data-lang="fr">Fran&ccedil;ais</button>
+                    <button data-lang="it">Italiano</button>
+                    <button data-lang="de">Deutsch</button>
+                </div>
+
+                <div class="lang-content active" data-lang="en">
+                    <div class="lang-note">In the event of any discrepancy between this version and the Spanish version, the Spanish version shall prevail.</div>
+
+
+                    <div class="attendees">
+                        <strong>Speakers included</strong>
+                        Daniel T (president), Pablo V (vice-president), Peter D (treasurer), Ellen K, Benoit, Jokin, Pepe C. About 14 people were on the call at one point.
+                        <span style="display:block;margin-top:0.5rem"><b>Chaired by:</b> Daniel T</span>
+                        <span style="display:block;margin-top:0.5rem"><b>Quorum:</b> 97 of the association&rsquo;s 148 asociados voted; the quorum was 74, so quorum was reached.</span>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Full Records</h3>
+                        <ul>
+                            <li><a href="2026-12-16-general-assembly-transcript.html">Full transcript (English only)</a></li>
+                            <li><a href="2026-12-01-board-emergency.html">Board meeting of 1 December 2026, which set this agenda</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>The first of two general assemblies held on the evening of 16 December 2026. Its agenda was the three resolutions the board put forward on 1 December: an internal regulation on voting, the 2027 budget, and a statutes amendment on board members&rsquo; terms. Asociados had been able to vote on Humans ahead of the assembly, and could change their vote until the vote was closed during the assembly itself. The board election was held separately, at the extraordinary general assembly that followed at 20:00 CET.</p>
+
+                        <div class="key-points">
+                            <h2>Key points &mdash; at a glance</h2>
+                            <ul>
+                                <li><strong>All three resolutions passed:</strong> the internal regulation on voting, the 2027 budget, and the statutes amendment on board members&rsquo; terms. The statutes amendment needed 66% and, in Daniel T&rsquo;s words, received &ldquo;substantially more&rdquo;. Vote counts for each resolution were not read out on the call.</li>
+                                <li><strong>Turnout: 97 of 148 asociados voted.</strong> The quorum was 74.</li>
+                                <li><strong>Two-year terms:</strong> as a result of the amendment, the board members elected that evening serve two years instead of one. Pablo V described it as a transitional provision; the longer-term aim is for roughly half of the board to be elected each year, and a further proposal is expected.</li>
+                                <li><strong>The 2027 budget is deliberately basic.</strong> Peter D explained that the association is held to it, and that nearly everything depends on ticket sales.</li>
+                                <li><strong>Ideas for future rule changes were raised but not decided:</strong> holding votes and an election in a single assembly, what happens when a vote does not reach quorum, how many board seats to open next time, and holding the election earlier in the year.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Before the Formal Opening</h2>
+                        <p>While people joined, Peter D reported that the reminder to asociados who had not yet voted had not been switched on; he turned it on the night before, when turnout was in the seventies. Daniel T had also sent a reminder on the association&rsquo;s channels, after which about ten more people voted.</p>
+                        <p><strong>One meeting instead of two.</strong> Peter D suggested that a future rule change should allow a single general assembly to hold an election and other votes together, so that two meetings are not needed. Daniel T agreed that the statutes are unusual on this point. Pablo V noted it as a suggestion.</p>
+                        <p><strong>Seeing who has not voted.</strong> Peter D offered to make it visible who has not yet voted (not how anyone voted), so that people can be reminded. Daniel T supported this as ordinary canvassing. Peter D noted that it could also be misused.</p>
+                        <p><strong>Asociados who do not vote</strong> (Benoit). Benoit asked whether asociados who do not vote in several consecutive elections should stop being asociados, so that quorum does not become a problem. Daniel T: membership lasts two years and lapses unless it is renewed, so people who lose interest drop out of the count. It is not a real problem yet, and only the members, not the board, can change the membership rules. Peter D added that the system records who voted, so the trend can be watched over the next few votes; renewal is currently granted almost automatically on request, and could in future be made conditional on taking part in votes. <strong>Ellen K</strong> noted that the statutes provide for a membership fee, which the association does not charge; the statutes do not set the amount or the timing. <strong>Jokin</strong> noted that lowering the quorum would be another option, which would itself need a vote.</p>
+
+                        <h2>2. Opening and Questions on the Resolutions</h2>
+                        <p>Five minutes after the start, Daniel T formally opened the general assembly. As president he is its default chair, with Pablo V standing in if he is absent. He invited questions on the three resolutions and reminded asociados that they could change their vote until the vote was closed.</p>
+                        <p><strong>The budget</strong> (Ellen K, Peter D). Ellen K asked whether the budget had drawn any questions since the assembly was announced. Neither Daniel T nor Peter D had received any, and Peter D had found none on the forums. He explained that the budget written for the assembly is the simplest and least specific version that fits the association&rsquo;s main aim for next year, which is to run an event, because the association is bound by it and not following it could make the treasurer personally responsible. The whole event depends on how many tickets are sold, and committing money before tickets are sold is difficult, including for teams that would like their budget up front. The association will end the year with less than 100,000 in the bank, which is not enough to run the event, so nearly everything is contingent on ticket sales. After a month of sales the picture will be much clearer.</p>
+                        <p><strong>The treasurer&rsquo;s responsibility</strong> (Ellen K). Ellen K asked whether a future treasurer would be personally responsible if a budget approved by the members turned out to be unworkable, and whether this should be considered as a governance point. Peter D: the budget makes no promises beyond what ticket sales can pay for. Daniel T gave his own understanding, noting that he is not a lawyer: a treasurer who has the budget approved by a general assembly each year and puts financial controls in place to follow it is not personally liable even if things go badly; the risk lies in ignoring an approved budget. If circumstances change, the board can call another general assembly, with 14 days&rsquo; notice, to approve a revised budget. Peter D added that in an emergency the board can decide collectively, in the open and recorded in its minutes, and that spending in line with the association&rsquo;s mission is what ties these decisions together.</p>
+                        <p><strong>Board terms</strong> (Pablo V). Pablo V explained the background to the statutes amendment. Staggered elections were wanted from the start. The amendment passed today is a transitional provision; it will need some tidying up, probably with a further proposal. The aim is a yearly cycle in which roughly half of the board is replaced each year, which brings in new people while keeping a proper handover. Peter D added that a change of the whole board at once carries risks, and also means practical work such as paperwork with the bank.</p>
+
+                        <h2>3. Closing the Vote and the Result</h2>
+                        <p>After a final call for questions, Daniel T asked Peter D to close the vote on this assembly&rsquo;s resolutions only, about twenty minutes into the call. Daniel T then read out the outcome.</p>
+                        <ul>
+                            <li><strong>Internal regulation on voting: passed.</strong></li>
+                            <li><strong>2027 budget: passed.</strong></li>
+                            <li><strong>Statutes amendment on board members&rsquo; terms: passed.</strong> It needed 66%, and received substantially more.</li>
+                        </ul>
+                        <p>Daniel T described all three as passing by a large majority. Peter D confirmed that the board members elected that evening will serve two years instead of one.</p>
+
+                        <h2>4. Board Seats and Quorum</h2>
+                        <p><strong>Adding seats</strong> (Benoit). Benoit asked whether, if more people stand than there are seats, more seats could be added. Daniel T: not in this election. The association&rsquo;s first election offered up to 13 seats (nine vocales and four named roles), and all the candidates were elected. This extraordinary general assembly follows three resignations, so only those seats are open. How many seats to open at the next election can be decided during the year; those elected now, serving two years, would normally not have their seats reopened then. His preference is to keep a board of eight: the board decides collectively and needs a quorum of half plus one, five of eight, and a larger board that does not turn up cannot decide.</p>
+                        <p><strong>If a vote does not reach quorum</strong> (Pablo V). Pablo V asked how close this vote had been to quorum; Peter D: 97 votes against the 74 needed. Pablo V will look at what happens when a vote does not reach quorum and how it can be put again, and suggested that a resubmitted, identical vote might not need a quorum. Peter D noted that the rules already allow a second vote 30 minutes later, but that this would leave a small group, such as the people on this call, deciding for the association; whether to use it would depend on the urgency. Daniel T noted that a general assembly needs 14 days&rsquo; notice, so it cannot handle emergencies: in an emergency the board decides and the general assembly ratifies later. <strong>Pepe C</strong> added that some of what people would like to change is fixed by Spanish law and cannot be changed in the statutes.</p>
+                        <p><strong>Future election rules</strong> (Peter D). Peter D listed ideas for future election rules that were not brought to this assembly because they had not yet been discussed with the community: keeping the board balanced at each election; opening more seats, within reason; and holding the election earlier, around the end of October or early November, so that the board does not change in the middle of ticket sales. The aim today was to start the two-year cycle with the people elected that evening.</p>
+
+                        <h2>5. Close</h2>
+                        <p>Daniel T summarised for those who had just joined that the three resolutions had passed, and declared the general assembly closed. He thanked everyone for joining and voting. The board election followed about half an hour later, at the extraordinary general assembly on a separate link, which Daniel T said he would post on the association&rsquo;s channels.</p>
+
+                        <h2>Decisions</h2>
+                        <ul>
+                            <li><strong>Quorum:</strong> 97 of 148 asociados voted; the quorum was 74.</li>
+                            <li><strong>Approved: the internal regulation on voting.</strong></li>
+                            <li><strong>Approved: the 2027 budget.</strong></li>
+                            <li><strong>Approved: the statutes amendment on board members&rsquo; terms</strong> (66% required). The board members elected on 16 December 2026 serve a two-year term.</li>
+                            <li>No other decisions were taken. The ideas for future rule changes were noted for later discussion.</li>
+                        </ul>
+
+                        <h2>Action Items</h2>
+                        <table class="action-table">
+                            <tr><th>Who</th><th>What</th></tr>
+                            <tr><td>Pablo V</td><td>Collect the suggestions for future rule changes raised at this assembly, and send a follow-up by email on what happens when a vote does not reach quorum</td></tr>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="lang-content" data-lang="es">
+
+                    <div class="attendees">
+                        <strong>Intervinieron, entre otros</strong>
+                        Daniel T (presidente), Pablo V (vicepresidente), Peter D (tesorero), Ellen K, Benoit, Jokin, Pepe C. En un momento dado había unas 14 personas en la llamada.
+                        <span style="display:block;margin-top:0.5rem"><b>Presidió:</b> Daniel T</span>
+                        <span style="display:block;margin-top:0.5rem"><b>Quórum:</b> votaron 97 de los 148 asociados de la asociación; el quórum era de 74, por lo que se alcanzó el quórum.</span>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Registros completos</h3>
+                        <ul>
+                            <li><a href="2026-12-16-general-assembly-transcript.html">Transcripción completa (solo en inglés)</a></li>
+                            <li><a href="2026-12-01-board-emergency.html">Reunión de la junta del 1 de diciembre de 2026, que fijó este orden del día</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>La primera de las dos asambleas generales celebradas por la tarde del 16 de diciembre de 2026. Su orden del día eran las tres resoluciones que la junta presentó el 1 de diciembre: un reglamento de régimen interno sobre las votaciones, el presupuesto de 2027 y una modificación de los estatutos sobre el mandato de los miembros de la junta. Los asociados habían podido votar en Humans antes de la asamblea y podían cambiar su voto hasta que se cerrara la votación durante la propia asamblea. La elección de la junta se celebró por separado, en la asamblea general extraordinaria que tuvo lugar a continuación, a las 20:00 CET.</p>
+
+                        <div class="key-points">
+                            <h2>Puntos clave &mdash; de un vistazo</h2>
+                            <ul>
+                                <li><strong>Las tres resoluciones fueron aprobadas:</strong> el reglamento de régimen interno sobre las votaciones, el presupuesto de 2027 y la modificación de los estatutos sobre el mandato de los miembros de la junta. La modificación de los estatutos necesitaba el 66 % y, en palabras de Daniel T, obtuvo &laquo;sustancialmente más&raquo;. En la llamada no se leyó el recuento de votos de cada resolución.</li>
+                                <li><strong>Participación: votaron 97 de 148 asociados.</strong> El quórum era de 74.</li>
+                                <li><strong>Mandatos de dos años:</strong> como resultado de la modificación, los miembros de la junta elegidos esa tarde ejercen durante dos años en lugar de uno. Pablo V la describió como una disposición transitoria; el objetivo a más largo plazo es que aproximadamente la mitad de la junta se elija cada año, y se espera una nueva propuesta.</li>
+                                <li><strong>El presupuesto de 2027 es deliberadamente básico.</strong> Peter D explicó que la asociación queda sujeta a él y que casi todo depende de la venta de entradas.</li>
+                                <li><strong>Se plantearon, pero no se decidieron, ideas para futuros cambios de normas:</strong> celebrar votaciones y una elección en una sola asamblea, qué ocurre cuando una votación no alcanza el quórum, cuántos puestos de la junta abrir la próxima vez y celebrar la elección antes dentro del año.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Antes de la apertura formal</h2>
+                        <p>Mientras la gente se incorporaba, Peter D informó de que el recordatorio a los asociados que aún no habían votado no estaba activado; lo activó la noche anterior, cuando la participación rondaba los setenta. Daniel T había enviado también un recordatorio por los canales de la asociación, tras el cual votaron unas diez personas más.</p>
+                        <p><strong>Una reunión en lugar de dos.</strong> Peter D sugirió que un futuro cambio de normas permitiera que una sola asamblea general celebre una elección y otras votaciones a la vez, para que no hagan falta dos reuniones. Daniel T coincidió en que los estatutos son poco habituales en este punto. Pablo V lo anotó como sugerencia.</p>
+                        <p><strong>Ver quién no ha votado.</strong> Peter D se ofreció a hacer visible quién aún no ha votado (no cómo ha votado cada uno), para poder recordárselo. Daniel T apoyó la idea como una forma habitual de pedir el voto. Peter D señaló que también podría usarse de forma indebida.</p>
+                        <p><strong>Asociados que no votan</strong> (Benoit). Benoit preguntó si los asociados que no votan en varias elecciones consecutivas deberían dejar de ser asociados, para que el quórum no se convierta en un problema. Daniel T: la condición de miembro dura dos años y caduca si no se renueva, así que quienes pierden el interés dejan de contar. Todavía no es un problema real, y solo los miembros, no la junta, pueden cambiar las normas sobre la condición de miembro. Peter D añadió que el sistema registra quién ha votado, de modo que la tendencia puede vigilarse en las próximas votaciones; actualmente la renovación se concede casi automáticamente a petición, y en el futuro podría condicionarse a participar en las votaciones. <strong>Ellen K</strong> señaló que los estatutos prevén una cuota de miembro, que la asociación no cobra; los estatutos no fijan ni el importe ni el momento. <strong>Jokin</strong> señaló que bajar el quórum sería otra opción, que a su vez requeriría una votación.</p>
+
+                        <h2>2. Apertura y preguntas sobre las resoluciones</h2>
+                        <p>Cinco minutos después del comienzo, Daniel T abrió formalmente la asamblea general. Como presidente, le corresponde presidirla por defecto, y Pablo V lo sustituye si está ausente. Invitó a hacer preguntas sobre las tres resoluciones y recordó a los asociados que podían cambiar su voto hasta que se cerrara la votación.</p>
+                        <p><strong>El presupuesto</strong> (Ellen K, Peter D). Ellen K preguntó si el presupuesto había suscitado alguna pregunta desde que se convocó la asamblea. Ni Daniel T ni Peter D habían recibido ninguna, y Peter D no había encontrado ninguna en los foros. Explicó que el presupuesto redactado para la asamblea es la versión más sencilla y menos específica que encaja con el principal objetivo de la asociación para el próximo año, que es organizar un evento, porque la asociación queda obligada por él y no seguirlo podría hacer responsable personalmente al tesorero. Todo el evento depende de cuántas entradas se vendan, y comprometer dinero antes de vender entradas es difícil, también para los equipos que querrían disponer de su presupuesto por adelantado. La asociación terminará el año con menos de 100.000 en el banco, lo que no basta para organizar el evento, de modo que casi todo depende de la venta de entradas. Después de un mes de ventas el panorama estará mucho más claro.</p>
+                        <p><strong>La responsabilidad del tesorero</strong> (Ellen K). Ellen K preguntó si un futuro tesorero sería personalmente responsable si un presupuesto aprobado por los miembros resultara inviable, y si esto debería considerarse una cuestión de gobernanza. Peter D: el presupuesto no promete nada más allá de lo que puede pagar la venta de entradas. Daniel T expuso su propia interpretación, precisando que no es abogado: un tesorero que hace aprobar el presupuesto por una asamblea general cada año y establece controles financieros para cumplirlo no es personalmente responsable aunque las cosas vayan mal; el riesgo está en ignorar un presupuesto aprobado. Si las circunstancias cambian, la junta puede convocar otra asamblea general, con un preaviso de 14 días, para aprobar un presupuesto revisado. Peter D añadió que en una emergencia la junta puede decidir de forma colectiva, a la vista de todos y haciéndolo constar en sus actas, y que lo que vincula estas decisiones es que el gasto esté en línea con la misión de la asociación.</p>
+                        <p><strong>Mandatos de la junta</strong> (Pablo V). Pablo V explicó los antecedentes de la modificación de los estatutos. Desde el principio se querían elecciones escalonadas. La modificación aprobada hoy es una disposición transitoria; habrá que pulirla, probablemente con una nueva propuesta. El objetivo es un ciclo anual en el que se renueve cada año aproximadamente la mitad de la junta, lo que incorpora gente nueva y mantiene un traspaso adecuado. Peter D añadió que cambiar toda la junta de una vez conlleva riesgos y supone además trabajo práctico, como los trámites con el banco.</p>
+
+                        <h2>3. Cierre de la votación y resultado</h2>
+                        <p>Tras una última ronda de preguntas, Daniel T pidió a Peter D que cerrara la votación solo de las resoluciones de esta asamblea, unos veinte minutos después del comienzo de la llamada. Daniel T leyó a continuación el resultado.</p>
+                        <ul>
+                            <li><strong>Reglamento de régimen interno sobre las votaciones: aprobado.</strong></li>
+                            <li><strong>Presupuesto de 2027: aprobado.</strong></li>
+                            <li><strong>Modificación de los estatutos sobre el mandato de los miembros de la junta: aprobada.</strong> Necesitaba el 66 % y obtuvo sustancialmente más.</li>
+                        </ul>
+                        <p>Daniel T describió las tres como aprobadas por amplia mayoría. Peter D confirmó que los miembros de la junta elegidos esa tarde ejercerán durante dos años en lugar de uno.</p>
+
+                        <h2>4. Puestos de la junta y quórum</h2>
+                        <p><strong>Añadir puestos</strong> (Benoit). Benoit preguntó si, en caso de que se presenten más personas que puestos, podrían añadirse más puestos. Daniel T: en esta elección no. La primera elección de la asociación ofrecía hasta 13 puestos (nueve vocales y cuatro cargos con nombre), y todos los candidatos fueron elegidos. Esta asamblea general extraordinaria sigue a tres dimisiones, por lo que solo están abiertos esos puestos. Cuántos puestos abrir en la próxima elección puede decidirse a lo largo del año; quienes sean elegidos ahora, por dos años, normalmente no verían reabiertos sus puestos entonces. Su preferencia es mantener una junta de ocho: la junta decide de forma colectiva y necesita un quórum de la mitad más uno, cinco de ocho, y una junta más grande que no acuda no puede decidir.</p>
+                        <p><strong>Si una votación no alcanza el quórum</strong> (Pablo V). Pablo V preguntó cuán cerca había estado esta votación del quórum; Peter D: 97 votos frente a los 74 necesarios. Pablo V estudiará qué ocurre cuando una votación no alcanza el quórum y cómo puede volver a plantearse, y sugirió que una votación idéntica presentada de nuevo quizá no necesitara quórum. Peter D señaló que las normas ya permiten una segunda votación 30 minutos después, pero que eso dejaría a un grupo pequeño, como las personas de esta llamada, decidiendo por la asociación; recurrir a ella dependería de la urgencia. Daniel T señaló que una asamblea general requiere un preaviso de 14 días, por lo que no puede ocuparse de emergencias: en una emergencia decide la junta y la asamblea general ratifica después. <strong>Pepe C</strong> añadió que parte de lo que la gente querría cambiar está fijado por la ley española y no puede modificarse en los estatutos.</p>
+                        <p><strong>Futuras normas electorales</strong> (Peter D). Peter D enumeró ideas para futuras normas electorales que no se llevaron a esta asamblea porque aún no se habían hablado con la comunidad: mantener equilibrada la junta en cada elección; abrir más puestos, dentro de lo razonable; y celebrar la elección antes, hacia finales de octubre o principios de noviembre, para que la junta no cambie en mitad de la venta de entradas. El objetivo de hoy era iniciar el ciclo de dos años con las personas elegidas esa tarde.</p>
+
+                        <h2>5. Cierre</h2>
+                        <p>Daniel T resumió, para quienes acababan de incorporarse, que las tres resoluciones habían sido aprobadas y declaró cerrada la asamblea general. Dio las gracias a todos por unirse y votar. La elección de la junta tuvo lugar unos treinta minutos después, en la asamblea general extraordinaria, en un enlace aparte, que Daniel T dijo que publicaría en los canales de la asociación.</p>
+
+                        <h2>Decisiones</h2>
+                        <ul>
+                            <li><strong>Quórum:</strong> votaron 97 de 148 asociados; el quórum era de 74.</li>
+                            <li><strong>Aprobado: el reglamento de régimen interno sobre las votaciones.</strong></li>
+                            <li><strong>Aprobado: el presupuesto de 2027.</strong></li>
+                            <li><strong>Aprobada: la modificación de los estatutos sobre el mandato de los miembros de la junta</strong> (se requería el 66 %). Los miembros de la junta elegidos el 16 de diciembre de 2026 ejercen un mandato de dos años.</li>
+                            <li>No se tomó ninguna otra decisión. Las ideas para futuros cambios de normas quedaron anotadas para un debate posterior.</li>
+                        </ul>
+
+                        <h2>Puntos de acción</h2>
+                        <table class="action-table">
+                            <tr><th>Quién</th><th>Qué</th></tr>
+                            <tr><td>Pablo V</td><td>Recopilar las sugerencias de futuros cambios de normas planteadas en esta asamblea y enviar por correo electrónico un seguimiento sobre qué ocurre cuando una votación no alcanza el quórum</td></tr>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="lang-content" data-lang="fr">
+<div class="lang-note">En cas de divergence entre cette version et la version espagnole, la version espagnole pr&eacute;vaut.</div>
+
+                    <div class="attendees">
+                        <strong>Sont notamment intervenus</strong>
+                        Daniel T (président), Pablo V (vice-président), Peter D (trésorier), Ellen K, Benoit, Jokin, Pepe C. Environ 14 personnes étaient présentes à l&rsquo;appel à un moment donné.
+                        <span style="display:block;margin-top:0.5rem"><b>Présidée par :</b> Daniel T</span>
+                        <span style="display:block;margin-top:0.5rem"><b>Quorum :</b> 97 des 148 asociados de l&rsquo;association ont voté ; le quorum était de 74, il était donc atteint.</span>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Archives complètes</h3>
+                        <ul>
+                            <li><a href="2026-12-16-general-assembly-transcript.html">Transcription complète (en anglais uniquement)</a></li>
+                            <li><a href="2026-12-01-board-emergency.html">Réunion du conseil du 1er décembre 2026, qui a fixé cet ordre du jour</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>La première des deux assemblées générales tenues dans la soirée du 16 décembre 2026. Son ordre du jour portait sur les trois résolutions que le conseil a présentées le 1er décembre : un règlement intérieur sur les votes, le budget 2027 et une modification des statuts concernant les mandats des membres du conseil. Les asociados avaient pu voter sur Humans avant l&rsquo;assemblée et pouvaient modifier leur vote jusqu&rsquo;à la clôture du vote pendant l&rsquo;assemblée elle-même. L&rsquo;élection du conseil a eu lieu séparément, lors de l&rsquo;assemblée générale extraordinaire qui a suivi à 20 h 00 CET.</p>
+
+                        <div class="key-points">
+                            <h2>Points clés &mdash; en un coup d&rsquo;&oelig;il</h2>
+                            <ul>
+                                <li><strong>Les trois résolutions ont été adoptées :</strong> le règlement intérieur sur les votes, le budget 2027 et la modification des statuts concernant les mandats des membres du conseil. La modification des statuts nécessitait 66 % et, selon les mots de Daniel T, a recueilli « nettement plus ». Le décompte des voix pour chaque résolution n&rsquo;a pas été lu pendant l&rsquo;appel.</li>
+                                <li><strong>Participation : 97 des 148 asociados ont voté.</strong> Le quorum était de 74.</li>
+                                <li><strong>Mandats de deux ans :</strong> à la suite de la modification, les membres du conseil élus ce soir-là siègent deux ans au lieu d&rsquo;un. Pablo V l&rsquo;a décrite comme une disposition transitoire ; l&rsquo;objectif à plus long terme est d&rsquo;élire environ la moitié du conseil chaque année, et une nouvelle proposition est attendue.</li>
+                                <li><strong>Le budget 2027 est volontairement basique.</strong> Peter D a expliqué que l&rsquo;association y est tenue et que presque tout dépend de la vente de billets.</li>
+                                <li><strong>Des idées de futures modifications des règles ont été évoquées mais pas décidées :</strong> tenir les votes et une élection lors d&rsquo;une seule assemblée, ce qui se passe lorsqu&rsquo;un vote n&rsquo;atteint pas le quorum, combien de sièges du conseil ouvrir la prochaine fois, et tenir l&rsquo;élection plus tôt dans l&rsquo;année.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Avant l&rsquo;ouverture formelle</h2>
+                        <p>Pendant que les participants se connectaient, Peter D a indiqué que le rappel aux asociados qui n&rsquo;avaient pas encore voté n&rsquo;avait pas été activé ; il l&rsquo;a activé la veille au soir, alors que la participation se situait autour de soixante-dix. Daniel T avait aussi envoyé un rappel sur les canaux de l&rsquo;association, après quoi une dizaine de personnes de plus ont voté.</p>
+                        <p><strong>Une réunion au lieu de deux.</strong> Peter D a suggéré qu&rsquo;une future modification des règles permette à une seule assemblée générale de tenir une élection et d&rsquo;autres votes ensemble, afin de ne pas avoir besoin de deux réunions. Daniel T a convenu que les statuts sont inhabituels sur ce point. Pablo V l&rsquo;a noté comme suggestion.</p>
+                        <p><strong>Voir qui n&rsquo;a pas voté.</strong> Peter D a proposé de rendre visible qui n&rsquo;a pas encore voté (et non comment chacun a voté), afin de pouvoir le leur rappeler. Daniel T a soutenu cette idée comme une façon habituelle de solliciter le vote. Peter D a fait remarquer qu&rsquo;elle pourrait aussi être détournée.</p>
+                        <p><strong>Les asociados qui ne votent pas</strong> (Benoit). Benoit a demandé si les asociados qui ne votent pas à plusieurs élections consécutives devraient cesser d&rsquo;être asociados, afin que le quorum ne devienne pas un problème. Daniel T : la qualité de membre dure deux ans et s&rsquo;éteint si elle n&rsquo;est pas renouvelée, de sorte que les personnes qui se désintéressent sortent du décompte. Ce n&rsquo;est pas encore un vrai problème, et seuls les membres, et non le conseil, peuvent modifier les règles d&rsquo;adhésion. Peter D a ajouté que le système enregistre qui a voté, de sorte que la tendance peut être suivie au cours des prochains votes ; le renouvellement est actuellement accordé presque automatiquement sur demande, et pourrait à l&rsquo;avenir être subordonné à la participation aux votes. <strong>Ellen K</strong> a fait remarquer que les statuts prévoient une cotisation, que l&rsquo;association ne perçoit pas ; les statuts n&rsquo;en fixent ni le montant ni le calendrier. <strong>Jokin</strong> a fait remarquer qu&rsquo;abaisser le quorum serait une autre option, qui nécessiterait elle-même un vote.</p>
+
+                        <h2>2. Ouverture et questions sur les résolutions</h2>
+                        <p>Cinq minutes après le début, Daniel T a officiellement ouvert l&rsquo;assemblée générale. En tant que président, il la préside par défaut, Pablo V le remplaçant en cas d&rsquo;absence. Il a invité à poser des questions sur les trois résolutions et rappelé aux asociados qu&rsquo;ils pouvaient modifier leur vote jusqu&rsquo;à la clôture du vote.</p>
+                        <p><strong>Le budget</strong> (Ellen K, Peter D). Ellen K a demandé si le budget avait suscité des questions depuis l&rsquo;annonce de l&rsquo;assemblée. Ni Daniel T ni Peter D n&rsquo;en avaient reçu, et Peter D n&rsquo;en avait trouvé aucune sur les forums. Il a expliqué que le budget rédigé pour l&rsquo;assemblée est la version la plus simple et la moins détaillée compatible avec l&rsquo;objectif principal de l&rsquo;association pour l&rsquo;année prochaine, qui est d&rsquo;organiser un événement, parce que l&rsquo;association y est liée et que ne pas le suivre pourrait engager la responsabilité personnelle du trésorier. L&rsquo;ensemble de l&rsquo;événement dépend du nombre de billets vendus, et engager de l&rsquo;argent avant la vente des billets est difficile, y compris pour les équipes qui souhaiteraient disposer de leur budget d&rsquo;emblée. L&rsquo;association terminera l&rsquo;année avec moins de 100 000 en banque, ce qui ne suffit pas pour organiser l&rsquo;événement ; presque tout est donc conditionné à la vente de billets. Après un mois de ventes, la situation sera beaucoup plus claire.</p>
+                        <p><strong>La responsabilité du trésorier</strong> (Ellen K). Ellen K a demandé si un futur trésorier serait personnellement responsable si un budget approuvé par les membres se révélait inapplicable, et si cela devrait être envisagé comme une question de gouvernance. Peter D : le budget ne promet rien au-delà de ce que la vente de billets peut financer. Daniel T a donné sa propre compréhension, en précisant qu&rsquo;il n&rsquo;est pas juriste : un trésorier qui fait approuver le budget par une assemblée générale chaque année et met en place des contrôles financiers pour le respecter n&rsquo;est pas personnellement responsable, même si les choses tournent mal ; le risque réside dans le fait d&rsquo;ignorer un budget approuvé. Si les circonstances changent, le conseil peut convoquer une autre assemblée générale, avec un préavis de 14 jours, pour approuver un budget révisé. Peter D a ajouté qu&rsquo;en cas d&rsquo;urgence le conseil peut décider collectivement, au grand jour et en le consignant dans ses procès-verbaux, et que ce qui relie ces décisions, c&rsquo;est que les dépenses soient conformes à la mission de l&rsquo;association.</p>
+                        <p><strong>Mandats du conseil</strong> (Pablo V). Pablo V a expliqué le contexte de la modification des statuts. Des élections échelonnées étaient souhaitées dès le départ. La modification adoptée aujourd&rsquo;hui est une disposition transitoire ; elle nécessitera quelques ajustements, probablement avec une nouvelle proposition. L&rsquo;objectif est un cycle annuel dans lequel environ la moitié du conseil est renouvelée chaque année, ce qui apporte de nouvelles personnes tout en assurant une transmission correcte. Peter D a ajouté que le changement de l&rsquo;ensemble du conseil en une seule fois comporte des risques, et implique aussi un travail pratique, comme les formalités avec la banque.</p>
+
+                        <h2>3. Clôture du vote et résultat</h2>
+                        <p>Après un dernier appel aux questions, Daniel T a demandé à Peter D de clore le vote sur les seules résolutions de cette assemblée, environ vingt minutes après le début de l&rsquo;appel. Daniel T a ensuite lu le résultat.</p>
+                        <ul>
+                            <li><strong>Règlement intérieur sur les votes : adopté.</strong></li>
+                            <li><strong>Budget 2027 : adopté.</strong></li>
+                            <li><strong>Modification des statuts concernant les mandats des membres du conseil : adoptée.</strong> Elle nécessitait 66 % et a recueilli nettement plus.</li>
+                        </ul>
+                        <p>Daniel T a décrit les trois résolutions comme adoptées à une large majorité. Peter D a confirmé que les membres du conseil élus ce soir-là siégeront deux ans au lieu d&rsquo;un.</p>
+
+                        <h2>4. Sièges du conseil et quorum</h2>
+                        <p><strong>Ajouter des sièges</strong> (Benoit). Benoit a demandé si, lorsqu&rsquo;il y a plus de candidats que de sièges, on pourrait ajouter des sièges. Daniel T : pas lors de cette élection. La première élection de l&rsquo;association offrait jusqu&rsquo;à 13 sièges (neuf vocales et quatre fonctions nommées), et tous les candidats ont été élus. Cette assemblée générale extraordinaire fait suite à trois démissions ; seuls ces sièges sont donc ouverts. Le nombre de sièges à ouvrir à la prochaine élection peut être décidé au cours de l&rsquo;année ; les personnes élues maintenant, pour deux ans, ne verraient normalement pas leurs sièges rouverts à ce moment-là. Sa préférence est de garder un conseil de huit : le conseil décide collectivement et a besoin d&rsquo;un quorum de la moitié plus un, soit cinq sur huit, et un conseil plus nombreux qui ne se présente pas ne peut pas décider.</p>
+                        <p><strong>Si un vote n&rsquo;atteint pas le quorum</strong> (Pablo V). Pablo V a demandé à quel point ce vote avait été proche du quorum ; Peter D : 97 votes pour 74 nécessaires. Pablo V examinera ce qui se passe lorsqu&rsquo;un vote n&rsquo;atteint pas le quorum et comment il peut être soumis de nouveau, et a suggéré qu&rsquo;un vote identique soumis une seconde fois pourrait ne pas nécessiter de quorum. Peter D a fait remarquer que les règles permettent déjà un second vote 30 minutes plus tard, mais que cela laisserait un petit groupe, comme les personnes présentes à cet appel, décider pour l&rsquo;association ; y recourir dépendrait de l&rsquo;urgence. Daniel T a fait remarquer qu&rsquo;une assemblée générale exige un préavis de 14 jours et ne peut donc pas traiter les urgences : en cas d&rsquo;urgence, le conseil décide et l&rsquo;assemblée générale ratifie ensuite. <strong>Pepe C</strong> a ajouté qu&rsquo;une partie de ce que les gens aimeraient changer est fixée par le droit espagnol et ne peut pas être modifiée dans les statuts.</p>
+                        <p><strong>Futures règles électorales</strong> (Peter D). Peter D a énuméré des idées de futures règles électorales qui n&rsquo;ont pas été portées à cette assemblée parce qu&rsquo;elles n&rsquo;avaient pas encore été discutées avec la communauté : garder le conseil équilibré à chaque élection ; ouvrir davantage de sièges, dans des limites raisonnables ; et tenir l&rsquo;élection plus tôt, vers fin octobre ou début novembre, afin que le conseil ne change pas en pleine vente de billets. L&rsquo;objectif du jour était de lancer le cycle de deux ans avec les personnes élues ce soir-là.</p>
+
+                        <h2>5. Clôture</h2>
+                        <p>Daniel T a résumé, pour ceux qui venaient de se connecter, que les trois résolutions avaient été adoptées, et a déclaré l&rsquo;assemblée générale close. Il a remercié tout le monde d&rsquo;avoir participé et voté. L&rsquo;élection du conseil a suivi environ une demi-heure plus tard, lors de l&rsquo;assemblée générale extraordinaire, sur un lien distinct que Daniel T a dit qu&rsquo;il publierait sur les canaux de l&rsquo;association.</p>
+
+                        <h2>Décisions</h2>
+                        <ul>
+                            <li><strong>Quorum :</strong> 97 des 148 asociados ont voté ; le quorum était de 74.</li>
+                            <li><strong>Adopté : le règlement intérieur sur les votes.</strong></li>
+                            <li><strong>Adopté : le budget 2027.</strong></li>
+                            <li><strong>Adoptée : la modification des statuts concernant les mandats des membres du conseil</strong> (66 % requis). Les membres du conseil élus le 16 décembre 2026 exercent un mandat de deux ans.</li>
+                            <li>Aucune autre décision n&rsquo;a été prise. Les idées de futures modifications des règles ont été notées pour une discussion ultérieure.</li>
+                        </ul>
+
+                        <h2>Actions à mener</h2>
+                        <table class="action-table">
+                            <tr><th>Qui</th><th>Quoi</th></tr>
+                            <tr><td>Pablo V</td><td>Recueillir les suggestions de futures modifications des règles formulées lors de cette assemblée et envoyer un suivi par courriel sur ce qui se passe lorsqu&rsquo;un vote n&rsquo;atteint pas le quorum</td></tr>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="lang-content" data-lang="it">
+<div class="lang-note">In caso di discrepanze tra questa versione e la versione spagnola, prevarr&agrave; la versione spagnola.</div>
+
+                    <div class="attendees">
+                        <strong>Sono intervenuti, tra gli altri</strong>
+                        Daniel T (presidente), Pablo V (vicepresidente), Peter D (tesoriere), Ellen K, Benoit, Jokin, Pepe C. A un certo punto erano collegate alla chiamata circa 14 persone.
+                        <span style="display:block;margin-top:0.5rem"><b>Presieduta da:</b> Daniel T</span>
+                        <span style="display:block;margin-top:0.5rem"><b>Quorum:</b> hanno votato 97 dei 148 asociados dell&rsquo;associazione; il quorum era di 74, quindi il quorum è stato raggiunto.</span>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Documentazione completa</h3>
+                        <ul>
+                            <li><a href="2026-12-16-general-assembly-transcript.html">Trascrizione completa (solo in inglese)</a></li>
+                            <li><a href="2026-12-01-board-emergency.html">Riunione del consiglio del 1° dicembre 2026, che ha fissato questo ordine del giorno</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>La prima delle due assemblee generali tenute la sera del 16 dicembre 2026. Il suo ordine del giorno comprendeva le tre delibere presentate dal consiglio il 1° dicembre: un regolamento interno sulle votazioni, il bilancio preventivo 2027 e una modifica dello statuto sui mandati dei membri del consiglio. Gli asociados avevano potuto votare su Humans prima dell&rsquo;assemblea e potevano cambiare il proprio voto fino alla chiusura della votazione durante l&rsquo;assemblea stessa. L&rsquo;elezione del consiglio si è svolta separatamente, nell&rsquo;assemblea generale straordinaria che è seguita alle 20:00 CET.</p>
+
+                        <div class="key-points">
+                            <h2>Punti chiave &mdash; in sintesi</h2>
+                            <ul>
+                                <li><strong>Tutte e tre le delibere sono state approvate:</strong> il regolamento interno sulle votazioni, il bilancio preventivo 2027 e la modifica dello statuto sui mandati dei membri del consiglio. La modifica dello statuto richiedeva il 66% e, nelle parole di Daniel T, ha ottenuto &ldquo;sensibilmente di più&rdquo;. Il conteggio dei voti per ciascuna delibera non è stato letto durante la chiamata.</li>
+                                <li><strong>Affluenza: hanno votato 97 asociados su 148.</strong> Il quorum era di 74.</li>
+                                <li><strong>Mandati di due anni:</strong> in seguito alla modifica, i membri del consiglio eletti quella sera restano in carica due anni anziché uno. Pablo V l&rsquo;ha descritta come una disposizione transitoria; l&rsquo;obiettivo a più lungo termine è che circa la metà del consiglio venga eletta ogni anno, ed è attesa un&rsquo;ulteriore proposta.</li>
+                                <li><strong>Il bilancio preventivo 2027 è volutamente essenziale.</strong> Peter D ha spiegato che l&rsquo;associazione vi è vincolata e che quasi tutto dipende dalla vendita dei biglietti.</li>
+                                <li><strong>Sono state sollevate, ma non decise, idee per future modifiche delle regole:</strong> tenere le votazioni e un&rsquo;elezione in un&rsquo;unica assemblea, cosa accade quando una votazione non raggiunge il quorum, quanti seggi del consiglio aprire la prossima volta e tenere l&rsquo;elezione prima nel corso dell&rsquo;anno.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Prima dell&rsquo;apertura formale</h2>
+                        <p>Mentre le persone si collegavano, Peter D ha riferito che il promemoria agli asociados che non avevano ancora votato non era stato attivato; lo ha attivato la sera prima, quando l&rsquo;affluenza era sulle settanta unità. Daniel T aveva inviato anche un promemoria sui canali dell&rsquo;associazione, dopo il quale hanno votato circa dieci persone in più.</p>
+                        <p><strong>Una riunione invece di due.</strong> Peter D ha suggerito che una futura modifica delle regole consenta a un&rsquo;unica assemblea generale di tenere insieme un&rsquo;elezione e altre votazioni, così da non avere bisogno di due riunioni. Daniel T ha convenuto che lo statuto è insolito su questo punto. Pablo V lo ha annotato come suggerimento.</p>
+                        <p><strong>Vedere chi non ha votato.</strong> Peter D si è offerto di rendere visibile chi non ha ancora votato (non come ha votato ciascuno), in modo da poterlo sollecitare. Daniel T ha sostenuto l&rsquo;idea come una normale sollecitazione al voto. Peter D ha osservato che potrebbe anche essere usata in modo improprio.</p>
+                        <p><strong>Asociados che non votano</strong> (Benoit). Benoit ha chiesto se gli asociados che non votano in diverse elezioni consecutive debbano cessare di essere asociados, in modo che il quorum non diventi un problema. Daniel T: la qualità di membro dura due anni e decade se non viene rinnovata, per cui chi perde interesse esce dal conteggio. Non è ancora un vero problema, e solo i membri, non il consiglio, possono modificare le regole sull&rsquo;appartenenza. Peter D ha aggiunto che il sistema registra chi ha votato, per cui l&rsquo;andamento può essere osservato nelle prossime votazioni; il rinnovo viene attualmente concesso quasi automaticamente su richiesta, e in futuro potrebbe essere subordinato alla partecipazione alle votazioni. <strong>Ellen K</strong> ha osservato che lo statuto prevede una quota associativa, che l&rsquo;associazione non richiede; lo statuto non ne stabilisce né l&rsquo;importo né i tempi. <strong>Jokin</strong> ha osservato che abbassare il quorum sarebbe un&rsquo;altra opzione, che richiederebbe a sua volta una votazione.</p>
+
+                        <h2>2. Apertura e domande sulle delibere</h2>
+                        <p>Cinque minuti dopo l&rsquo;inizio, Daniel T ha aperto formalmente l&rsquo;assemblea generale. In quanto presidente, la presiede di default, e Pablo V lo sostituisce se è assente. Ha invitato a porre domande sulle tre delibere e ha ricordato agli asociados che potevano cambiare il proprio voto fino alla chiusura della votazione.</p>
+                        <p><strong>Il bilancio preventivo</strong> (Ellen K, Peter D). Ellen K ha chiesto se il bilancio preventivo avesse suscitato domande da quando l&rsquo;assemblea era stata annunciata. Né Daniel T né Peter D ne avevano ricevute, e Peter D non ne aveva trovate sui forum. Ha spiegato che il bilancio preventivo redatto per l&rsquo;assemblea è la versione più semplice e meno dettagliata compatibile con l&rsquo;obiettivo principale dell&rsquo;associazione per il prossimo anno, che è organizzare un evento, perché l&rsquo;associazione ne è vincolata e il mancato rispetto potrebbe rendere il tesoriere personalmente responsabile. L&rsquo;intero evento dipende da quanti biglietti vengono venduti, e impegnare denaro prima della vendita dei biglietti è difficile, anche per i team che vorrebbero avere subito il proprio budget. L&rsquo;associazione chiuderà l&rsquo;anno con meno di 100.000 in banca, il che non basta per realizzare l&rsquo;evento, per cui quasi tutto è subordinato alla vendita dei biglietti. Dopo un mese di vendite il quadro sarà molto più chiaro.</p>
+                        <p><strong>La responsabilità del tesoriere</strong> (Ellen K). Ellen K ha chiesto se un futuro tesoriere sarebbe personalmente responsabile qualora un bilancio preventivo approvato dai membri si rivelasse inattuabile, e se la questione debba essere considerata un punto di governance. Peter D: il bilancio preventivo non promette nulla oltre ciò che la vendita dei biglietti può pagare. Daniel T ha esposto la propria interpretazione, precisando di non essere un avvocato: un tesoriere che ogni anno fa approvare il bilancio preventivo da un&rsquo;assemblea generale e mette in atto controlli finanziari per rispettarlo non è personalmente responsabile anche se le cose vanno male; il rischio sta nell&rsquo;ignorare un bilancio approvato. Se le circostanze cambiano, il consiglio può convocare un&rsquo;altra assemblea generale, con 14 giorni di preavviso, per approvare un bilancio rivisto. Peter D ha aggiunto che in un&rsquo;emergenza il consiglio può decidere collegialmente, alla luce del sole e facendolo risultare nei propri verbali, e che ciò che lega queste decisioni è che la spesa sia in linea con la missione dell&rsquo;associazione.</p>
+                        <p><strong>Mandati del consiglio</strong> (Pablo V). Pablo V ha spiegato il contesto della modifica dello statuto. Fin dall&rsquo;inizio si volevano elezioni scaglionate. La modifica approvata oggi è una disposizione transitoria; avrà bisogno di qualche rifinitura, probabilmente con un&rsquo;ulteriore proposta. L&rsquo;obiettivo è un ciclo annuale in cui circa la metà del consiglio viene sostituita ogni anno, il che porta persone nuove mantenendo un passaggio di consegne adeguato. Peter D ha aggiunto che cambiare l&rsquo;intero consiglio in una volta comporta rischi, e implica anche un lavoro pratico, come le pratiche con la banca.</p>
+
+                        <h2>3. Chiusura della votazione e risultato</h2>
+                        <p>Dopo un ultimo invito a porre domande, Daniel T ha chiesto a Peter D di chiudere la votazione sulle sole delibere di questa assemblea, circa venti minuti dopo l&rsquo;inizio della chiamata. Daniel T ha poi letto l&rsquo;esito.</p>
+                        <ul>
+                            <li><strong>Regolamento interno sulle votazioni: approvato.</strong></li>
+                            <li><strong>Bilancio preventivo 2027: approvato.</strong></li>
+                            <li><strong>Modifica dello statuto sui mandati dei membri del consiglio: approvata.</strong> Richiedeva il 66% e ha ottenuto sensibilmente di più.</li>
+                        </ul>
+                        <p>Daniel T ha descritto tutte e tre le delibere come approvate a larga maggioranza. Peter D ha confermato che i membri del consiglio eletti quella sera resteranno in carica due anni anziché uno.</p>
+
+                        <h2>4. Seggi del consiglio e quorum</h2>
+                        <p><strong>Aggiungere seggi</strong> (Benoit). Benoit ha chiesto se, qualora si candidino più persone dei seggi disponibili, si possano aggiungere seggi. Daniel T: non in questa elezione. La prima elezione dell&rsquo;associazione offriva fino a 13 seggi (nove vocales e quattro ruoli con nome), e tutti i candidati sono stati eletti. Questa assemblea generale straordinaria segue tre dimissioni, perciò sono aperti solo quei seggi. Quanti seggi aprire alla prossima elezione può essere deciso nel corso dell&rsquo;anno; chi è eletto ora, con un mandato di due anni, normalmente non vedrebbe riaperti i propri seggi in quell&rsquo;occasione. La sua preferenza è mantenere un consiglio di otto: il consiglio decide collegialmente e ha bisogno di un quorum della metà più uno, cinque su otto, e un consiglio più numeroso che non si presenta non può decidere.</p>
+                        <p><strong>Se una votazione non raggiunge il quorum</strong> (Pablo V). Pablo V ha chiesto quanto questa votazione fosse stata vicina al quorum; Peter D: 97 voti contro i 74 necessari. Pablo V esaminerà che cosa accade quando una votazione non raggiunge il quorum e come può essere riproposta, e ha suggerito che una votazione identica ripresentata potrebbe non richiedere un quorum. Peter D ha osservato che le regole consentono già una seconda votazione 30 minuti dopo, ma che ciò lascerebbe a un piccolo gruppo, come le persone presenti a questa chiamata, la decisione per conto dell&rsquo;associazione; se ricorrervi dipenderebbe dall&rsquo;urgenza. Daniel T ha osservato che un&rsquo;assemblea generale richiede 14 giorni di preavviso, quindi non può gestire le emergenze: in un&rsquo;emergenza decide il consiglio e l&rsquo;assemblea generale ratifica in seguito. <strong>Pepe C</strong> ha aggiunto che parte di ciò che le persone vorrebbero cambiare è fissata dalla legge spagnola e non può essere modificata nello statuto.</p>
+                        <p><strong>Future regole elettorali</strong> (Peter D). Peter D ha elencato idee per future regole elettorali che non sono state portate a questa assemblea perché non erano ancora state discusse con la comunità: mantenere il consiglio equilibrato a ogni elezione; aprire più seggi, entro limiti ragionevoli; e tenere l&rsquo;elezione prima, intorno a fine ottobre o inizio novembre, in modo che il consiglio non cambi nel mezzo della vendita dei biglietti. L&rsquo;obiettivo di oggi era avviare il ciclo di due anni con le persone elette quella sera.</p>
+
+                        <h2>5. Chiusura</h2>
+                        <p>Daniel T ha riassunto, per chi si era appena collegato, che le tre delibere erano state approvate, e ha dichiarato chiusa l&rsquo;assemblea generale. Ha ringraziato tutti per aver partecipato e votato. L&rsquo;elezione del consiglio è seguita circa mezz&rsquo;ora dopo, nell&rsquo;assemblea generale straordinaria, su un link separato che Daniel T ha detto che avrebbe pubblicato sui canali dell&rsquo;associazione.</p>
+
+                        <h2>Decisioni</h2>
+                        <ul>
+                            <li><strong>Quorum:</strong> hanno votato 97 dei 148 asociados; il quorum era di 74.</li>
+                            <li><strong>Approvato: il regolamento interno sulle votazioni.</strong></li>
+                            <li><strong>Approvato: il bilancio preventivo 2027.</strong></li>
+                            <li><strong>Approvata: la modifica dello statuto sui mandati dei membri del consiglio</strong> (richiesto il 66%). I membri del consiglio eletti il 16 dicembre 2026 restano in carica per un mandato di due anni.</li>
+                            <li>Non sono state prese altre decisioni. Le idee per future modifiche delle regole sono state annotate per una discussione successiva.</li>
+                        </ul>
+
+                        <h2>Azioni da svolgere</h2>
+                        <table class="action-table">
+                            <tr><th>Chi</th><th>Che cosa</th></tr>
+                            <tr><td>Pablo V</td><td>Raccogliere i suggerimenti per future modifiche delle regole emersi in questa assemblea e inviare via email un follow-up su che cosa accade quando una votazione non raggiunge il quorum</td></tr>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="lang-content" data-lang="de">
+<div class="lang-note">Bei Diskrepanzen zwischen dieser Version und der spanischen Version hat die spanische Version Vorrang.</div>
+
+                    <div class="attendees">
+                        <strong>Unter anderem sprachen</strong>
+                        Daniel T (Präsident), Pablo V (Vizepräsident), Peter D (Schatzmeister), Ellen K, Benoit, Jokin, Pepe C. Zeitweise waren etwa 14 Personen im Call.
+                        <span style="display:block;margin-top:0.5rem"><b>Leitung:</b> Daniel T</span>
+                        <span style="display:block;margin-top:0.5rem"><b>Quorum:</b> 97 der 148 asociados des Vereins haben abgestimmt; das Quorum lag bei 74, es wurde also erreicht.</span>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Vollständige Unterlagen</h3>
+                        <ul>
+                            <li><a href="2026-12-16-general-assembly-transcript.html">Vollständiges Transkript (nur auf Englisch)</a></li>
+                            <li><a href="2026-12-01-board-emergency.html">Vorstandssitzung vom 1. Dezember 2026, in der diese Tagesordnung festgelegt wurde</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>Die erste von zwei Generalversammlungen, die am Abend des 16. Dezember 2026 stattfanden. Ihre Tagesordnung bestand aus den drei Beschlussvorlagen, die der Vorstand am 1. Dezember eingebracht hatte: eine Geschäftsordnung zu Abstimmungen, der Haushalt 2027 und eine Satzungsänderung zu den Amtszeiten der Vorstandsmitglieder. Die asociados hatten vor der Versammlung auf Humans abstimmen können und konnten ihre Stimme ändern, bis die Abstimmung während der Versammlung selbst geschlossen wurde. Die Vorstandswahl fand getrennt statt, in der außerordentlichen Generalversammlung, die um 20:00 Uhr CET folgte.</p>
+
+                        <div class="key-points">
+                            <h2>Kernpunkte &mdash; auf einen Blick</h2>
+                            <ul>
+                                <li><strong>Alle drei Beschlussvorlagen wurden angenommen:</strong> die Geschäftsordnung zu Abstimmungen, der Haushalt 2027 und die Satzungsänderung zu den Amtszeiten der Vorstandsmitglieder. Die Satzungsänderung benötigte 66 % und erhielt nach Daniel Ts Worten &bdquo;deutlich mehr&ldquo;. Die Stimmenzahlen für die einzelnen Beschlussvorlagen wurden im Call nicht verlesen.</li>
+                                <li><strong>Beteiligung: 97 von 148 asociados haben abgestimmt.</strong> Das Quorum lag bei 74.</li>
+                                <li><strong>Zweijährige Amtszeiten:</strong> infolge der Änderung amtieren die an jenem Abend gewählten Vorstandsmitglieder zwei Jahre statt eines. Pablo V beschrieb sie als Übergangsbestimmung; das längerfristige Ziel ist, dass jedes Jahr etwa die Hälfte des Vorstands gewählt wird, und ein weiterer Vorschlag wird erwartet.</li>
+                                <li><strong>Der Haushalt 2027 ist bewusst einfach gehalten.</strong> Peter D erklärte, dass der Verein daran gebunden ist und dass fast alles vom Ticketverkauf abhängt.</li>
+                                <li><strong>Ideen für künftige Regeländerungen wurden angesprochen, aber nicht beschlossen:</strong> Abstimmungen und eine Wahl in einer einzigen Versammlung abzuhalten, was geschieht, wenn eine Abstimmung das Quorum nicht erreicht, wie viele Vorstandssitze beim nächsten Mal geöffnet werden und die Wahl früher im Jahr abzuhalten.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Vor der formellen Eröffnung</h2>
+                        <p>Während sich die Leute einwählten, berichtete Peter D, dass die Erinnerung an die asociados, die noch nicht abgestimmt hatten, nicht eingeschaltet gewesen war; er schaltete sie am Vorabend ein, als die Beteiligung bei etwa siebzig lag. Daniel T hatte außerdem eine Erinnerung über die Kanäle des Vereins verschickt, nach der etwa zehn weitere Personen abstimmten.</p>
+                        <p><strong>Eine Versammlung statt zwei.</strong> Peter D schlug vor, dass eine künftige Regeländerung es einer einzigen Generalversammlung ermöglichen soll, eine Wahl und andere Abstimmungen zusammen abzuhalten, damit nicht zwei Sitzungen nötig sind. Daniel T stimmte zu, dass die Satzung in diesem Punkt ungewöhnlich ist. Pablo V hielt es als Vorschlag fest.</p>
+                        <p><strong>Sehen, wer nicht abgestimmt hat.</strong> Peter D bot an, sichtbar zu machen, wer noch nicht abgestimmt hat (nicht, wie jemand abgestimmt hat), damit die Leute erinnert werden können. Daniel T unterstützte dies als übliche Stimmenwerbung. Peter D wies darauf hin, dass es auch missbraucht werden könnte.</p>
+                        <p><strong>Asociados, die nicht abstimmen</strong> (Benoit). Benoit fragte, ob asociados, die bei mehreren aufeinanderfolgenden Wahlen nicht abstimmen, aufhören sollten, asociados zu sein, damit das Quorum kein Problem wird. Daniel T: Die Mitgliedschaft gilt zwei Jahre und erlischt, wenn sie nicht erneuert wird, sodass Leute, die das Interesse verlieren, aus der Zählung herausfallen. Es ist noch kein echtes Problem, und nur die Mitglieder, nicht der Vorstand, können die Regeln zur Mitgliedschaft ändern. Peter D ergänzte, dass das System erfasst, wer abgestimmt hat, sodass die Entwicklung bei den nächsten Abstimmungen beobachtet werden kann; die Erneuerung wird derzeit auf Antrag fast automatisch gewährt und könnte künftig an die Teilnahme an Abstimmungen geknüpft werden. <strong>Ellen K</strong> merkte an, dass die Satzung einen Mitgliedsbeitrag vorsieht, den der Verein nicht erhebt; die Satzung legt weder die Höhe noch den Zeitpunkt fest. <strong>Jokin</strong> merkte an, dass eine Senkung des Quorums eine weitere Option wäre, die ihrerseits eine Abstimmung erfordern würde.</p>
+
+                        <h2>2. Eröffnung und Fragen zu den Beschlussvorlagen</h2>
+                        <p>Fünf Minuten nach Beginn eröffnete Daniel T die Generalversammlung formell. Als Präsident leitet er sie standardmäßig, wobei Pablo V einspringt, wenn er abwesend ist. Er lud zu Fragen zu den drei Beschlussvorlagen ein und erinnerte die asociados daran, dass sie ihre Stimme ändern konnten, bis die Abstimmung geschlossen wurde.</p>
+                        <p><strong>Der Haushalt</strong> (Ellen K, Peter D). Ellen K fragte, ob der Haushalt seit der Ankündigung der Versammlung Fragen aufgeworfen habe. Weder Daniel T noch Peter D hatten welche erhalten, und Peter D hatte in den Foren keine gefunden. Er erklärte, dass der für die Versammlung erstellte Haushalt die einfachste und am wenigsten detaillierte Fassung ist, die zum Hauptziel des Vereins für das nächste Jahr passt, nämlich eine Veranstaltung durchzuführen, weil der Verein daran gebunden ist und ein Abweichen davon den Schatzmeister persönlich haftbar machen könnte. Die gesamte Veranstaltung hängt davon ab, wie viele Tickets verkauft werden, und Geld vor dem Ticketverkauf zu binden ist schwierig, auch für Teams, die ihr Budget gern gleich zu Beginn hätten. Der Verein wird das Jahr mit weniger als 100.000 auf dem Konto abschließen, was nicht ausreicht, um die Veranstaltung durchzuführen; fast alles hängt also vom Ticketverkauf ab. Nach einem Monat Verkauf wird das Bild deutlich klarer sein.</p>
+                        <p><strong>Die Verantwortung des Schatzmeisters</strong> (Ellen K). Ellen K fragte, ob ein künftiger Schatzmeister persönlich verantwortlich wäre, wenn sich ein von den Mitgliedern genehmigter Haushalt als nicht umsetzbar erwiese, und ob dies als Frage der Governance betrachtet werden sollte. Peter D: Der Haushalt macht keine Versprechen über das hinaus, was der Ticketverkauf finanzieren kann. Daniel T gab sein eigenes Verständnis wieder und merkte an, dass er kein Jurist ist: Ein Schatzmeister, der den Haushalt jedes Jahr von einer Generalversammlung genehmigen lässt und Finanzkontrollen einrichtet, um ihn einzuhalten, haftet nicht persönlich, selbst wenn es schlecht läuft; das Risiko liegt darin, einen genehmigten Haushalt zu ignorieren. Wenn sich die Umstände ändern, kann der Vorstand eine weitere Generalversammlung mit 14 Tagen Frist einberufen, um einen überarbeiteten Haushalt zu genehmigen. Peter D ergänzte, dass der Vorstand in einem Notfall gemeinsam entscheiden kann, offen und in seinen Protokollen festgehalten, und dass Ausgaben im Einklang mit dem Auftrag des Vereins das sind, was diese Entscheidungen verbindet.</p>
+                        <p><strong>Amtszeiten des Vorstands</strong> (Pablo V). Pablo V erläuterte den Hintergrund der Satzungsänderung. Gestaffelte Wahlen waren von Anfang an gewünscht. Die heute beschlossene Änderung ist eine Übergangsbestimmung; sie wird noch etwas Feinschliff brauchen, wahrscheinlich mit einem weiteren Vorschlag. Ziel ist ein jährlicher Zyklus, in dem jedes Jahr etwa die Hälfte des Vorstands ersetzt wird, was neue Leute hereinbringt und zugleich eine ordentliche Übergabe sichert. Peter D ergänzte, dass ein Wechsel des gesamten Vorstands auf einmal Risiken birgt und auch praktische Arbeit bedeutet, etwa Formalitäten mit der Bank.</p>
+
+                        <h2>3. Schließung der Abstimmung und Ergebnis</h2>
+                        <p>Nach einer letzten Aufforderung zu Fragen bat Daniel T Peter D, die Abstimmung nur über die Beschlussvorlagen dieser Versammlung zu schließen, etwa zwanzig Minuten nach Beginn des Calls. Daniel T verlas anschließend das Ergebnis.</p>
+                        <ul>
+                            <li><strong>Geschäftsordnung zu Abstimmungen: angenommen.</strong></li>
+                            <li><strong>Haushalt 2027: angenommen.</strong></li>
+                            <li><strong>Satzungsänderung zu den Amtszeiten der Vorstandsmitglieder: angenommen.</strong> Sie benötigte 66 % und erhielt deutlich mehr.</li>
+                        </ul>
+                        <p>Daniel T beschrieb alle drei als mit großer Mehrheit angenommen. Peter D bestätigte, dass die an jenem Abend gewählten Vorstandsmitglieder zwei Jahre statt eines amtieren werden.</p>
+
+                        <h2>4. Vorstandssitze und Quorum</h2>
+                        <p><strong>Sitze hinzufügen</strong> (Benoit). Benoit fragte, ob, wenn sich mehr Personen bewerben als Sitze vorhanden sind, weitere Sitze hinzugefügt werden könnten. Daniel T: nicht bei dieser Wahl. Die erste Wahl des Vereins bot bis zu 13 Sitze (neun vocales und vier benannte Ämter), und alle Kandidierenden wurden gewählt. Diese außerordentliche Generalversammlung folgt auf drei Rücktritte, daher sind nur diese Sitze offen. Wie viele Sitze bei der nächsten Wahl geöffnet werden, kann im Laufe des Jahres entschieden werden; die jetzt Gewählten, die zwei Jahre amtieren, würden ihre Sitze dann normalerweise nicht neu zur Wahl stellen müssen. Seine Präferenz ist, einen Vorstand von acht beizubehalten: Der Vorstand entscheidet gemeinsam und braucht ein Quorum von der Hälfte plus eins, also fünf von acht, und ein größerer Vorstand, der nicht erscheint, kann nicht entscheiden.</p>
+                        <p><strong>Wenn eine Abstimmung das Quorum nicht erreicht</strong> (Pablo V). Pablo V fragte, wie nah diese Abstimmung am Quorum gewesen sei; Peter D: 97 Stimmen bei 74 benötigten. Pablo V wird sich ansehen, was geschieht, wenn eine Abstimmung das Quorum nicht erreicht und wie sie erneut angesetzt werden kann, und regte an, dass eine erneut eingebrachte, identische Abstimmung möglicherweise kein Quorum benötigt. Peter D wies darauf hin, dass die Regeln bereits eine zweite Abstimmung 30 Minuten später erlauben, dass dies aber eine kleine Gruppe, etwa die Leute in diesem Call, für den Verein entscheiden ließe; ob man davon Gebrauch macht, hinge von der Dringlichkeit ab. Daniel T wies darauf hin, dass eine Generalversammlung 14 Tage Frist braucht und daher keine Notfälle bewältigen kann: In einem Notfall entscheidet der Vorstand, und die Generalversammlung genehmigt nachträglich. <strong>Pepe C</strong> ergänzte, dass einiges von dem, was man gern ändern würde, durch spanisches Recht festgelegt ist und nicht in der Satzung geändert werden kann.</p>
+                        <p><strong>Künftige Wahlregeln</strong> (Peter D). Peter D nannte Ideen für künftige Wahlregeln, die nicht in diese Versammlung eingebracht wurden, weil sie noch nicht mit der Community besprochen worden waren: den Vorstand bei jeder Wahl ausgewogen zu halten; mehr Sitze zu öffnen, in vernünftigem Rahmen; und die Wahl früher abzuhalten, etwa Ende Oktober oder Anfang November, damit sich der Vorstand nicht mitten im Ticketverkauf ändert. Ziel heute war es, den Zweijahreszyklus mit den an jenem Abend Gewählten zu beginnen.</p>
+
+                        <h2>5. Schluss</h2>
+                        <p>Daniel T fasste für diejenigen, die gerade dazugekommen waren, zusammen, dass die drei Beschlussvorlagen angenommen worden waren, und erklärte die Generalversammlung für beendet. Er dankte allen fürs Dabeisein und Abstimmen. Die Vorstandswahl folgte etwa eine halbe Stunde später in der außerordentlichen Generalversammlung unter einem separaten Link, den Daniel T nach eigener Aussage auf den Kanälen des Vereins veröffentlichen würde.</p>
+
+                        <h2>Beschlüsse</h2>
+                        <ul>
+                            <li><strong>Quorum:</strong> 97 von 148 asociados haben abgestimmt; das Quorum lag bei 74.</li>
+                            <li><strong>Angenommen: die Geschäftsordnung zu Abstimmungen.</strong></li>
+                            <li><strong>Angenommen: der Haushalt 2027.</strong></li>
+                            <li><strong>Angenommen: die Satzungsänderung zu den Amtszeiten der Vorstandsmitglieder</strong> (66 % erforderlich). Die am 16. Dezember 2026 gewählten Vorstandsmitglieder amtieren zwei Jahre.</li>
+                            <li>Weitere Beschlüsse wurden nicht gefasst. Die Ideen für künftige Regeländerungen wurden für eine spätere Diskussion festgehalten.</li>
+                        </ul>
+
+                        <h2>Aufgaben</h2>
+                        <table class="action-table">
+                            <tr><th>Wer</th><th>Was</th></tr>
+                            <tr><td>Pablo V</td><td>Die in dieser Versammlung vorgebrachten Vorschläge für künftige Regeländerungen sammeln und per E-Mail nachfassen, was geschieht, wenn eine Abstimmung das Quorum nicht erreicht</td></tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="shared-footer" data-prefix=".."></div>
+    <script src="../footer.js"></script>
+
+    <script src="../script.js"></script>
+    <script>
+    document.querySelectorAll('.lang-toggle button').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+            var lang = this.dataset.lang;
+            document.querySelectorAll('.lang-toggle button').forEach(function(b) { b.classList.remove('active'); });
+            this.classList.add('active');
+            document.querySelectorAll('.lang-content').forEach(function(el) { el.classList.remove('active'); });
+            var target = document.querySelector('.lang-content[data-lang="' + lang + '"]');
+            if (target) target.classList.add('active');
+        });
+    });
+    </script>
+</body>
+</html>

@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+
+    <title>General Assembly (Board Election) - December 16, 2026 | Nobodies Collective</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .meeting-page { padding: 8rem 0 4rem; }
+        .meeting-header { margin-bottom: 2rem; }
+        .meeting-header h1 { margin-bottom: 0.5rem; }
+        .meeting-meta { color: var(--color-text-muted); margin-bottom: 1rem; }
+        .meeting-meta span { margin-right: 1.5rem; }
+        .back-link { display: inline-block; margin-bottom: 2rem; color: var(--color-primary); text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+        .meeting-content { max-width: 800px; }
+        .meeting-content h2 { margin-top: 2.5rem; margin-bottom: 1rem; font-size: 1.5rem; }
+        .meeting-content h3 { margin-top: 2rem; margin-bottom: 0.75rem; font-size: 1.2rem; }
+        .meeting-content p { margin-bottom: 1rem; line-height: 1.7; }
+        .meeting-content ul, .meeting-content ol { margin-bottom: 1rem; padding-left: 1.5rem; }
+        .meeting-content li { margin-bottom: 0.5rem; line-height: 1.6; }
+        .attendees { background: var(--color-bg-secondary); padding: 1rem 1.5rem; border-radius: 8px; margin-bottom: 2rem; }
+        .attendees strong { display: block; margin-bottom: 0.5rem; }
+        .resource-links { background: var(--color-bg-secondary); padding: 1.25rem 1.5rem; border-radius: 8px; margin-bottom: 2rem; }
+        .resource-links h3 { margin: 0 0 0.75rem 0; font-size: 1rem; }
+        .resource-links ul { list-style: none; padding: 0; margin: 0; }
+        .resource-links li { margin-bottom: 0.5rem; }
+        .resource-links a { color: var(--color-accent); font-weight: 500; }
+        .resource-links a:hover { text-decoration: underline; }
+        .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin-bottom: 2rem; border-radius: 8px; }
+        .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 8px; }
+        .action-table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+        .action-table th, .action-table td { text-align: left; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--color-border); }
+        .action-table th { font-weight: 600; }
+        .key-points { background: var(--color-bg-alt); border-left: 4px solid var(--color-accent); border-radius: 0 var(--radius) var(--radius) 0; padding: 1.25rem 1.5rem 0.5rem; margin: 1.5rem 0 2rem; }
+        .key-points h2 { margin-top: 0; font-size: 1.25rem; }
+        .key-points li { margin-bottom: 0.65rem; }
+        .meeting-figure { margin: 1.5rem 0 2rem; }
+        .meeting-figure img { width: 100%; height: auto; display: block; border: 1px solid var(--color-border); border-radius: 8px; }
+        .meeting-figure figcaption { font-size: 0.85rem; color: var(--color-text-muted); margin-top: 0.5rem; font-style: italic; }
+        .lang-toggle { display: flex; justify-content: center; gap: 0.5rem; margin: 0 0 2rem; flex-wrap: wrap; }
+        .lang-toggle button { padding: 0.75rem 1.5rem; font-family: var(--font-body); font-size: 0.875rem; font-weight: 500; border: 1px solid var(--color-border); background: var(--color-bg-alt); color: var(--color-text-muted); border-radius: var(--radius); cursor: pointer; transition: all 0.2s; }
+        .lang-toggle button.active, .lang-toggle button:hover { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+        .lang-content { display: none; }
+        .lang-content.active { display: block; }
+        .lang-note { font-style: italic; color: var(--color-text-muted); margin-bottom: 2rem; padding: 1rem 1.5rem; background: var(--color-bg-alt); border-radius: var(--radius); font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <div id="shared-header" data-prefix=".."></div>
+    <script src="../header.js"></script>
+
+    <main>
+        <section class="meeting-page">
+            <div class="container">
+                <a href="../transparency.html" class="back-link">&larr; Back to Transparency</a>
+
+                <div class="meeting-header">
+                    <h1>General Assembly &mdash; Board Election</h1>
+                    <div class="meeting-meta">
+                        <span><strong>Date:</strong> Wednesday 16 December 2026, 20:00 CET (~32 min, video call)</span>
+                    </div>
+                </div>
+
+                <div class="lang-toggle">
+                    <button class="active" data-lang="en">English</button>
+                    <button data-lang="es">Espa&ntilde;ol</button>
+                    <button data-lang="fr">Fran&ccedil;ais</button>
+                    <button data-lang="it">Italiano</button>
+                    <button data-lang="de">Deutsch</button>
+                </div>
+
+                <div class="lang-content active" data-lang="en">
+                    <div class="lang-note">In the event of any discrepancy between this version and the Spanish version, the Spanish version shall prevail.</div>
+
+                    <div class="attendees">
+                        <strong>Speakers included</strong>
+                        Daniel T (president), Pablo V (vice-president), Peter D (treasurer), Pepe C, Ellen K, Cupcake, Matthew C, Tancredi T, and a member who asked about the voting platform.
+                        <span style="display:block;margin-top:0.5rem"><b>Chaired by:</b> Daniel T</span>
+                        <span style="display:block;margin-top:0.5rem"><b>Quorum:</b> Daniel T stated at the opening that quorum had been reached. At the close he gave the turnout as 109 votes out of 148 members.</span>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Full Records</h3>
+                        <ul>
+                            <li><a href="2026-12-16-general-assembly-election-transcript.html">Full transcript (English only)</a></li>
+                            <li><a href="wg/elections-candidates.html">The candidates and their applications</a> &middot; <a href="wg/elections.html">Board Elections December 2026</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>The second of the two general assemblies held on 16 December, with the board election as its only item. Members had been voting on Humans since 9 December, and could change their vote until it was closed during the assembly. Three seats were open: the secretary and two vocales. The assembly opened at about five past eight, held the floor open for questions for about a quarter of an hour, closed the vote and announced the result.</p>
+
+                        <div class="key-points">
+                            <h2>Key points</h2>
+                            <ul>
+                                <li><strong>Elected:</strong> <strong>Pepe C as secretary</strong>, and <strong>Ellen K and Cupcake as vocales</strong>.</li>
+                                <li><strong>Turnout:</strong> 109 votes out of 148 members, as given by Daniel T at the close.</li>
+                                <li><strong>Only the winners were announced.</strong> No rankings or vote counts were read out for the other candidates.</li>
+                                <li><strong>Voting privacy:</strong> while a vote is open, Humans records which option each member chose, so that votes can be changed. Individual votes cannot be seen through the app. The board will discuss at its next meeting whether to separate votes from voters once an election has closed.</li>
+                                <li><strong>Terms:</strong> following the motions adopted at the <a href="2026-12-16-general-assembly.html">earlier assembly that evening</a>, those elected serve two years, and elections will now be staggered.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Opening</h2>
+                        <p>Daniel T explained the plan for the evening: wait five minutes for people to join, open the assembly, hold the floor for at least ten minutes for questions and statements, then ask Peter D to close the vote. Members who were not on the call but had voted on Humans would have their vote counted as it stood at the close. Members on the call could still change their vote until then. Candidates were welcome to make a statement.</p>
+                        <p>Matthew C said that he had expected there might not be enough candidates for the seats, and was glad the election was oversubscribed. Daniel T: the association only runs if its members care to run it.</p>
+
+                        <h2>2. Questions on the Voting Platform</h2>
+                        <p>A member asked whether voting is anonymous.</p>
+                        <ul>
+                            <li><strong>During the vote.</strong> Peter D explained that while a vote is open, Humans keeps a record of which option each member chose. This is what allows a vote to be changed before the close. There is no way in the app to see who voted for what. By default the platform would have shown everyone how everyone voted; Peter D hid this, as it would make the vote feel like a popularity contest.</li>
+                            <li><strong>Looking at results early.</strong> The app has a function to look at results before the close, built for debugging, and each use is logged. Peter D said he used it during the test vote but not during this election.</li>
+                            <li><strong>Server access.</strong> Daniel T noted that someone with access to the server, which is mainly Peter D, could extract the data.</li>
+                            <li><strong>After the close.</strong> The platform does not yet separate votes from voters once a vote has closed. Peter D said this could be added, but he would not make it automatic: if there were an objection to a result, the record is the only way to check the count. Hashing the votes would not help, as there are only a few options per vote. He is happy either way, and will change it if asked to.</li>
+                        </ul>
+                        <p>Pablo V noted that the association&rsquo;s first election used an external voting service, which members trusted as an independent party. Now the association runs its own system, so there is no outside party in that role. He was personally happy with how it works, and said there are steps that could be taken to anonymise votes if members want them.</p>
+                        <p>Daniel T said he had added the question to the agenda of the next board meeting, the following day, with the expanded board, and that input is welcome. Members who disagree with what the board decides can set up a working group on the voting system to gather community input and propose changes.</p>
+
+                        <h2>3. Closing the Vote and the Result</h2>
+                        <p>Before the close, Daniel T thanked everyone who had applied. With more candidates than seats, some would not be elected; those elected could know that members preferred their applications, which was not the case at the association&rsquo;s first election, when all eight applicants were elected. He hoped those not elected would not see it as a defeat, and would stand again.</p>
+                        <p>He also recalled that the three motions at the earlier assembly that evening had all passed. As a result, those elected tonight serve two years and will not stand again next year, and part of the board will be renewed each year rather than the whole board every two years.</p>
+                        <p>Daniel T confirmed that, as agreed beforehand, only the winners would be announced. Peter D closed the vote at about 20:20 and Daniel T read out the result:</p>
+                        <ul>
+                            <li><strong>Secretary:</strong> Pepe C</li>
+                            <li><strong>Vocal (two seats):</strong> Ellen K and Cupcake</li>
+                        </ul>
+                        <p>Pablo V thanked the other candidates, who are both very involved in the community, and encouraged them to stand again next year. The yearly cycle is meant to give more people the chance to step up, and there are many other ways to get involved.</p>
+
+                        <h2>4. The New Board</h2>
+                        <p>Peter D gave the new board members access to the board screens in Humans, including his work on visualising volunteer participation. Pablo V: the board continues to meet <strong>every Thursday at 19:00</strong> and to publish its notes; the new members will be welcomed at the board meeting the following day. Daniel T added that he is behind on publishing some notes and will get them out.</p>
+                        <p>Pablo V said that in his view the board should do less and less over time, as coordinators take on more. Daniel T agreed: last year the board started with two meetings a week and dropped to one, then hardly any, as coordinators took on most of the work in the run-up to the event. With a functioning organisation already in place, he expects the coming year to be lighter on the board from the start.</p>
+
+                        <h2>5. Close</h2>
+                        <p>The community call on 17 December still needed a host; Ellen K had asked in the chat for volunteers. Pablo V will move the new-site call, which clashed with it.</p>
+                        <p>Daniel T thanked everyone who applied, voted and took part. 109 votes out of 148 members, in mid-December, shows that the community is alive and cares about the event. Questions about the assembly can be asked in the #elections channel on Discord, which stays open for a while. The assembly closed at about 20:32.</p>
+
+                        <h2>Decisions</h2>
+                        <ul>
+                            <li><strong>The board election vote was closed at the General Assembly, with 109 votes out of 148 members</strong> (turnout as given by Daniel T).</li>
+                            <li><strong>Elected: Pepe C (secretary), Ellen K and Cupcake (vocales).</strong></li>
+                        </ul>
+
+                        <h2>Action Items</h2>
+                        <table class="action-table">
+                            <tr><th>Who</th><th>What</th></tr>
+                            <tr><td>Board</td><td>Discuss at the next board meeting whether votes should be separated from voters once an election has closed (agenda item added by Daniel T)</td></tr>
+                            <tr><td>Board</td><td>Welcome the new board members at the board meeting on Thursday 17 December, 19:00</td></tr>
+                            <tr><td>Pablo V</td><td>Move the new-site call so that it does not clash with the community call</td></tr>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="lang-content" data-lang="es">
+                    <div class="attendees">
+                        <strong>Intervinieron, entre otros</strong>
+                        Daniel T (presidente), Pablo V (vicepresidente), Peter D (tesorero), Pepe C, Ellen K, Cupcake, Matthew C, Tancredi T y un asociado que preguntó por la plataforma de votación.
+                        <span style="display:block;margin-top:0.5rem"><b>Presidida por:</b> Daniel T</span>
+                        <span style="display:block;margin-top:0.5rem"><b>Quórum:</b> Daniel T declaró al inicio que se había alcanzado el quórum. Al cierre indicó que la participación fue de 109 votos de 148 asociados.</span>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Registros completos</h3>
+                        <ul>
+                            <li><a href="2026-12-16-general-assembly-election-transcript.html">Transcripción completa (solo en inglés)</a></li>
+                            <li><a href="wg/elections-candidates.html">Los candidatos y sus candidaturas</a> &middot; <a href="wg/elections.html">Elecciones a la junta, diciembre de 2026</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>La segunda de las dos asambleas generales celebradas el 16 de diciembre, con la elección de la junta como único punto. Los asociados votaban en Humans desde el 9 de diciembre y podían cambiar su voto hasta que se cerró durante la asamblea. Había tres puestos abiertos: la secretaría y dos vocales. La asamblea comenzó hacia las ocho y cinco, mantuvo el turno abierto para preguntas durante un cuarto de hora aproximadamente, cerró la votación y anunció el resultado.</p>
+
+                        <div class="key-points">
+                            <h2>Puntos clave</h2>
+                            <ul>
+                                <li><strong>Elegidos:</strong> <strong>Pepe C como secretario</strong>, y <strong>Ellen K y Cupcake como vocales</strong>.</li>
+                                <li><strong>Participación:</strong> 109 votos de 148 asociados, según lo indicó Daniel T al cierre.</li>
+                                <li><strong>Solo se anunció a los ganadores.</strong> No se leyeron clasificaciones ni recuentos de votos de los demás candidatos.</li>
+                                <li><strong>Privacidad del voto:</strong> mientras una votación está abierta, Humans registra qué opción eligió cada asociado, para que los votos puedan cambiarse. Los votos individuales no pueden verse desde la aplicación. La junta debatirá en su próxima reunión si se deben separar los votos de los votantes una vez cerrada una elección.</li>
+                                <li><strong>Mandatos:</strong> conforme a las mociones aprobadas en la <a href="2026-12-16-general-assembly.html">asamblea anterior de esa misma tarde</a>, quienes han sido elegidos ejercen el cargo durante dos años, y a partir de ahora las elecciones serán escalonadas.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Apertura</h2>
+                        <p>Daniel T explicó el plan de la tarde: esperar cinco minutos a que se conectara la gente, abrir la asamblea, mantener el turno abierto al menos diez minutos para preguntas e intervenciones y después pedir a Peter D que cerrara la votación. Los asociados que no estuvieran en la llamada pero hubieran votado en Humans tendrían su voto contado tal como estuviera en el cierre. Los asociados presentes en la llamada aún podían cambiar su voto hasta entonces. Los candidatos podían hacer una declaración si lo deseaban.</p>
+                        <p>Matthew C dijo que había esperado que quizá no hubiera suficientes candidatos para los puestos, y se alegraba de que la elección tuviera más candidatos que plazas. Daniel T: la asociación solo funciona si a sus miembros les importa hacerla funcionar.</p>
+
+                        <h2>2. Preguntas sobre la plataforma de votación</h2>
+                        <p>Un asociado preguntó si la votación es anónima.</p>
+                        <ul>
+                            <li><strong>Durante la votación.</strong> Peter D explicó que mientras una votación está abierta, Humans guarda un registro de qué opción eligió cada asociado. Esto es lo que permite cambiar un voto antes del cierre. En la aplicación no hay forma de ver quién votó qué. Por defecto, la plataforma habría mostrado a todos cómo había votado cada uno; Peter D lo ocultó, porque haría que la votación pareciera un concurso de popularidad.</li>
+                            <li><strong>Consultar los resultados antes de tiempo.</strong> La aplicación tiene una función para consultar los resultados antes del cierre, creada para depurar errores, y cada uso queda registrado. Peter D dijo que la usó durante la votación de prueba, pero no durante esta elección.</li>
+                            <li><strong>Acceso al servidor.</strong> Daniel T señaló que alguien con acceso al servidor, que es principalmente Peter D, podría extraer los datos.</li>
+                            <li><strong>Después del cierre.</strong> La plataforma todavía no separa los votos de los votantes una vez cerrada una votación. Peter D dijo que esto podría añadirse, pero que no lo haría automático: si hubiera una objeción a un resultado, el registro es la única forma de comprobar el recuento. Aplicar una función hash a los votos no serviría, porque solo hay unas pocas opciones por votación. A él le da igual una cosa que otra, y lo cambiará si se lo piden.</li>
+                        </ul>
+                        <p>Pablo V señaló que la primera elección de la asociación utilizó un servicio de votación externo, en el que los asociados confiaban como parte independiente. Ahora la asociación gestiona su propio sistema, por lo que no hay ninguna parte externa en ese papel. Personalmente estaba satisfecho con su funcionamiento, y dijo que hay medidas que podrían tomarse para anonimizar los votos si los asociados lo desean.</p>
+                        <p>Daniel T dijo que había añadido la cuestión al orden del día de la próxima reunión de la junta, al día siguiente, con la junta ampliada, y que se agradecen las aportaciones. Los asociados que no estén de acuerdo con lo que decida la junta pueden crear un grupo de trabajo sobre el sistema de votación para recoger la opinión de la comunidad y proponer cambios.</p>
+
+                        <h2>3. Cierre de la votación y resultado</h2>
+                        <p>Antes del cierre, Daniel T dio las gracias a todas las personas que se habían presentado. Al haber más candidatos que puestos, algunos no resultarían elegidos; quienes resultaran elegidos podrían saber que los asociados prefirieron sus candidaturas, cosa que no ocurrió en la primera elección de la asociación, en la que fueron elegidos los ocho candidatos. Esperaba que quienes no fueran elegidos no lo vieran como una derrota y volvieran a presentarse.</p>
+                        <p>También recordó que las tres mociones de la asamblea anterior de esa tarde habían sido aprobadas. Como consecuencia, quienes fueran elegidos esa noche ejercerán el cargo durante dos años y no se presentarán de nuevo el año próximo, y una parte de la junta se renovará cada año en lugar de toda la junta cada dos años.</p>
+                        <p>Daniel T confirmó que, como se había acordado de antemano, solo se anunciaría a los ganadores. Peter D cerró la votación hacia las 20:20 y Daniel T leyó el resultado:</p>
+                        <ul>
+                            <li><strong>Secretaría:</strong> Pepe C</li>
+                            <li><strong>Vocal (dos puestos):</strong> Ellen K y Cupcake</li>
+                        </ul>
+                        <p>Pablo V dio las gracias a los otros candidatos, ambos muy implicados en la comunidad, y los animó a presentarse de nuevo el año próximo. El ciclo anual pretende dar a más personas la oportunidad de dar un paso al frente, y hay muchas otras formas de implicarse.</p>
+
+                        <h2>4. La nueva junta</h2>
+                        <p>Peter D dio a los nuevos miembros de la junta acceso a las pantallas de la junta en Humans, incluido su trabajo de visualización de la participación del voluntariado. Pablo V: la junta sigue reuniéndose <strong>todos los jueves a las 19:00</strong> y publicando sus notas; los nuevos miembros serán recibidos en la reunión de la junta del día siguiente. Daniel T añadió que va retrasado en la publicación de algunas notas y que las sacará.</p>
+                        <p>Pablo V dijo que, a su juicio, la junta debería hacer cada vez menos con el tiempo, a medida que los coordinadores asumen más. Daniel T estuvo de acuerdo: el año pasado la junta empezó con dos reuniones a la semana y bajó a una, y luego a casi ninguna, cuando los coordinadores asumieron la mayor parte del trabajo en los meses previos al evento. Con una organización ya en funcionamiento, espera que el próximo año sea más ligero para la junta desde el principio.</p>
+
+                        <h2>5. Cierre</h2>
+                        <p>La llamada comunitaria del 17 de diciembre aún necesitaba anfitrión; Ellen K había pedido voluntarios en el chat. Pablo V cambiará de fecha la llamada del nuevo emplazamiento, que coincidía con ella.</p>
+                        <p>Daniel T dio las gracias a todas las personas que se presentaron, votaron y participaron. 109 votos de 148 asociados, a mediados de diciembre, muestran que la comunidad está viva y se preocupa por el evento. Las preguntas sobre la asamblea pueden plantearse en el canal #elections de Discord, que seguirá abierto un tiempo. La asamblea terminó hacia las 20:32.</p>
+
+                        <h2>Decisiones</h2>
+                        <ul>
+                            <li><strong>La votación de la elección de la junta se cerró en la asamblea general, con 109 votos de 148 asociados</strong> (participación indicada por Daniel T).</li>
+                            <li><strong>Elegidos: Pepe C (secretario), Ellen K y Cupcake (vocales).</strong></li>
+                        </ul>
+
+                        <h2>Acciones pendientes</h2>
+                        <table class="action-table">
+                            <tr><th>Quién</th><th>Qué</th></tr>
+                            <tr><td>Junta</td><td>Debatir en la próxima reunión de la junta si los votos deben separarse de los votantes una vez cerrada una elección (punto añadido al orden del día por Daniel T)</td></tr>
+                            <tr><td>Junta</td><td>Dar la bienvenida a los nuevos miembros de la junta en la reunión de la junta del jueves 17 de diciembre, a las 19:00</td></tr>
+                            <tr><td>Pablo V</td><td>Cambiar de fecha la llamada del nuevo emplazamiento para que no coincida con la llamada comunitaria</td></tr>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="lang-content" data-lang="fr">
+                    <div class="lang-note">En cas de divergence entre cette version et la version espagnole, la version espagnole pr&eacute;vaut.</div>
+                    <div class="attendees">
+                        <strong>Sont notamment intervenus</strong>
+                        Daniel T (président), Pablo V (vice-président), Peter D (trésorier), Pepe C, Ellen K, Cupcake, Matthew C, Tancredi T, et un membre qui a posé une question sur la plateforme de vote.
+                        <span style="display:block;margin-top:0.5rem"><b>Présidée par :</b> Daniel T</span>
+                        <span style="display:block;margin-top:0.5rem"><b>Quorum :</b> Daniel T a déclaré à l&rsquo;ouverture que le quorum était atteint. À la clôture, il a indiqué une participation de 109 votes sur 148 asociados.</span>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Archives complètes</h3>
+                        <ul>
+                            <li><a href="2026-12-16-general-assembly-election-transcript.html">Transcription complète (en anglais uniquement)</a></li>
+                            <li><a href="wg/elections-candidates.html">Les candidats et leurs candidatures</a> &middot; <a href="wg/elections.html">Élections du conseil, décembre 2026</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>La seconde des deux assemblées générales tenues le 16 décembre, avec l&rsquo;élection du conseil pour seul point. Les asociados votaient sur Humans depuis le 9 décembre et pouvaient modifier leur vote jusqu&rsquo;à sa clôture pendant l&rsquo;assemblée. Trois postes étaient à pourvoir : le secrétaire et deux vocales. L&rsquo;assemblée s&rsquo;est ouverte vers vingt heures cinq, a laissé la parole libre aux questions pendant environ un quart d&rsquo;heure, puis a clos le vote et annoncé le résultat.</p>
+
+                        <div class="key-points">
+                            <h2>Points clés</h2>
+                            <ul>
+                                <li><strong>Élus :</strong> <strong>Pepe C comme secrétaire</strong>, et <strong>Ellen K et Cupcake comme vocales</strong>.</li>
+                                <li><strong>Participation :</strong> 109 votes sur 148 asociados, selon les chiffres donnés par Daniel T à la clôture.</li>
+                                <li><strong>Seuls les gagnants ont été annoncés.</strong> Aucun classement ni nombre de voix des autres candidats n&rsquo;a été lu.</li>
+                                <li><strong>Confidentialité du vote :</strong> tant qu&rsquo;un vote est ouvert, Humans enregistre l&rsquo;option choisie par chaque asociado, afin que les votes puissent être modifiés. Les votes individuels ne sont pas visibles dans l&rsquo;application. Le conseil examinera lors de sa prochaine réunion s&rsquo;il faut séparer les votes des votants une fois une élection clôturée.</li>
+                                <li><strong>Mandats :</strong> à la suite des motions adoptées lors de l&rsquo;<a href="2026-12-16-general-assembly.html">assemblée précédente de ce soir-là</a>, les personnes élues exercent un mandat de deux ans, et les élections seront désormais échelonnées.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Ouverture</h2>
+                        <p>Daniel T a présenté le programme de la soirée : attendre cinq minutes que les gens se connectent, ouvrir l&rsquo;assemblée, laisser la parole libre pendant au moins dix minutes pour des questions et des déclarations, puis demander à Peter D de clore le vote. Les asociados qui n&rsquo;étaient pas dans l&rsquo;appel mais avaient voté sur Humans verraient leur vote compté tel qu&rsquo;il se trouvait à la clôture. Les asociados présents à l&rsquo;appel pouvaient encore modifier leur vote jusque-là. Les candidats étaient invités à faire une déclaration.</p>
+                        <p>Matthew C a dit qu&rsquo;il s&rsquo;était attendu à ce qu&rsquo;il n&rsquo;y ait peut-être pas assez de candidats pour les postes, et qu&rsquo;il était heureux que l&rsquo;élection compte plus de candidats que de postes. Daniel T : l&rsquo;association ne fonctionne que si ses membres tiennent à la faire fonctionner.</p>
+
+                        <h2>2. Questions sur la plateforme de vote</h2>
+                        <p>Un asociado a demandé si le vote est anonyme.</p>
+                        <ul>
+                            <li><strong>Pendant le vote.</strong> Peter D a expliqué que, tant qu&rsquo;un vote est ouvert, Humans conserve un enregistrement de l&rsquo;option choisie par chaque asociado. C&rsquo;est ce qui permet de modifier un vote avant la clôture. Il n&rsquo;existe aucun moyen, dans l&rsquo;application, de voir qui a voté pour quoi. Par défaut, la plateforme aurait montré à tout le monde comment chacun avait voté ; Peter D l&rsquo;a masqué, car cela donnerait au vote l&rsquo;allure d&rsquo;un concours de popularité.</li>
+                            <li><strong>Consulter les résultats en avance.</strong> L&rsquo;application dispose d&rsquo;une fonction pour consulter les résultats avant la clôture, conçue pour le débogage, et chaque utilisation est journalisée. Peter D a dit qu&rsquo;il l&rsquo;avait utilisée pendant le vote test, mais pas pendant cette élection.</li>
+                            <li><strong>Accès au serveur.</strong> Daniel T a fait remarquer que quelqu&rsquo;un ayant accès au serveur, c&rsquo;est-à-dire principalement Peter D, pourrait extraire les données.</li>
+                            <li><strong>Après la clôture.</strong> La plateforme ne sépare pas encore les votes des votants une fois un vote clos. Peter D a dit que cela pourrait être ajouté, mais qu&rsquo;il ne le rendrait pas automatique : en cas de contestation d&rsquo;un résultat, l&rsquo;enregistrement est le seul moyen de vérifier le décompte. Hacher les votes ne servirait à rien, puisqu&rsquo;il n&rsquo;y a que quelques options par vote. Les deux options lui conviennent, et le modifiera si on le lui demande.</li>
+                        </ul>
+                        <p>Pablo V a fait remarquer que la première élection de l&rsquo;association avait recouru à un service de vote externe, en qui les asociados avaient confiance en tant que tiers indépendant. Désormais, l&rsquo;association gère son propre système, il n&rsquo;y a donc plus de tiers extérieur dans ce rôle. Il était personnellement satisfait de son fonctionnement, et a dit qu&rsquo;il existe des mesures permettant d&rsquo;anonymiser les votes si les asociados le souhaitent.</p>
+                        <p>Daniel T a dit qu&rsquo;il avait ajouté la question à l&rsquo;ordre du jour de la prochaine réunion du conseil, le lendemain, avec le conseil élargi, et que les contributions sont les bienvenues. Les asociados qui ne sont pas d&rsquo;accord avec ce que le conseil décidera peuvent créer un groupe de travail sur le système de vote pour recueillir l&rsquo;avis de la communauté et proposer des changements.</p>
+
+                        <h2>3. Clôture du vote et résultat</h2>
+                        <p>Avant la clôture, Daniel T a remercié toutes les personnes qui s&rsquo;étaient portées candidates. Avec plus de candidats que de postes, certains ne seraient pas élus ; les personnes élues pourraient savoir que les asociados ont préféré leurs candidatures, ce qui n&rsquo;était pas le cas lors de la première élection de l&rsquo;association, où les huit candidats avaient été élus. Il espérait que les personnes non élues n&rsquo;y verraient pas une défaite et se représenteraient.</p>
+                        <p>Il a également rappelé que les trois motions de l&rsquo;assemblée précédente de ce soir-là avaient toutes été adoptées. En conséquence, les personnes élues ce soir exercent un mandat de deux ans et ne se représenteront pas l&rsquo;an prochain, et une partie du conseil sera renouvelée chaque année plutôt que l&rsquo;ensemble du conseil tous les deux ans.</p>
+                        <p>Daniel T a confirmé que, comme convenu à l&rsquo;avance, seuls les gagnants seraient annoncés. Peter D a clos le vote vers 20h20 et Daniel T a lu le résultat :</p>
+                        <ul>
+                            <li><strong>Secrétaire :</strong> Pepe C</li>
+                            <li><strong>Vocal (deux postes) :</strong> Ellen K et Cupcake</li>
+                        </ul>
+                        <p>Pablo V a remercié les autres candidats, qui sont tous deux très impliqués dans la communauté, et les a encouragés à se représenter l&rsquo;an prochain. Le cycle annuel vise à donner à davantage de personnes la possibilité de s&rsquo;engager, et il existe bien d&rsquo;autres façons de s&rsquo;impliquer.</p>
+
+                        <h2>4. Le nouveau conseil</h2>
+                        <p>Peter D a donné aux nouveaux membres du conseil l&rsquo;accès aux écrans du conseil dans Humans, y compris son travail de visualisation de la participation des bénévoles. Pablo V : le conseil continue de se réunir <strong>chaque jeudi à 19h00</strong> et de publier ses notes ; les nouveaux membres seront accueillis à la réunion du conseil le lendemain. Daniel T a ajouté qu&rsquo;il a du retard dans la publication de certaines notes et qu&rsquo;il va les publier.</p>
+                        <p>Pablo V a dit qu&rsquo;à son avis, le conseil devrait faire de moins en moins avec le temps, à mesure que les coordinateurs assument davantage. Daniel T était d&rsquo;accord : l&rsquo;an dernier, le conseil avait commencé avec deux réunions par semaine, puis était passé à une, puis à presque aucune, les coordinateurs ayant pris en charge l&rsquo;essentiel du travail dans la période précédant l&rsquo;événement. Une organisation fonctionnelle étant déjà en place, il s&rsquo;attend à ce que l&rsquo;année à venir soit plus légère pour le conseil dès le début.</p>
+
+                        <h2>5. Clôture</h2>
+                        <p>L&rsquo;appel communautaire du 17 décembre avait encore besoin d&rsquo;un animateur ; Ellen K avait demandé des volontaires dans le chat. Pablo V déplacera l&rsquo;appel du nouveau site, qui tombait en même temps.</p>
+                        <p>Daniel T a remercié toutes les personnes qui se sont portées candidates, ont voté et ont participé. 109 votes sur 148 asociados, à la mi-décembre, montrent que la communauté est vivante et tient à l&rsquo;événement. Les questions sur l&rsquo;assemblée peuvent être posées dans le canal #elections sur Discord, qui reste ouvert pendant un certain temps. L&rsquo;assemblée s&rsquo;est terminée vers 20h32.</p>
+
+                        <h2>Décisions</h2>
+                        <ul>
+                            <li><strong>Le vote de l&rsquo;élection du conseil a été clos lors de l&rsquo;assemblée générale, avec 109 votes sur 148 asociados</strong> (participation indiquée par Daniel T).</li>
+                            <li><strong>Élus : Pepe C (secrétaire), Ellen K et Cupcake (vocales).</strong></li>
+                        </ul>
+
+                        <h2>Actions à mener</h2>
+                        <table class="action-table">
+                            <tr><th>Qui</th><th>Quoi</th></tr>
+                            <tr><td>Conseil</td><td>Examiner lors de la prochaine réunion du conseil s&rsquo;il faut séparer les votes des votants une fois une élection clôturée (point ajouté à l&rsquo;ordre du jour par Daniel T)</td></tr>
+                            <tr><td>Conseil</td><td>Accueillir les nouveaux membres du conseil à la réunion du conseil du jeudi 17 décembre, 19h00</td></tr>
+                            <tr><td>Pablo V</td><td>Déplacer l&rsquo;appel du nouveau site afin qu&rsquo;il ne tombe pas en même temps que l&rsquo;appel communautaire</td></tr>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="lang-content" data-lang="it">
+                    <div class="lang-note">In caso di discrepanze tra questa versione e la versione spagnola, prevarr&agrave; la versione spagnola.</div>
+                    <div class="attendees">
+                        <strong>Sono intervenuti, tra gli altri</strong>
+                        Daniel T (presidente), Pablo V (vicepresidente), Peter D (tesoriere), Pepe C, Ellen K, Cupcake, Matthew C, Tancredi T e un asociado che ha chiesto della piattaforma di voto.
+                        <span style="display:block;margin-top:0.5rem"><b>Presieduta da:</b> Daniel T</span>
+                        <span style="display:block;margin-top:0.5rem"><b>Quorum:</b> Daniel T ha dichiarato all&rsquo;apertura che il quorum era stato raggiunto. Alla chiusura ha indicato un&rsquo;affluenza di 109 voti su 148 asociados.</span>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Documentazione completa</h3>
+                        <ul>
+                            <li><a href="2026-12-16-general-assembly-election-transcript.html">Trascrizione completa (solo in inglese)</a></li>
+                            <li><a href="wg/elections-candidates.html">I candidati e le loro candidature</a> &middot; <a href="wg/elections.html">Elezioni del consiglio, dicembre 2026</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>La seconda delle due assemblee generali tenute il 16 dicembre, con l&rsquo;elezione del consiglio come unico punto. Gli asociados votavano su Humans dal 9 dicembre e potevano cambiare il proprio voto fino alla chiusura, avvenuta durante l&rsquo;assemblea. Erano aperti tre posti: la segreteria e due vocales. L&rsquo;assemblea si è aperta intorno alle otto e cinque, ha lasciato la parola libera per le domande per circa un quarto d&rsquo;ora, ha chiuso il voto e ha annunciato il risultato.</p>
+
+                        <div class="key-points">
+                            <h2>Punti chiave</h2>
+                            <ul>
+                                <li><strong>Eletti:</strong> <strong>Pepe C come segretario</strong>, ed <strong>Ellen K e Cupcake come vocales</strong>.</li>
+                                <li><strong>Affluenza:</strong> 109 voti su 148 asociados, come indicato da Daniel T alla chiusura.</li>
+                                <li><strong>Sono stati annunciati solo i vincitori.</strong> Non sono state lette classifiche né conteggi dei voti per gli altri candidati.</li>
+                                <li><strong>Riservatezza del voto:</strong> finché una votazione è aperta, Humans registra quale opzione ha scelto ciascun asociado, in modo che i voti possano essere modificati. I singoli voti non possono essere visti tramite l&rsquo;app. Il consiglio discuterà alla prossima riunione se separare i voti dai votanti una volta chiusa un&rsquo;elezione.</li>
+                                <li><strong>Mandati:</strong> in seguito alle mozioni approvate nell&rsquo;<a href="2026-12-16-general-assembly.html">assemblea precedente di quella sera</a>, gli eletti restano in carica due anni e d&rsquo;ora in poi le elezioni saranno scaglionate.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Apertura</h2>
+                        <p>Daniel T ha illustrato il programma della serata: attendere cinque minuti che le persone si colleghino, aprire l&rsquo;assemblea, lasciare la parola libera per almeno dieci minuti per domande e interventi, poi chiedere a Peter D di chiudere il voto. Gli asociados che non erano in chiamata ma avevano votato su Humans avrebbero visto il proprio voto conteggiato così com&rsquo;era alla chiusura. Gli asociados in chiamata potevano ancora cambiare il voto fino a quel momento. I candidati erano invitati a fare una dichiarazione.</p>
+                        <p>Matthew C ha detto che si era aspettato che potessero non esserci abbastanza candidati per i posti, ed era contento che l&rsquo;elezione avesse più candidati che posti. Daniel T: l&rsquo;associazione funziona solo se ai suoi membri sta a cuore farla funzionare.</p>
+
+                        <h2>2. Domande sulla piattaforma di voto</h2>
+                        <p>Un asociado ha chiesto se il voto sia anonimo.</p>
+                        <ul>
+                            <li><strong>Durante il voto.</strong> Peter D ha spiegato che finché una votazione è aperta, Humans conserva un registro di quale opzione ha scelto ciascun asociado. È ciò che permette di modificare un voto prima della chiusura. Nell&rsquo;app non c&rsquo;è modo di vedere chi ha votato cosa. Per impostazione predefinita la piattaforma avrebbe mostrato a tutti come ognuno aveva votato; Peter D lo ha nascosto, perché avrebbe fatto sembrare il voto un concorso di popolarità.</li>
+                            <li><strong>Vedere i risultati in anticipo.</strong> L&rsquo;app ha una funzione per vedere i risultati prima della chiusura, creata per il debug, e ogni utilizzo viene registrato. Peter D ha detto di averla usata durante la votazione di prova, ma non durante questa elezione.</li>
+                            <li><strong>Accesso al server.</strong> Daniel T ha fatto notare che chi ha accesso al server, cioè principalmente Peter D, potrebbe estrarre i dati.</li>
+                            <li><strong>Dopo la chiusura.</strong> La piattaforma non separa ancora i voti dai votanti una volta chiusa una votazione. Peter D ha detto che questo potrebbe essere aggiunto, ma che non lo renderebbe automatico: se ci fosse un&rsquo;obiezione su un risultato, il registro è l&rsquo;unico modo per verificare il conteggio. Fare l&rsquo;hash dei voti non servirebbe, perché ci sono solo poche opzioni per votazione. Per lui va bene in entrambi i modi, e lo cambierà se glielo chiedono.</li>
+                        </ul>
+                        <p>Pablo V ha osservato che la prima elezione dell&rsquo;associazione aveva usato un servizio di voto esterno, di cui gli asociados si fidavano come parte indipendente. Ora l&rsquo;associazione gestisce un proprio sistema, quindi non c&rsquo;è nessuna parte esterna in quel ruolo. Personalmente era soddisfatto di come funziona, e ha detto che ci sono misure che si potrebbero prendere per anonimizzare i voti se gli asociados lo vogliono.</p>
+                        <p>Daniel T ha detto di aver aggiunto la questione all&rsquo;ordine del giorno della prossima riunione del consiglio, il giorno seguente, con il consiglio allargato, e che i contributi sono benvenuti. Gli asociados che non sono d&rsquo;accordo con quanto deciderà il consiglio possono costituire un gruppo di lavoro sul sistema di voto per raccogliere il parere della comunità e proporre modifiche.</p>
+
+                        <h2>3. Chiusura del voto e risultato</h2>
+                        <p>Prima della chiusura, Daniel T ha ringraziato tutti coloro che si erano candidati. Con più candidati che posti, alcuni non sarebbero stati eletti; chi veniva eletto poteva sapere che gli asociados avevano preferito la sua candidatura, cosa che non era avvenuta alla prima elezione dell&rsquo;associazione, in cui tutti gli otto candidati erano stati eletti. Sperava che chi non fosse stato eletto non lo vedesse come una sconfitta e si ricandidasse.</p>
+                        <p>Ha inoltre ricordato che le tre mozioni dell&rsquo;assemblea precedente di quella sera erano state tutte approvate. Di conseguenza, chi è stato eletto stasera resta in carica due anni e non si ricandiderà l&rsquo;anno prossimo, e una parte del consiglio sarà rinnovata ogni anno anziché l&rsquo;intero consiglio ogni due anni.</p>
+                        <p>Daniel T ha confermato che, come concordato in precedenza, sarebbero stati annunciati solo i vincitori. Peter D ha chiuso il voto intorno alle 20:20 e Daniel T ha letto il risultato:</p>
+                        <ul>
+                            <li><strong>Segreteria:</strong> Pepe C</li>
+                            <li><strong>Vocal (due posti):</strong> Ellen K e Cupcake</li>
+                        </ul>
+                        <p>Pablo V ha ringraziato gli altri candidati, che sono entrambi molto coinvolti nella comunità, e li ha incoraggiati a ricandidarsi l&rsquo;anno prossimo. Il ciclo annuale serve a dare a più persone la possibilità di farsi avanti, e ci sono molti altri modi per partecipare.</p>
+
+                        <h2>4. Il nuovo consiglio</h2>
+                        <p>Peter D ha dato ai nuovi membri del consiglio l&rsquo;accesso alle schermate del consiglio in Humans, incluso il suo lavoro di visualizzazione della partecipazione dei volontari. Pablo V: il consiglio continua a riunirsi <strong>ogni giovedì alle 19:00</strong> e a pubblicare i propri appunti; i nuovi membri saranno accolti alla riunione del consiglio del giorno seguente. Daniel T ha aggiunto di essere in ritardo nella pubblicazione di alcuni appunti e che li pubblicherà.</p>
+                        <p>Pablo V ha detto che, a suo avviso, il consiglio dovrebbe fare sempre meno col tempo, man mano che i coordinatori si assumono più compiti. Daniel T era d&rsquo;accordo: l&rsquo;anno scorso il consiglio era partito con due riunioni a settimana, poi era sceso a una, poi a quasi nessuna, perché i coordinatori si erano assunti la maggior parte del lavoro nel periodo precedente l&rsquo;evento. Con un&rsquo;organizzazione già funzionante, si aspetta che il prossimo anno sia più leggero per il consiglio fin dall&rsquo;inizio.</p>
+
+                        <h2>5. Chiusura</h2>
+                        <p>La chiamata della comunità del 17 dicembre aveva ancora bisogno di un conduttore; Ellen K aveva chiesto volontari nella chat. Pablo V sposterà la chiamata del nuovo sito, che si sovrapponeva.</p>
+                        <p>Daniel T ha ringraziato tutti coloro che si sono candidati, hanno votato e hanno partecipato. 109 voti su 148 asociados, a metà dicembre, dimostrano che la comunità è viva e tiene all&rsquo;evento. Le domande sull&rsquo;assemblea si possono porre nel canale #elections su Discord, che resterà aperto per un po&rsquo;. L&rsquo;assemblea si è conclusa intorno alle 20:32.</p>
+
+                        <h2>Decisioni</h2>
+                        <ul>
+                            <li><strong>Il voto per l&rsquo;elezione del consiglio è stato chiuso nell&rsquo;assemblea generale, con 109 voti su 148 asociados</strong> (affluenza indicata da Daniel T).</li>
+                            <li><strong>Eletti: Pepe C (segretario), Ellen K e Cupcake (vocales).</strong></li>
+                        </ul>
+
+                        <h2>Azioni da intraprendere</h2>
+                        <table class="action-table">
+                            <tr><th>Chi</th><th>Cosa</th></tr>
+                            <tr><td>Consiglio</td><td>Discutere alla prossima riunione del consiglio se separare i voti dai votanti una volta chiusa un&rsquo;elezione (punto all&rsquo;ordine del giorno aggiunto da Daniel T)</td></tr>
+                            <tr><td>Consiglio</td><td>Accogliere i nuovi membri del consiglio alla riunione del consiglio di giovedì 17 dicembre, ore 19:00</td></tr>
+                            <tr><td>Pablo V</td><td>Spostare la chiamata del nuovo sito in modo che non si sovrapponga alla chiamata della comunità</td></tr>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="lang-content" data-lang="de">
+                    <div class="lang-note">Bei Diskrepanzen zwischen dieser Version und der spanischen Version hat die spanische Version Vorrang.</div>
+                    <div class="attendees">
+                        <strong>Zu Wort kamen unter anderem</strong>
+                        Daniel T (Präsident), Pablo V (Vizepräsident), Peter D (Schatzmeister), Pepe C, Ellen K, Cupcake, Matthew C, Tancredi T und ein Mitglied, das nach der Abstimmungsplattform fragte.
+                        <span style="display:block;margin-top:0.5rem"><b>Vorsitz:</b> Daniel T</span>
+                        <span style="display:block;margin-top:0.5rem"><b>Quorum:</b> Daniel T erklärte zu Beginn, dass das Quorum erreicht sei. Zum Schluss nannte er eine Beteiligung von 109 Stimmen bei 148 asociados.</span>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Vollständige Unterlagen</h3>
+                        <ul>
+                            <li><a href="2026-12-16-general-assembly-election-transcript.html">Vollständiges Transkript (nur auf Englisch)</a></li>
+                            <li><a href="wg/elections-candidates.html">Die Kandidierenden und ihre Bewerbungen</a> &middot; <a href="wg/elections.html">Vorstandswahlen Dezember 2026</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>Die zweite der beiden Generalversammlungen am 16. Dezember, mit der Vorstandswahl als einzigem Punkt. Die asociados stimmten seit dem 9. Dezember auf Humans ab und konnten ihre Stimme ändern, bis die Abstimmung während der Versammlung geschlossen wurde. Drei Sitze waren zu besetzen: das Amt der Schriftführung und zwei vocales. Die Versammlung begann gegen fünf nach acht, hielt das Wort etwa eine Viertelstunde lang für Fragen offen, schloss die Abstimmung und gab das Ergebnis bekannt.</p>
+
+                        <div class="key-points">
+                            <h2>Kernpunkte</h2>
+                            <ul>
+                                <li><strong>Gewählt:</strong> <strong>Pepe C als Schriftführer</strong> sowie <strong>Ellen K und Cupcake als vocales</strong>.</li>
+                                <li><strong>Beteiligung:</strong> 109 Stimmen bei 148 asociados, wie von Daniel T zum Schluss genannt.</li>
+                                <li><strong>Nur die Gewinner wurden bekannt gegeben.</strong> Für die übrigen Kandidierenden wurden weder Platzierungen noch Stimmenzahlen verlesen.</li>
+                                <li><strong>Vertraulichkeit der Stimmabgabe:</strong> Solange eine Abstimmung offen ist, speichert Humans, welche Option jeder asociado gewählt hat, damit Stimmen geändert werden können. Einzelne Stimmen sind über die App nicht einsehbar. Der Vorstand wird in seiner nächsten Sitzung besprechen, ob Stimmen und Abstimmende getrennt werden sollen, sobald eine Wahl abgeschlossen ist.</li>
+                                <li><strong>Amtszeiten:</strong> Nach den Anträgen, die in der <a href="2026-12-16-general-assembly.html">früheren Versammlung desselben Abends</a> angenommen wurden, amtieren die Gewählten zwei Jahre, und die Wahlen werden künftig gestaffelt.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Eröffnung</h2>
+                        <p>Daniel T erläuterte den Plan für den Abend: fünf Minuten warten, bis die Leute dazukommen, die Versammlung eröffnen, das Wort mindestens zehn Minuten lang für Fragen und Stellungnahmen offen halten und dann Peter D bitten, die Abstimmung zu schließen. Asociados, die nicht im Call waren, aber auf Humans abgestimmt hatten, würden mit ihrer Stimme in dem Stand gezählt, den sie zum Schluss hatte. Asociados im Call konnten ihre Stimme bis dahin noch ändern. Kandidierende waren eingeladen, eine Erklärung abzugeben.</p>
+                        <p>Matthew C sagte, er habe damit gerechnet, dass es möglicherweise nicht genug Kandidierende für die Sitze geben würde, und sei froh, dass die Wahl mehr Kandidierende als Sitze hatte. Daniel T: Der Verein funktioniert nur, wenn seinen Mitgliedern daran liegt, ihn zu betreiben.</p>
+
+                        <h2>2. Fragen zur Abstimmungsplattform</h2>
+                        <p>Ein Mitglied fragte, ob die Abstimmung anonym ist.</p>
+                        <ul>
+                            <li><strong>Während der Abstimmung.</strong> Peter D erklärte, dass Humans, solange eine Abstimmung offen ist, speichert, welche Option jeder asociado gewählt hat. Dadurch kann eine Stimme vor dem Schluss geändert werden. In der App gibt es keine Möglichkeit zu sehen, wer wofür gestimmt hat. Standardmäßig hätte die Plattform allen gezeigt, wie jeder abgestimmt hat; Peter D hat das ausgeblendet, weil die Abstimmung sonst wie ein Beliebtheitswettbewerb wirken würde.</li>
+                            <li><strong>Ergebnisse vorzeitig einsehen.</strong> Die App hat eine Funktion, um die Ergebnisse vor dem Schluss einzusehen, die zum Debuggen gebaut wurde; jede Nutzung wird protokolliert. Peter D sagte, er habe sie bei der Testabstimmung benutzt, nicht aber bei dieser Wahl.</li>
+                            <li><strong>Serverzugriff.</strong> Daniel T merkte an, dass jemand mit Zugriff auf den Server, also hauptsächlich Peter D, die Daten extrahieren könnte.</li>
+                            <li><strong>Nach dem Schluss.</strong> Die Plattform trennt Stimmen und Abstimmende nach dem Schluss einer Abstimmung noch nicht. Peter D sagte, das könne ergänzt werden, er würde es aber nicht automatisch machen: Falls es einen Einwand gegen ein Ergebnis gäbe, sei die Aufzeichnung die einzige Möglichkeit, die Auszählung zu überprüfen. Die Stimmen zu hashen würde nichts nützen, da es pro Abstimmung nur wenige Optionen gibt. Ihm ist beides recht, und er werde es ändern, wenn er darum gebeten wird.</li>
+                        </ul>
+                        <p>Pablo V merkte an, dass bei der ersten Wahl des Vereins ein externer Abstimmungsdienst verwendet wurde, dem die asociados als unabhängiger Partei vertrauten. Jetzt betreibt der Verein ein eigenes System, sodass es keine externe Partei in dieser Rolle gibt. Er persönlich sei mit der Funktionsweise zufrieden und sagte, es gebe Schritte, mit denen sich Stimmen anonymisieren ließen, wenn die asociados das wünschen.</p>
+                        <p>Daniel T sagte, er habe die Frage auf die Tagesordnung der nächsten Vorstandssitzung am folgenden Tag mit dem erweiterten Vorstand gesetzt, und Beiträge seien willkommen. Asociados, die mit der Entscheidung des Vorstands nicht einverstanden sind, können eine Arbeitsgruppe zum Abstimmungssystem einrichten, um Rückmeldungen aus der Gemeinschaft zu sammeln und Änderungen vorzuschlagen.</p>
+
+                        <h2>3. Schluss der Abstimmung und Ergebnis</h2>
+                        <p>Vor dem Schluss dankte Daniel T allen, die sich beworben hatten. Bei mehr Kandidierenden als Sitzen würden einige nicht gewählt; die Gewählten könnten wissen, dass die asociados ihre Bewerbungen bevorzugt hatten, was bei der ersten Wahl des Vereins nicht der Fall war, als alle acht Bewerbenden gewählt wurden. Er hoffte, dass die nicht Gewählten dies nicht als Niederlage sehen und wieder kandidieren würden.</p>
+                        <p>Er erinnerte außerdem daran, dass die drei Anträge der früheren Versammlung an diesem Abend alle angenommen worden waren. Dadurch amtieren die heute Abend Gewählten zwei Jahre und kandidieren nächstes Jahr nicht erneut, und ein Teil des Vorstands wird jedes Jahr erneuert statt des gesamten Vorstands alle zwei Jahre.</p>
+                        <p>Daniel T bestätigte, dass wie vorher vereinbart nur die Gewinner bekannt gegeben würden. Peter D schloss die Abstimmung gegen 20:20 Uhr, und Daniel T verlas das Ergebnis:</p>
+                        <ul>
+                            <li><strong>Schriftführung:</strong> Pepe C</li>
+                            <li><strong>Vocal (zwei Sitze):</strong> Ellen K und Cupcake</li>
+                        </ul>
+                        <p>Pablo V dankte den anderen Kandidierenden, die beide sehr engagiert in der Gemeinschaft sind, und ermutigte sie, nächstes Jahr wieder zu kandidieren. Der jährliche Zyklus soll mehr Menschen die Chance geben, Verantwortung zu übernehmen, und es gibt viele andere Möglichkeiten, sich einzubringen.</p>
+
+                        <h2>4. Der neue Vorstand</h2>
+                        <p>Peter D gab den neuen Vorstandsmitgliedern Zugang zu den Vorstandsansichten in Humans, einschließlich seiner Arbeit zur Visualisierung der Beteiligung der Freiwilligen. Pablo V: Der Vorstand trifft sich weiterhin <strong>jeden Donnerstag um 19:00 Uhr</strong> und veröffentlicht weiterhin seine Notizen; die neuen Mitglieder werden in der Vorstandssitzung am folgenden Tag willkommen geheißen. Daniel T ergänzte, er sei mit der Veröffentlichung einiger Notizen im Rückstand und werde sie herausgeben.</p>
+                        <p>Pablo V sagte, seiner Ansicht nach solle der Vorstand mit der Zeit immer weniger tun, je mehr die Koordinatoren übernehmen. Daniel T stimmte zu: Im vergangenen Jahr habe der Vorstand mit zwei Sitzungen pro Woche begonnen und sei auf eine zurückgegangen, dann auf kaum noch welche, als die Koordinatoren in der Zeit vor dem Event den Großteil der Arbeit übernahmen. Da nun bereits eine funktionierende Organisation besteht, erwartet er, dass das kommende Jahr für den Vorstand von Anfang an leichter wird.</p>
+
+                        <h2>5. Schluss</h2>
+                        <p>Für den Community-Call am 17. Dezember wurde noch ein Gastgeber gebraucht; Ellen K hatte im Chat um Freiwillige gebeten. Pablo V wird den Call zum neuen Gelände verschieben, der sich damit überschnitt.</p>
+                        <p>Daniel T dankte allen, die sich beworben, abgestimmt und teilgenommen haben. 109 Stimmen bei 148 asociados, mitten im Dezember, zeigen, dass die Gemeinschaft lebendig ist und ihr das Event am Herzen liegt. Fragen zur Versammlung können im Kanal #elections auf Discord gestellt werden, der noch eine Weile offen bleibt. Die Versammlung endete gegen 20:32 Uhr.</p>
+
+                        <h2>Beschlüsse</h2>
+                        <ul>
+                            <li><strong>Die Abstimmung zur Vorstandswahl wurde in der Generalversammlung geschlossen, mit 109 Stimmen bei 148 asociados</strong> (Beteiligung wie von Daniel T genannt).</li>
+                            <li><strong>Gewählt: Pepe C (Schriftführer), Ellen K und Cupcake (vocales).</strong></li>
+                        </ul>
+
+                        <h2>Aufgaben</h2>
+                        <table class="action-table">
+                            <tr><th>Wer</th><th>Was</th></tr>
+                            <tr><td>Vorstand</td><td>In der nächsten Vorstandssitzung besprechen, ob Stimmen und Abstimmende getrennt werden sollen, sobald eine Wahl abgeschlossen ist (Tagesordnungspunkt von Daniel T hinzugefügt)</td></tr>
+                            <tr><td>Vorstand</td><td>Die neuen Vorstandsmitglieder in der Vorstandssitzung am Donnerstag, 17. Dezember, 19:00 Uhr willkommen heißen</td></tr>
+                            <tr><td>Pablo V</td><td>Den Call zum neuen Gelände verschieben, damit er sich nicht mit dem Community-Call überschneidet</td></tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="shared-footer" data-prefix=".."></div>
+    <script src="../footer.js"></script>
+
+    <script src="../script.js"></script>
+    <script>
+    document.querySelectorAll('.lang-toggle button').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+            var lang = this.dataset.lang;
+            document.querySelectorAll('.lang-toggle button').forEach(function(b) { b.classList.remove('active'); });
+            this.classList.add('active');
+            document.querySelectorAll('.lang-content').forEach(function(el) { el.classList.remove('active'); });
+            var target = document.querySelector('.lang-content[data-lang="' + lang + '"]');
+            if (target) target.classList.add('active');
+        });
+    });
+    </script>
+</body>
+</html>

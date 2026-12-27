@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+
+    <title>Community Meeting - December 10, 2026 | Nobodies Collective</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .meeting-page { padding: 8rem 0 4rem; }
+        .meeting-header { margin-bottom: 2rem; }
+        .meeting-header h1 { margin-bottom: 0.5rem; }
+        .meeting-meta { color: var(--color-text-muted); margin-bottom: 1rem; }
+        .meeting-meta span { margin-right: 1.5rem; }
+        .back-link { display: inline-block; margin-bottom: 2rem; color: var(--color-primary); text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+        .meeting-content { max-width: 800px; }
+        .meeting-content h2 { margin-top: 2.5rem; margin-bottom: 1rem; font-size: 1.5rem; }
+        .meeting-content h3 { margin-top: 2rem; margin-bottom: 0.75rem; font-size: 1.2rem; }
+        .meeting-content p { margin-bottom: 1rem; line-height: 1.7; }
+        .meeting-content ul, .meeting-content ol { margin-bottom: 1rem; padding-left: 1.5rem; }
+        .meeting-content li { margin-bottom: 0.5rem; line-height: 1.6; }
+        .attendees { background: var(--color-bg-secondary); padding: 1rem 1.5rem; border-radius: 8px; margin-bottom: 2rem; }
+        .attendees strong { display: block; margin-bottom: 0.5rem; }
+        .resource-links { background: var(--color-bg-secondary); padding: 1.25rem 1.5rem; border-radius: 8px; margin-bottom: 2rem; }
+        .resource-links h3 { margin: 0 0 0.75rem 0; font-size: 1rem; }
+        .resource-links ul { list-style: none; padding: 0; margin: 0; }
+        .resource-links li { margin-bottom: 0.5rem; }
+        .resource-links a { color: var(--color-accent); font-weight: 500; }
+        .resource-links a:hover { text-decoration: underline; }
+        .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin-bottom: 2rem; border-radius: 8px; }
+        .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 8px; }
+        .action-table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+        .action-table th, .action-table td { text-align: left; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--color-border); }
+        .action-table th { font-weight: 600; }
+        .key-points { background: var(--color-bg-alt); border-left: 4px solid var(--color-accent); border-radius: 0 var(--radius) var(--radius) 0; padding: 1.25rem 1.5rem 0.5rem; margin: 1.5rem 0 2rem; }
+        .key-points h2 { margin-top: 0; font-size: 1.25rem; }
+        .key-points li { margin-bottom: 0.65rem; }
+        .lang-toggle { display: flex; justify-content: center; gap: 0.5rem; margin: 0 0 2rem; flex-wrap: wrap; }
+        .lang-toggle button { padding: 0.75rem 1.5rem; font-family: var(--font-body); font-size: 0.875rem; font-weight: 500; border: 1px solid var(--color-border); background: var(--color-bg-alt); color: var(--color-text-muted); border-radius: var(--radius); cursor: pointer; transition: all 0.2s; }
+        .lang-toggle button.active, .lang-toggle button:hover { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+        .lang-content { display: none; }
+        .lang-content.active { display: block; }
+        .lang-note { font-style: italic; color: var(--color-text-muted); margin-bottom: 2rem; padding: 1rem 1.5rem; background: var(--color-bg-alt); border-radius: var(--radius); font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <div id="shared-header" data-prefix=".."></div>
+    <script src="../header.js"></script>
+
+    <main>
+        <section class="meeting-page">
+            <div class="container">
+                <a href="../transparency.html" class="back-link">&larr; Back to Transparency</a>
+
+                <div class="meeting-header">
+                    <h1>Community Meeting &mdash; Organisational Structure Results and General Assembly Questions</h1>
+                    <div class="meeting-meta">
+                        <span><strong>Date:</strong> Thursday 10 December 2026 (~43 min, video call)</span>
+                    </div>
+                </div>
+
+                <div class="lang-toggle">
+                    <button class="active" data-lang="en">English</button>
+                    <button data-lang="es">Espa&ntilde;ol</button>
+                    <button data-lang="fr">Fran&ccedil;ais</button>
+                    <button data-lang="it">Italiano</button>
+                    <button data-lang="de">Deutsch</button>
+                </div>
+
+                <div class="lang-content active" data-lang="en">
+                    <div class="lang-note">In the event of any discrepancy between this version and the Spanish version, the Spanish version shall prevail.</div>
+
+
+                    <div class="attendees">
+                        <strong>With Daniel T (president), Pablo V (vice-president), Anna T (Organisational Structure working group), Cupcake (Humans), Ellen K, Cocci and other community members</strong>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Full Records</h3>
+                        <ul>
+                            <li><a href="2026-12-10-community-transcript.html">Full transcript (English only)</a></li>
+                            <li><a href="../org-structure-2027-survey-summary.html">Organisational structure 2027: results of the consultation</a> &middot; <a href="wg/org-structure.html">Organisational Structure working group</a> &middot; <a href="wg/elections.html">Elections working group</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>A short community call chaired by Daniel T, with two agenda items: the results of the organisational structure vote, and questions ahead of the general assemblies of 16 December. Cupcake also explained how the Humans platform is changing to support the new structure. Nothing was decided on the call.</p>
+
+                        <div class="key-points">
+                            <h2>Key points &mdash; at a glance</h2>
+                            <ul>
+                                <li><strong>Organisational structure:</strong> 55 people voted. The overall structure (87%) and selection, deselection and concerns (95%) passed the two-thirds threshold and will be implemented, as will the paid project management roles (80%). Paying community members for certain roles did not reach two-thirds and is not going ahead.</li>
+                                <li><strong>Implementation moves to the Humans working group.</strong> The structure was not put to a general assembly vote so that it can be adjusted if parts do not work in practice. The Organisational Structure working group will make an orientation video, and possibly a graphic, as it winds down.</li>
+                                <li><strong>A mediation team is being set up</strong> to support people and departments with interpersonal conflict and facilitation. It does not take decisions. A second lead with some mediation experience or training is wanted.</li>
+                                <li><strong>General assemblies:</strong> members were asked to vote, online through Humans, and to remind other members to vote. Members do not need to attend the assembly for their online vote to count.</li>
+                                <li><strong>Humans:</strong> a tasks feature has been added, so departments can post concrete tasks that volunteers claim. Departments choose whether to work with roles or tasks, and each department needs a contact person.</li>
+                                <li><strong>New site:</strong> a permit request has been made and an answer was expected in December. No decision has been taken.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Before the agenda: the new site (Pablo V)</h2>
+                        <p>Asked by Anna T whether the next event would be on the new site, <strong>Pablo V</strong> said this was not yet known. A permit request has been made and an answer was expected in December. If the answer is yes, one option is to rent the site first and try it, which would be a lot of work for barrios and the organisation. No decision has been taken; the permit is still awaited.</p>
+
+                        <h2>2. Organisational structure: results of the vote (Anna T)</h2>
+                        <p><strong>Anna T</strong> presented the results, which are published on the website. The working group first ran a questionnaire, developed the proposal at the ALM with input from many people, and then put it to a vote. <strong>55 people</strong> voted, many with comments. Everything in the proposal except one part passed the agreed <strong>two-thirds</strong> threshold:</p>
+                        <ul>
+                            <li><strong>The overall structure</strong> was supported by 87% and will now be implemented.</li>
+                            <li><strong>Selection, deselection and concerns</strong> was supported by 95%.</li>
+                            <li><strong>Project management roles</strong>, which are paid roles, mostly during the event and partly in the build-up to it, were supported by 80%.</li>
+                            <li><strong>Paying people from the community for certain roles</strong> did not reach two-thirds. It is an idea that needs developing, with complications around work permits and what kind of organisation the association is, so it is not going ahead.</li>
+                            <li><strong>Setup and strike travel reimbursements</strong> will work more or less as in 2026.</li>
+                        </ul>
+                        <p>Implementation now moves to the <strong>Humans working group</strong>. To wind down its own work, the Organisational Structure working group will make an <strong>orientation video</strong> explaining the structure to people joining as volunteers, and possibly a graphic. Anna T explained that the structure was deliberately not put to a general assembly vote, so that it does not become rigid: what has been voted will be implemented as voted, but if parts turn out not to work in practice, for example if it is too slow for people to move into roles, the community will be consulted again.</p>
+                        <p><strong>Pablo V</strong> welcomed having principles such as selection and deselection written down with the community&rsquo;s views, where matters had previously been settled case by case.</p>
+
+                        <h3>Mediation team</h3>
+                        <p>As part of the concerns process, a <strong>mediation team</strong> is being created to support people when there is tension within or across departments: helping people work things out, facilitating conversations, and offering tools and education. It is a support space, not a decision-making one. The team has one lead and needs a <strong>second lead</strong> to help create the process and then run it. Anna T did not expect it to take much time, but it needs some experience or training in mediation. Anyone interested, or anyone who knows someone suitable, can contact Anna T on Discord.</p>
+
+                        <h2>3. General assemblies on 16 December: questions</h2>
+                        <p><strong>Daniel T</strong> opened the floor for questions about the general assemblies and the election, noting that some candidates were on the call and that candidates would probably also be at the assembly, where members can still change their vote.</p>
+                        <p><strong>If the budget is not approved.</strong> Asked by Ellen K what happens if not enough people vote on the budget, Daniel T said the statutes require the members to approve the budget, so it would have to be submitted again, about two weeks later, with members voting over the holidays. Pablo V added that the association cannot spend major amounts without an approved budget, so one has to be passed. Daniel T was confident that a budget would be passed.</p>
+                        <p><strong>Candidates.</strong> Pablo V thanked everyone who had stood as a candidate and welcomed elections being held each December, so that people do not have to wait long to step forward, and the mix of experienced board members and new people. Daniel T, as an existing board member, also welcomed the candidates and some change. He said that more than one candidate per position is positive: those elected have a clearer mandate.</p>
+                        <p><strong>Two assemblies.</strong> Asked by Ellen K why there are two votes, Pablo V and Daniel T explained, as at the previous call, that the assembly held to fill board positions can have only that item on its agenda. Other items, including a resolution on how votes are held, therefore go to a separate assembly held just before it.</p>
+                        <p><strong>Online voting.</strong> Asked by Cocci whether members have to attend the assembly, Daniel T confirmed that an earlier statutes amendment allows electronic voting: online votes count, and members do not need to attend in person.</p>
+                        <p>Questions can also be asked in the elections channel on Discord. Closing the call, Daniel T asked every member to vote and to remind other members to vote.</p>
+
+                        <h2>4. Humans: tasks and communication (Cupcake)</h2>
+                        <p>Invited by Daniel T and Ellen K, <strong>Cupcake</strong> explained how Humans is changing to support the new structure. A <strong>tasks</strong> feature has been added (no tasks have been posted yet). The aim is to lower the threshold for getting involved: departments list the concrete tasks needed to make the event happen, and volunteers claim them. The structure sets out what is expected of departments, such as an open invitation in and clear communication out, and Humans should help make this consistent across teams while leaving teams the autonomy to decide how they work.</p>
+                        <p>Asked by Pablo V where the line is between a task and day-to-day work, Cupcake said departments decide. Teams whose people do the same thing all year can keep to roles; others can post a task to spread the load, for example hosting a community call in two weeks&rsquo; time. Work during event production that depends on requests between departments will be tasks. The aim is also to prevent burnout by spreading the load, so there will be no leaderboard of who has done the most tasks.</p>
+                        <p>Cupcake is also working on communication between departments and with barrios, and has been collecting input from teams on shifts, communication and barrios. One request to departments is that each has at least one <strong>contact person</strong> who reliably checks messages. Teams have also asked to be able to contact people on shifts, so requiring a phone number or other contact method for shift holders is being considered. Members will receive a message when the privacy policy is updated, which is also on the list. Pablo V suggested a future connection to WhatsApp or Telegram to reach people who are less often on email. Ideas are welcome in the Humans and IT infrastructure thread on Discord.</p>
+
+                        <h2>5. Any other business</h2>
+                        <p><strong>Ellen K</strong> announced a monthly <strong>barrio creativity call</strong> from next year, with themed community calls. Anyone with a project or something they would like to share is invited to bring it.</p>
+
+                        <h2>Decisions</h2>
+                        <ul>
+                            <li><strong>No decisions were taken on this call.</strong> The organisational structure results reported were from the consultation already held.</li>
+                        </ul>
+
+                        <h2>Action Items</h2>
+                        <table class="action-table">
+                            <tr><th>Action</th><th>Owner</th></tr>
+                            <tr><td>Implement the voted organisational structure</td><td>Humans working group</td></tr>
+                            <tr><td>Make an orientation video on the structure for new volunteers, and possibly a graphic</td><td>Organisational Structure working group</td></tr>
+                            <tr><td>Contact Anna T on Discord if interested in co-leading the mediation team</td><td>Anyone with mediation experience or training</td></tr>
+                            <tr><td>Send ideas on shifts, communication and barrios to the Humans and IT infrastructure thread on Discord</td><td>Everyone</td></tr>
+                            <tr><td>Vote in the general assemblies of 16 December and remind other members to vote</td><td>Asociados</td></tr>
+                        </table>
+
+                        <p><em>Minutes prepared from the Google Meet transcript, checked against a second recording of the call.</em></p>
+                    </div>
+                </div>
+
+                <div class="lang-content" data-lang="es">
+
+                    <div class="attendees">
+                        <strong>Con Daniel T (presidente), Pablo V (vicepresidente), Anna T (grupo de trabajo de Estructura Organizativa), Cupcake (Humans), Ellen K, Cocci y otros miembros de la comunidad</strong>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Registros completos</h3>
+                        <ul>
+                            <li><a href="2026-12-10-community-transcript.html">Transcripción completa (solo en inglés)</a></li>
+                            <li><a href="../org-structure-2027-survey-summary.html">Estructura organizativa 2027: resultados de la consulta</a> &middot; <a href="wg/org-structure.html">Grupo de trabajo de Estructura Organizativa</a> &middot; <a href="wg/elections.html">Grupo de trabajo de Elecciones</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>Una llamada comunitaria breve presidida por Daniel T, con dos puntos en el orden del día: los resultados de la votación sobre la estructura organizativa y las preguntas previas a las asambleas generales del 16 de diciembre. Cupcake explicó además cómo está cambiando la plataforma Humans para dar soporte a la nueva estructura. En la llamada no se decidió nada.</p>
+
+                        <div class="key-points">
+                            <h2>Puntos clave &mdash; de un vistazo</h2>
+                            <ul>
+                                <li><strong>Estructura organizativa:</strong> votaron 55 personas. La estructura general (87 %) y la selección, el cese y las inquietudes (95 %) superaron el umbral de dos tercios y se pondrán en práctica, al igual que los roles remunerados de gestión de proyectos (80 %). Remunerar a miembros de la comunidad por determinados roles no alcanzó los dos tercios y no sigue adelante.</li>
+                                <li><strong>La implementación pasa al grupo de trabajo de Humans.</strong> La estructura no se sometió a votación en una asamblea general para poder ajustarla si algunas partes no funcionan en la práctica. El grupo de trabajo de Estructura Organizativa hará un vídeo de orientación, y posiblemente un gráfico, al cerrar su actividad.</li>
+                                <li><strong>Se está creando un equipo de mediación</strong> para apoyar a personas y departamentos en conflictos interpersonales y en la facilitación. No toma decisiones. Se busca una segunda persona al frente, con alguna experiencia o formación en mediación.</li>
+                                <li><strong>Asambleas generales:</strong> se pidió a los asociados que voten, en línea a través de Humans, y que recuerden a otros asociados que voten. Los asociados no necesitan asistir a la asamblea para que su voto en línea cuente.</li>
+                                <li><strong>Humans:</strong> se ha añadido una función de tareas, para que los departamentos publiquen tareas concretas que los voluntarios asumen. Los departamentos eligen si trabajan con roles o con tareas, y cada departamento necesita una persona de contacto.</li>
+                                <li><strong>Nuevo emplazamiento:</strong> se ha presentado una solicitud de permiso y se esperaba una respuesta en diciembre. No se ha tomado ninguna decisión.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Antes del orden del día: el nuevo emplazamiento (Pablo V)</h2>
+                        <p>Preguntado por Anna T si el próximo evento sería en el nuevo emplazamiento, <strong>Pablo V</strong> dijo que todavía no se sabía. Se ha presentado una solicitud de permiso y se esperaba una respuesta en diciembre. Si la respuesta es afirmativa, una opción es alquilar primero el emplazamiento y probarlo, lo que supondría mucho trabajo para los barrios y la organización. No se ha tomado ninguna decisión; el permiso sigue pendiente.</p>
+
+                        <h2>2. Estructura organizativa: resultados de la votación (Anna T)</h2>
+                        <p><strong>Anna T</strong> presentó los resultados, que están publicados en la web. El grupo de trabajo realizó primero un cuestionario, desarrolló la propuesta en el ALM con aportaciones de mucha gente y después la sometió a votación. Votaron <strong>55 personas</strong>, muchas de ellas con comentarios. Todo lo de la propuesta, salvo una parte, superó el umbral acordado de <strong>dos tercios</strong>:</p>
+                        <ul>
+                            <li><strong>La estructura general</strong> contó con el apoyo del 87 % y ahora se pondrá en práctica.</li>
+                            <li><strong>La selección, el cese y las inquietudes</strong> contaron con el apoyo del 95 %.</li>
+                            <li><strong>Los roles de gestión de proyectos</strong>, que son roles remunerados, sobre todo durante el evento y en parte en los preparativos, contaron con el apoyo del 80 %.</li>
+                            <li><strong>Remunerar a personas de la comunidad por determinados roles</strong> no alcanzó los dos tercios. Es una idea que hay que desarrollar, con complicaciones relacionadas con los permisos de trabajo y con el tipo de organización que es la asociación, por lo que no sigue adelante.</li>
+                            <li><strong>Los reembolsos de viaje de montaje y desmontaje</strong> funcionarán más o menos como en 2026.</li>
+                        </ul>
+                        <p>La implementación pasa ahora al <strong>grupo de trabajo de Humans</strong>. Para cerrar su propia actividad, el grupo de trabajo de Estructura Organizativa hará un <strong>vídeo de orientación</strong> que explique la estructura a las personas que se incorporen como voluntarias, y posiblemente un gráfico. Anna T explicó que la estructura no se sometió a propósito a votación en una asamblea general, para que no se vuelva rígida: lo votado se pondrá en práctica tal como se votó, pero si algunas partes resultan no funcionar en la práctica, por ejemplo si es demasiado lento para las personas pasar a ocupar roles, se volverá a consultar a la comunidad.</p>
+                        <p><strong>Pablo V</strong> valoró positivamente que principios como la selección y el cese queden por escrito junto con las opiniones de la comunidad, cuando antes los asuntos se resolvían caso por caso.</p>
+
+                        <h3>Equipo de mediación</h3>
+                        <p>Como parte del proceso de inquietudes, se está creando un <strong>equipo de mediación</strong> para apoyar a las personas cuando hay tensión dentro de los departamentos o entre ellos: ayudar a las personas a resolver las cosas, facilitar conversaciones y ofrecer herramientas y formación. Es un espacio de apoyo, no de toma de decisiones. El equipo tiene una persona al frente y necesita una <strong>segunda persona al frente</strong> que ayude a crear el proceso y luego lo dirija. Anna T no esperaba que requiriera mucho tiempo, pero sí alguna experiencia o formación en mediación. Quien esté interesado, o conozca a alguien adecuado, puede contactar con Anna T en Discord.</p>
+
+                        <h2>3. Asambleas generales del 16 de diciembre: preguntas</h2>
+                        <p><strong>Daniel T</strong> abrió el turno de preguntas sobre las asambleas generales y la elección, señalando que había algunos candidatos en la llamada y que probablemente los candidatos también estarían en la asamblea, donde los asociados todavía pueden cambiar su voto.</p>
+                        <p><strong>Si no se aprueba el presupuesto.</strong> Preguntado por Ellen K qué ocurre si no vota suficiente gente sobre el presupuesto, Daniel T dijo que los estatutos exigen que los asociados aprueben el presupuesto, por lo que habría que presentarlo de nuevo, unas dos semanas después, con los asociados votando durante las vacaciones. Pablo V añadió que la asociación no puede gastar cantidades importantes sin un presupuesto aprobado, así que hay que aprobar uno. Daniel T confiaba en que se aprobaría un presupuesto.</p>
+                        <p><strong>Candidaturas.</strong> Pablo V agradeció a todas las personas que se habían presentado como candidatas y valoró positivamente que las elecciones se celebren cada diciembre, para que nadie tenga que esperar mucho para dar el paso, así como la combinación de miembros veteranos de la junta y personas nuevas. Daniel T, como miembro actual de la junta, también dio la bienvenida a los candidatos y a cierto cambio. Dijo que el hecho de que haya más de un candidato por cargo es positivo: quienes resultan elegidos tienen un mandato más claro.</p>
+                        <p><strong>Dos asambleas.</strong> Preguntados por Ellen K por qué hay dos votaciones, Pablo V y Daniel T explicaron, como en la llamada anterior, que la asamblea que se celebra para cubrir los cargos de la junta solo puede tener ese punto en su orden del día. Por ello, los demás puntos, incluida una resolución sobre cómo se celebran las votaciones, van a una asamblea aparte que se celebra justo antes.</p>
+                        <p><strong>Voto en línea.</strong> Preguntado por Cocci si los asociados tienen que asistir a la asamblea, Daniel T confirmó que una modificación anterior de los estatutos permite el voto electrónico: los votos en línea cuentan y los asociados no necesitan asistir en persona.</p>
+                        <p>También se pueden hacer preguntas en el canal de elecciones de Discord. Al cerrar la llamada, Daniel T pidió a todos los asociados que voten y que recuerden a otros asociados que voten.</p>
+
+                        <h2>4. Humans: tareas y comunicación (Cupcake)</h2>
+                        <p>Por invitación de Daniel T y Ellen K, <strong>Cupcake</strong> explicó cómo está cambiando Humans para dar soporte a la nueva estructura. Se ha añadido una función de <strong>tareas</strong> (todavía no se ha publicado ninguna tarea). El objetivo es reducir la barrera para participar: los departamentos enumeran las tareas concretas necesarias para que el evento salga adelante y los voluntarios las asumen. La estructura establece lo que se espera de los departamentos, como una invitación abierta hacia dentro y una comunicación clara hacia fuera, y Humans debería ayudar a que esto sea coherente entre los equipos, dejando a cada equipo la autonomía para decidir cómo trabaja.</p>
+                        <p>A la pregunta de Pablo V sobre dónde está la línea entre una tarea y el trabajo del día a día, Cupcake dijo que lo deciden los departamentos. Los equipos cuyas personas hacen lo mismo todo el año pueden mantenerse en roles; otros pueden publicar una tarea para repartir la carga, por ejemplo, ser anfitrión de una llamada comunitaria dentro de dos semanas. El trabajo durante la producción del evento que dependa de peticiones entre departamentos serán tareas. El objetivo es también evitar el agotamiento repartiendo la carga, por lo que no habrá clasificación de quién ha hecho más tareas.</p>
+                        <p>Cupcake también trabaja en la comunicación entre departamentos y con los barrios, y ha ido recogiendo aportaciones de los equipos sobre turnos, comunicación y barrios. Una petición a los departamentos es que cada uno tenga al menos una <strong>persona de contacto</strong> que consulte los mensajes de forma fiable. Los equipos también han pedido poder contactar con las personas que tienen turnos, por lo que se está considerando exigir un número de teléfono u otro medio de contacto a quienes tengan turnos. Los miembros recibirán un mensaje cuando se actualice la política de privacidad, que también está en la lista. Pablo V sugirió una futura conexión con WhatsApp o Telegram para llegar a las personas que usan menos el correo electrónico. Las ideas son bienvenidas en el hilo de Humans e infraestructura informática de Discord.</p>
+
+                        <h2>5. Otros asuntos</h2>
+                        <p><strong>Ellen K</strong> anunció una <strong>llamada mensual de creatividad de los barrios</strong> a partir del año que viene, con llamadas comunitarias temáticas. Quien tenga un proyecto o algo que quiera compartir está invitado a traerlo.</p>
+
+                        <h2>Decisiones</h2>
+                        <ul>
+                            <li><strong>En esta llamada no se tomó ninguna decisión.</strong> Los resultados sobre la estructura organizativa que se comunicaron procedían de la consulta ya realizada.</li>
+                        </ul>
+
+                        <h2>Acciones pendientes</h2>
+                        <table class="action-table">
+                            <tr><th>Acción</th><th>Responsable</th></tr>
+                            <tr><td>Poner en práctica la estructura organizativa votada</td><td>Grupo de trabajo de Humans</td></tr>
+                            <tr><td>Hacer un vídeo de orientación sobre la estructura para los nuevos voluntarios, y posiblemente un gráfico</td><td>Grupo de trabajo de Estructura Organizativa</td></tr>
+                            <tr><td>Contactar con Anna T en Discord si hay interés en codirigir el equipo de mediación</td><td>Quien tenga experiencia o formación en mediación</td></tr>
+                            <tr><td>Enviar ideas sobre turnos, comunicación y barrios al hilo de Humans e infraestructura informática en Discord</td><td>Todos</td></tr>
+                            <tr><td>Votar en las asambleas generales del 16 de diciembre y recordar a otros asociados que voten</td><td>Asociados</td></tr>
+                        </table>
+
+                        <p><em>Acta preparada a partir de la transcripción de Google Meet, contrastada con una segunda grabación de la llamada.</em></p>
+                    </div>
+                </div>
+
+                <div class="lang-content" data-lang="fr">
+<div class="lang-note">En cas de divergence entre cette version et la version espagnole, la version espagnole pr&eacute;vaut.</div>
+
+                    <div class="attendees">
+                        <strong>Avec Daniel T (président), Pablo V (vice-président), Anna T (groupe de travail Structure organisationnelle), Cupcake (Humans), Ellen K, Cocci et d&rsquo;autres membres de la communauté</strong>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Archives complètes</h3>
+                        <ul>
+                            <li><a href="2026-12-10-community-transcript.html">Transcription complète (en anglais uniquement)</a></li>
+                            <li><a href="../org-structure-2027-survey-summary.html">Structure organisationnelle 2027 : résultats de la consultation</a> &middot; <a href="wg/org-structure.html">Groupe de travail Structure organisationnelle</a> &middot; <a href="wg/elections.html">Groupe de travail Élections</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>Un court appel communautaire présidé par Daniel T, avec deux points à l&rsquo;ordre du jour : les résultats du vote sur la structure organisationnelle et les questions en amont des assemblées générales du 16 décembre. Cupcake a également expliqué comment la plateforme Humans évolue pour soutenir la nouvelle structure. Rien n&rsquo;a été décidé lors de l&rsquo;appel.</p>
+
+                        <div class="key-points">
+                            <h2>Points clés &mdash; en un coup d&rsquo;&oelig;il</h2>
+                            <ul>
+                                <li><strong>Structure organisationnelle :</strong> 55 personnes ont voté. La structure globale (87 %) et la sélection, la révocation et les préoccupations (95 %) ont franchi le seuil des deux tiers et seront mises en œuvre, de même que les rôles rémunérés de gestion de projet (80 %). La rémunération de membres de la communauté pour certains rôles n&rsquo;a pas atteint les deux tiers et n&rsquo;ira pas de l&rsquo;avant.</li>
+                                <li><strong>La mise en œuvre passe au groupe de travail Humans.</strong> La structure n&rsquo;a pas été soumise au vote d&rsquo;une assemblée générale afin de pouvoir être ajustée si certaines parties ne fonctionnent pas dans la pratique. Le groupe de travail Structure organisationnelle réalisera une vidéo d&rsquo;orientation, et éventuellement un graphique, à l&rsquo;issue de son activité.</li>
+                                <li><strong>Une équipe de médiation est en cours de création</strong> pour soutenir les personnes et les départements en cas de conflit interpersonnel et pour la facilitation. Elle ne prend pas de décisions. On recherche une seconde personne responsable, avec une certaine expérience ou formation en médiation.</li>
+                                <li><strong>Assemblées générales :</strong> les asociados ont été invités à voter, en ligne via Humans, et à rappeler aux autres asociados de voter. Les asociados n&rsquo;ont pas besoin d&rsquo;assister à l&rsquo;assemblée pour que leur vote en ligne soit pris en compte.</li>
+                                <li><strong>Humans :</strong> une fonctionnalité de tâches a été ajoutée, afin que les départements publient des tâches concrètes que les bénévoles prennent en charge. Les départements choisissent de travailler avec des rôles ou des tâches, et chaque département a besoin d&rsquo;une personne de contact.</li>
+                                <li><strong>Nouveau site :</strong> une demande d&rsquo;autorisation a été déposée et une réponse était attendue en décembre. Aucune décision n&rsquo;a été prise.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Avant l&rsquo;ordre du jour : le nouveau site (Pablo V)</h2>
+                        <p>Interrogé par Anna T sur le point de savoir si le prochain événement aurait lieu sur le nouveau site, <strong>Pablo V</strong> a répondu que cela n&rsquo;était pas encore connu. Une demande d&rsquo;autorisation a été déposée et une réponse était attendue en décembre. Si la réponse est positive, une option serait de louer d&rsquo;abord le site et de l&rsquo;essayer, ce qui représenterait beaucoup de travail pour les barrios et pour l&rsquo;organisation. Aucune décision n&rsquo;a été prise ; l&rsquo;autorisation est toujours attendue.</p>
+
+                        <h2>2. Structure organisationnelle : résultats du vote (Anna T)</h2>
+                        <p><strong>Anna T</strong> a présenté les résultats, qui sont publiés sur le site web. Le groupe de travail a d&rsquo;abord mené un questionnaire, élaboré la proposition lors de l&rsquo;ALM avec les contributions de nombreuses personnes, puis l&rsquo;a soumise au vote. <strong>55 personnes</strong> ont voté, beaucoup en ajoutant des commentaires. Tout ce que contenait la proposition, sauf une partie, a franchi le seuil convenu des <strong>deux tiers</strong> :</p>
+                        <ul>
+                            <li><strong>La structure globale</strong> a été soutenue par 87 % et sera désormais mise en œuvre.</li>
+                            <li><strong>La sélection, la révocation et les préoccupations</strong> ont été soutenues par 95 %.</li>
+                            <li><strong>Les rôles de gestion de projet</strong>, qui sont des rôles rémunérés, surtout pendant l&rsquo;événement et en partie dans la phase de préparation, ont été soutenus par 80 %.</li>
+                            <li><strong>La rémunération de personnes de la communauté pour certains rôles</strong> n&rsquo;a pas atteint les deux tiers. C&rsquo;est une idée qui doit être développée, avec des complications liées aux permis de travail et à la nature de l&rsquo;organisation qu&rsquo;est l&rsquo;association, et elle n&rsquo;ira donc pas de l&rsquo;avant.</li>
+                            <li><strong>Les remboursements de frais de déplacement pour le montage et le démontage</strong> fonctionneront à peu près comme en 2026.</li>
+                        </ul>
+                        <p>La mise en œuvre passe désormais au <strong>groupe de travail Humans</strong>. Pour clore son propre travail, le groupe de travail Structure organisationnelle réalisera une <strong>vidéo d&rsquo;orientation</strong> expliquant la structure aux personnes qui rejoignent l&rsquo;événement comme bénévoles, et éventuellement un graphique. Anna T a expliqué que la structure n&rsquo;avait délibérément pas été soumise au vote d&rsquo;une assemblée générale, afin qu&rsquo;elle ne devienne pas rigide : ce qui a été voté sera mis en œuvre tel qu&rsquo;il a été voté, mais si certaines parties s&rsquo;avèrent ne pas fonctionner dans la pratique, par exemple s&rsquo;il est trop lent pour les personnes d&rsquo;accéder aux rôles, la communauté sera de nouveau consultée.</p>
+                        <p><strong>Pablo V</strong> s&rsquo;est félicité que des principes tels que la sélection et la révocation soient consignés par écrit avec l&rsquo;avis de la communauté, alors que les questions étaient auparavant réglées au cas par cas.</p>
+
+                        <h3>Équipe de médiation</h3>
+                        <p>Dans le cadre du processus des préoccupations, une <strong>équipe de médiation</strong> est en cours de création pour soutenir les personnes en cas de tension au sein des départements ou entre eux : aider les personnes à résoudre les situations, faciliter les conversations, et proposer des outils et de la formation. C&rsquo;est un espace de soutien, pas de décision. L&rsquo;équipe a une personne responsable et a besoin d&rsquo;une <strong>seconde personne responsable</strong> pour aider à créer le processus puis le mettre en œuvre. Anna T ne s&rsquo;attendait pas à ce que cela prenne beaucoup de temps, mais cela demande une certaine expérience ou formation en médiation. Toute personne intéressée, ou qui connaît quelqu&rsquo;un qui conviendrait, peut contacter Anna T sur Discord.</p>
+
+                        <h2>3. Assemblées générales du 16 décembre : questions</h2>
+                        <p><strong>Daniel T</strong> a ouvert la parole aux questions sur les assemblées générales et l&rsquo;élection, en notant que certains candidats étaient présents à l&rsquo;appel et que les candidats seraient probablement aussi présents à l&rsquo;assemblée, où les asociados peuvent encore modifier leur vote.</p>
+                        <p><strong>Si le budget n&rsquo;est pas approuvé.</strong> À Ellen K qui demandait ce qui se passe si trop peu de personnes votent sur le budget, Daniel T a répondu que les statuts exigent que les asociados approuvent le budget ; il faudrait donc le soumettre à nouveau, environ deux semaines plus tard, les asociados votant pendant les vacances. Pablo V a ajouté que l&rsquo;association ne peut pas dépenser de sommes importantes sans budget approuvé, et qu&rsquo;il faut donc en faire adopter un. Daniel T était confiant qu&rsquo;un budget serait adopté.</p>
+                        <p><strong>Candidatures.</strong> Pablo V a remercié toutes les personnes qui s&rsquo;étaient présentées comme candidates et s&rsquo;est félicité que les élections aient lieu chaque décembre, afin que les gens n&rsquo;aient pas longtemps à attendre pour se lancer, ainsi que du mélange de membres expérimentés du conseil et de nouvelles personnes. Daniel T, en tant que membre actuel du conseil, a lui aussi salué les candidats et un certain renouvellement. Il a dit que plus d&rsquo;un candidat par poste est positif : les personnes élues disposent d&rsquo;un mandat plus clair.</p>
+                        <p><strong>Deux assemblées.</strong> À Ellen K qui demandait pourquoi il y a deux votes, Pablo V et Daniel T ont expliqué, comme lors de l&rsquo;appel précédent, que l&rsquo;assemblée tenue pour pourvoir les postes du conseil ne peut avoir que ce point à son ordre du jour. Les autres points, dont une résolution sur la manière dont les votes sont organisés, sont donc renvoyés à une assemblée distincte tenue juste avant.</p>
+                        <p><strong>Vote en ligne.</strong> À Cocci qui demandait si les asociados doivent assister à l&rsquo;assemblée, Daniel T a confirmé qu&rsquo;une modification antérieure des statuts autorise le vote électronique : les votes en ligne comptent, et les asociados n&rsquo;ont pas besoin d&rsquo;être présents en personne.</p>
+                        <p>Des questions peuvent aussi être posées dans le canal des élections sur Discord. En clôturant l&rsquo;appel, Daniel T a demandé à chaque asociado de voter et de rappeler aux autres asociados de voter.</p>
+
+                        <h2>4. Humans : tâches et communication (Cupcake)</h2>
+                        <p>À l’invitation de Daniel T et Ellen K, <strong>Cupcake</strong> a expliqué comment Humans évolue pour soutenir la nouvelle structure. Une fonctionnalité de <strong>tâches</strong> a été ajoutée (aucune tâche n&rsquo;a encore été publiée). L&rsquo;objectif est d&rsquo;abaisser le seuil de participation : les départements listent les tâches concrètes nécessaires pour que l&rsquo;événement ait lieu, et les bénévoles les prennent en charge. La structure précise ce qui est attendu des départements, comme une invitation ouverte vers l&rsquo;intérieur et une communication claire vers l&rsquo;extérieur, et Humans devrait aider à rendre cela cohérent d&rsquo;une équipe à l&rsquo;autre tout en laissant aux équipes l&rsquo;autonomie de décider de leur manière de travailler.</p>
+                        <p>À la question de Pablo V sur la frontière entre une tâche et le travail quotidien, Cupcake a répondu que ce sont les départements qui décident. Les équipes dont les membres font la même chose toute l&rsquo;année peuvent s&rsquo;en tenir aux rôles ; les autres peuvent publier une tâche pour répartir la charge, par exemple animer un appel communautaire dans deux semaines. Le travail pendant la production de l&rsquo;événement qui dépend de demandes entre départements prendra la forme de tâches. L&rsquo;objectif est aussi de prévenir l&rsquo;épuisement en répartissant la charge, de sorte qu&rsquo;il n&rsquo;y aura pas de classement de ceux qui ont accompli le plus de tâches.</p>
+                        <p>Cupcake travaille aussi sur la communication entre les départements et avec les barrios, et a recueilli les contributions des équipes sur les shifts, la communication et les barrios. Une demande faite aux départements est que chacun ait au moins une <strong>personne de contact</strong> qui consulte les messages de manière fiable. Les équipes ont aussi demandé à pouvoir contacter les personnes en service, de sorte que l&rsquo;obligation de fournir un numéro de téléphone ou un autre moyen de contact pour les personnes ayant un shift est à l&rsquo;étude. Les membres recevront un message lorsque la politique de confidentialité sera mise à jour, ce qui figure également sur la liste. Pablo V a suggéré une future connexion avec WhatsApp ou Telegram pour joindre les personnes moins souvent présentes sur la messagerie électronique. Les idées sont les bienvenues dans le fil Humans et infrastructure informatique sur Discord.</p>
+
+                        <h2>5. Divers</h2>
+                        <p><strong>Ellen K</strong> a annoncé un <strong>appel mensuel de créativité des barrios</strong> à partir de l&rsquo;année prochaine, avec des appels communautaires thématiques. Toute personne ayant un projet ou quelque chose à partager est invitée à l&rsquo;apporter.</p>
+
+                        <h2>Décisions</h2>
+                        <ul>
+                            <li><strong>Aucune décision n&rsquo;a été prise lors de cet appel.</strong> Les résultats sur la structure organisationnelle qui ont été présentés provenaient de la consultation déjà menée.</li>
+                        </ul>
+
+                        <h2>Actions à mener</h2>
+                        <table class="action-table">
+                            <tr><th>Action</th><th>Responsable</th></tr>
+                            <tr><td>Mettre en œuvre la structure organisationnelle votée</td><td>Groupe de travail Humans</td></tr>
+                            <tr><td>Réaliser une vidéo d&rsquo;orientation sur la structure à l&rsquo;intention des nouveaux bénévoles, et éventuellement un graphique</td><td>Groupe de travail Structure organisationnelle</td></tr>
+                            <tr><td>Contacter Anna T sur Discord en cas d&rsquo;intérêt pour codiriger l&rsquo;équipe de médiation</td><td>Toute personne ayant une expérience ou une formation en médiation</td></tr>
+                            <tr><td>Envoyer des idées sur les shifts, la communication et les barrios au fil Humans et infrastructure informatique sur Discord</td><td>Tout le monde</td></tr>
+                            <tr><td>Voter aux assemblées générales du 16 décembre et rappeler aux autres asociados de voter</td><td>Asociados</td></tr>
+                        </table>
+
+                        <p><em>Compte rendu établi à partir de la transcription Google Meet, vérifié par rapport à un second enregistrement de l&rsquo;appel.</em></p>
+                    </div>
+                </div>
+
+                <div class="lang-content" data-lang="it">
+<div class="lang-note">In caso di discrepanze tra questa versione e la versione spagnola, prevarr&agrave; la versione spagnola.</div>
+
+                    <div class="attendees">
+                        <strong>Con Daniel T (presidente), Pablo V (vicepresidente), Anna T (gruppo di lavoro Struttura organizzativa), Cupcake (Humans), Ellen K, Cocci e altri membri della comunità</strong>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Documentazione completa</h3>
+                        <ul>
+                            <li><a href="2026-12-10-community-transcript.html">Trascrizione completa (solo in inglese)</a></li>
+                            <li><a href="../org-structure-2027-survey-summary.html">Struttura organizzativa 2027: risultati della consultazione</a> &middot; <a href="wg/org-structure.html">Gruppo di lavoro Struttura organizzativa</a> &middot; <a href="wg/elections.html">Gruppo di lavoro Elezioni</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>Una breve chiamata della comunità presieduta da Daniel T, con due punti all&rsquo;ordine del giorno: i risultati del voto sulla struttura organizzativa e le domande in vista delle assemblee generali del 16 dicembre. Cupcake ha inoltre spiegato come la piattaforma Humans sta cambiando per supportare la nuova struttura. Durante la chiamata non è stato deciso nulla.</p>
+
+                        <div class="key-points">
+                            <h2>Punti chiave &mdash; in sintesi</h2>
+                            <ul>
+                                <li><strong>Struttura organizzativa:</strong> hanno votato 55 persone. La struttura complessiva (87%) e la selezione, la revoca e le preoccupazioni (95%) hanno superato la soglia dei due terzi e saranno attuate, così come i ruoli retribuiti di gestione dei progetti (80%). Retribuire membri della comunità per determinati ruoli non ha raggiunto i due terzi e non andrà avanti.</li>
+                                <li><strong>L&rsquo;attuazione passa al gruppo di lavoro Humans.</strong> La struttura non è stata sottoposta al voto di un&rsquo;assemblea generale, in modo da poterla modificare se alcune parti non funzionano nella pratica. Il gruppo di lavoro Struttura organizzativa realizzerà un video di orientamento, ed eventualmente una grafica, nel concludere la propria attività.</li>
+                                <li><strong>Si sta costituendo un team di mediazione</strong> per supportare persone e dipartimenti in caso di conflitti interpersonali e per la facilitazione. Non prende decisioni. Si cerca una seconda persona responsabile con una certa esperienza o formazione in mediazione.</li>
+                                <li><strong>Assemblee generali:</strong> gli asociados sono stati invitati a votare, online tramite Humans, e a ricordare agli altri asociados di votare. Gli asociados non devono partecipare all&rsquo;assemblea perché il loro voto online conti.</li>
+                                <li><strong>Humans:</strong> è stata aggiunta una funzione di attività, così i dipartimenti possono pubblicare attività concrete che i volontari prendono in carico. I dipartimenti scelgono se lavorare con ruoli o con attività, e ogni dipartimento ha bisogno di una persona di contatto.</li>
+                                <li><strong>Nuovo sito:</strong> è stata presentata una richiesta di autorizzazione e una risposta era attesa a dicembre. Non è stata presa alcuna decisione.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Prima dell&rsquo;ordine del giorno: il nuovo sito (Pablo V)</h2>
+                        <p>Alla domanda di Anna T se il prossimo evento si sarebbe svolto nel nuovo sito, <strong>Pablo V</strong> ha risposto che non era ancora noto. È stata presentata una richiesta di autorizzazione e una risposta era attesa a dicembre. Se la risposta è positiva, una possibilità è affittare prima il sito e provarlo, il che comporterebbe molto lavoro per i barrios e per l&rsquo;organizzazione. Non è stata presa alcuna decisione; l&rsquo;autorizzazione è ancora in attesa.</p>
+
+                        <h2>2. Struttura organizzativa: risultati del voto (Anna T)</h2>
+                        <p><strong>Anna T</strong> ha presentato i risultati, che sono pubblicati sul sito web. Il gruppo di lavoro ha prima condotto un questionario, ha sviluppato la proposta all&rsquo;ALM con i contributi di molte persone e poi l&rsquo;ha sottoposta al voto. Hanno votato <strong>55 persone</strong>, molte con commenti. Tutto ciò che era nella proposta, tranne una parte, ha superato la soglia concordata dei <strong>due terzi</strong>:</p>
+                        <ul>
+                            <li><strong>La struttura complessiva</strong> è stata sostenuta dall&rsquo;87% e sarà ora attuata.</li>
+                            <li><strong>La selezione, la revoca e le preoccupazioni</strong> sono state sostenute dal 95%.</li>
+                            <li><strong>I ruoli di gestione dei progetti</strong>, che sono ruoli retribuiti, soprattutto durante l&rsquo;evento e in parte nella fase di preparazione, sono stati sostenuti dall&rsquo;80%.</li>
+                            <li><strong>Retribuire persone della comunità per determinati ruoli</strong> non ha raggiunto i due terzi. È un&rsquo;idea che va sviluppata, con complicazioni legate ai permessi di lavoro e al tipo di organizzazione che è l&rsquo;associazione, quindi non andrà avanti.</li>
+                            <li><strong>I rimborsi di viaggio per montaggio e smontaggio</strong> funzioneranno più o meno come nel 2026.</li>
+                        </ul>
+                        <p>L&rsquo;attuazione passa ora al <strong>gruppo di lavoro Humans</strong>. Per concludere il proprio lavoro, il gruppo di lavoro Struttura organizzativa realizzerà un <strong>video di orientamento</strong> che spieghi la struttura alle persone che si uniscono come volontarie, ed eventualmente una grafica. Anna T ha spiegato che la struttura non è stata sottoposta di proposito al voto di un&rsquo;assemblea generale, perché non diventi rigida: ciò che è stato votato sarà attuato così come è stato votato, ma se alcune parti si rivelassero non funzionare nella pratica, per esempio se è troppo lento per le persone passare ai ruoli, la comunità sarà consultata di nuovo.</p>
+                        <p><strong>Pablo V</strong> ha accolto con favore il fatto che principi come la selezione e la revoca vengano messi per iscritto insieme alle opinioni della comunità, mentre prima le questioni venivano risolte caso per caso.</p>
+
+                        <h3>Team di mediazione</h3>
+                        <p>Nell&rsquo;ambito del processo delle preoccupazioni, si sta costituendo un <strong>team di mediazione</strong> per supportare le persone quando c&rsquo;è tensione all&rsquo;interno dei dipartimenti o tra di essi: aiutare le persone a risolvere le questioni, facilitare le conversazioni e offrire strumenti e formazione. È uno spazio di supporto, non decisionale. Il team ha una persona responsabile e ha bisogno di una <strong>seconda persona responsabile</strong> che aiuti a creare il processo e poi lo gestisca. Anna T non prevedeva che richiedesse molto tempo, ma serve una certa esperienza o formazione in mediazione. Chiunque sia interessato, o conosca qualcuno di adatto, può contattare Anna T su Discord.</p>
+
+                        <h2>3. Assemblee generali del 16 dicembre: domande</h2>
+                        <p><strong>Daniel T</strong> ha aperto la discussione alle domande sulle assemblee generali e sull&rsquo;elezione, osservando che alcuni candidati erano presenti alla chiamata e che probabilmente i candidati sarebbero stati presenti anche all&rsquo;assemblea, dove gli asociados possono ancora cambiare il proprio voto.</p>
+                        <p><strong>Se il bilancio non viene approvato.</strong> Alla domanda di Ellen K su cosa accade se non votano abbastanza persone sul bilancio, Daniel T ha detto che lo statuto richiede che gli asociados approvino il bilancio, quindi dovrebbe essere ripresentato, circa due settimane dopo, con gli asociados che votano durante le festività. Pablo V ha aggiunto che l&rsquo;associazione non può spendere somme importanti senza un bilancio approvato, quindi bisogna farne approvare uno. Daniel T era fiducioso che un bilancio sarebbe stato approvato.</p>
+                        <p><strong>Candidati.</strong> Pablo V ha ringraziato tutte le persone che si erano candidate e ha accolto con favore il fatto che le elezioni si tengano ogni dicembre, così che le persone non debbano aspettare a lungo per farsi avanti, e il mix di membri esperti del consiglio direttivo e di persone nuove. Daniel T, in quanto attuale membro del consiglio direttivo, ha dato il benvenuto anche lui ai candidati e a un po&rsquo; di cambiamento. Ha detto che più di un candidato per ogni posizione è positivo: chi viene eletto ha un mandato più chiaro.</p>
+                        <p><strong>Due assemblee.</strong> Alla domanda di Ellen K sul perché ci siano due votazioni, Pablo V e Daniel T hanno spiegato, come nella chiamata precedente, che l&rsquo;assemblea tenuta per coprire le cariche del consiglio direttivo può avere all&rsquo;ordine del giorno solo quel punto. Gli altri punti, compresa una risoluzione su come si svolgono le votazioni, vanno quindi a un&rsquo;assemblea separata tenuta subito prima.</p>
+                        <p><strong>Voto online.</strong> Alla domanda di Cocci se gli asociados debbano partecipare all&rsquo;assemblea, Daniel T ha confermato che una precedente modifica dello statuto consente il voto elettronico: i voti online contano e gli asociados non devono partecipare di persona.</p>
+                        <p>Le domande si possono fare anche nel canale delle elezioni su Discord. Chiudendo la chiamata, Daniel T ha chiesto a ogni asociado di votare e di ricordare agli altri asociados di votare.</p>
+
+                        <h2>4. Humans: attività e comunicazione (Cupcake)</h2>
+                        <p>Su invito di Daniel T ed Ellen K, <strong>Cupcake</strong> ha spiegato come Humans sta cambiando per supportare la nuova struttura. È stata aggiunta una funzione di <strong>attività</strong> (non è ancora stata pubblicata alcuna attività). L&rsquo;obiettivo è abbassare la soglia per partecipare: i dipartimenti elencano le attività concrete necessarie per realizzare l&rsquo;evento e i volontari le prendono in carico. La struttura stabilisce cosa ci si aspetta dai dipartimenti, come un invito aperto verso l&rsquo;interno e una comunicazione chiara verso l&rsquo;esterno, e Humans dovrebbe aiutare a renderlo coerente tra i team, lasciando ai team l&rsquo;autonomia di decidere come lavorare.</p>
+                        <p>Alla domanda di Pablo V su dove stia il confine tra un&rsquo;attività e il lavoro quotidiano, Cupcake ha risposto che decidono i dipartimenti. I team le cui persone fanno la stessa cosa tutto l&rsquo;anno possono restare sui ruoli; altri possono pubblicare un&rsquo;attività per distribuire il carico, per esempio condurre una chiamata della comunità tra due settimane. Il lavoro durante la produzione dell&rsquo;evento che dipende da richieste tra dipartimenti sarà gestito come attività. L&rsquo;obiettivo è anche prevenire il burnout distribuendo il carico, quindi non ci sarà una classifica di chi ha svolto più attività.</p>
+                        <p>Cupcake sta lavorando anche sulla comunicazione tra i dipartimenti e con i barrios, e ha raccolto i contributi dei team su turni, comunicazione e barrios. Una richiesta ai dipartimenti è che ciascuno abbia almeno una <strong>persona di contatto</strong> che controlli i messaggi in modo affidabile. I team hanno anche chiesto di poter contattare le persone di turno, quindi si sta valutando di richiedere un numero di telefono o un altro metodo di contatto a chi ha un turno. I membri riceveranno un messaggio quando verrà aggiornata l&rsquo;informativa sulla privacy, che è anch&rsquo;essa nell&rsquo;elenco. Pablo V ha suggerito un futuro collegamento con WhatsApp o Telegram per raggiungere le persone che usano meno spesso l&rsquo;e-mail. Le idee sono benvenute nel thread su Humans e infrastruttura IT su Discord.</p>
+
+                        <h2>5. Varie ed eventuali</h2>
+                        <p><strong>Ellen K</strong> ha annunciato una <strong>chiamata mensile sulla creatività dei barrios</strong> a partire dal prossimo anno, con chiamate della comunità a tema. Chiunque abbia un progetto o qualcosa che vorrebbe condividere è invitato a portarlo.</p>
+
+                        <h2>Decisioni</h2>
+                        <ul>
+                            <li><strong>In questa chiamata non è stata presa alcuna decisione.</strong> I risultati sulla struttura organizzativa riferiti provenivano dalla consultazione già svolta.</li>
+                        </ul>
+
+                        <h2>Azioni da intraprendere</h2>
+                        <table class="action-table">
+                            <tr><th>Azione</th><th>Responsabile</th></tr>
+                            <tr><td>Attuare la struttura organizzativa votata</td><td>Gruppo di lavoro Humans</td></tr>
+                            <tr><td>Realizzare un video di orientamento sulla struttura per i nuovi volontari, ed eventualmente una grafica</td><td>Gruppo di lavoro Struttura organizzativa</td></tr>
+                            <tr><td>Contattare Anna T su Discord se si è interessati a co-guidare il team di mediazione</td><td>Chiunque abbia esperienza o formazione in mediazione</td></tr>
+                            <tr><td>Inviare idee su turni, comunicazione e barrios al thread su Humans e infrastruttura IT su Discord</td><td>Tutti</td></tr>
+                            <tr><td>Votare alle assemblee generali del 16 dicembre e ricordare agli altri asociados di votare</td><td>Asociados</td></tr>
+                        </table>
+
+                        <p><em>Verbale redatto a partire dalla trascrizione di Google Meet, verificata con una seconda registrazione della chiamata.</em></p>
+                    </div>
+                </div>
+
+                <div class="lang-content" data-lang="de">
+<div class="lang-note">Bei Diskrepanzen zwischen dieser Version und der spanischen Version hat die spanische Version Vorrang.</div>
+
+                    <div class="attendees">
+                        <strong>Mit Daniel T (Präsident), Pablo V (Vizepräsident), Anna T (Arbeitsgruppe Organisationsstruktur), Cupcake (Humans), Ellen K, Cocci und weiteren Mitgliedern der Community</strong>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Vollständige Unterlagen</h3>
+                        <ul>
+                            <li><a href="2026-12-10-community-transcript.html">Vollständiges Transkript (nur auf Englisch)</a></li>
+                            <li><a href="../org-structure-2027-survey-summary.html">Organisationsstruktur 2027: Ergebnisse der Konsultation</a> &middot; <a href="wg/org-structure.html">Arbeitsgruppe Organisationsstruktur</a> &middot; <a href="wg/elections.html">Arbeitsgruppe Wahlen</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>Ein kurzer Community-Call unter dem Vorsitz von Daniel T mit zwei Tagesordnungspunkten: den Ergebnissen der Abstimmung über die Organisationsstruktur und Fragen im Vorfeld der Generalversammlungen am 16. Dezember. Cupcake erklärte außerdem, wie sich die Plattform Humans verändert, um die neue Struktur zu unterstützen. Im Call wurde nichts beschlossen.</p>
+
+                        <div class="key-points">
+                            <h2>Kernpunkte &mdash; auf einen Blick</h2>
+                            <ul>
+                                <li><strong>Organisationsstruktur:</strong> 55 Personen haben abgestimmt. Die Gesamtstruktur (87 %) sowie Auswahl, Abwahl und Anliegen (95 %) haben die Zweidrittelhürde genommen und werden umgesetzt, ebenso die bezahlten Rollen im Projektmanagement (80 %). Die Bezahlung von Community-Mitgliedern für bestimmte Rollen hat die Zweidrittelmehrheit nicht erreicht und wird nicht weiterverfolgt.</li>
+                                <li><strong>Die Umsetzung geht an die Arbeitsgruppe Humans.</strong> Die Struktur wurde nicht einer Generalversammlung zur Abstimmung vorgelegt, damit sie angepasst werden kann, falls Teile in der Praxis nicht funktionieren. Die Arbeitsgruppe Organisationsstruktur wird beim Auslaufen ihrer Arbeit ein Orientierungsvideo erstellen, möglicherweise auch eine Grafik.</li>
+                                <li><strong>Ein Mediationsteam wird aufgebaut</strong>, um Personen und Abteilungen bei zwischenmenschlichen Konflikten und bei der Moderation zu unterstützen. Es trifft keine Entscheidungen. Gesucht wird eine zweite verantwortliche Person mit etwas Erfahrung oder Ausbildung in Mediation.</li>
+                                <li><strong>Generalversammlungen:</strong> Die asociados wurden gebeten, online über Humans abzustimmen und andere asociados daran zu erinnern. Die asociados müssen nicht an der Versammlung teilnehmen, damit ihre Online-Stimme zählt.</li>
+                                <li><strong>Humans:</strong> Es wurde eine Aufgabenfunktion hinzugefügt, sodass Abteilungen konkrete Aufgaben einstellen können, die Freiwillige übernehmen. Die Abteilungen wählen, ob sie mit Rollen oder mit Aufgaben arbeiten, und jede Abteilung braucht eine Kontaktperson.</li>
+                                <li><strong>Neues Gelände:</strong> Ein Genehmigungsantrag wurde gestellt, und eine Antwort wurde im Dezember erwartet. Es wurde keine Entscheidung getroffen.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Vor der Tagesordnung: das neue Gelände (Pablo V)</h2>
+                        <p>Auf die Frage von Anna T, ob die nächste Veranstaltung auf dem neuen Gelände stattfinden werde, sagte <strong>Pablo V</strong>, das sei noch nicht bekannt. Ein Genehmigungsantrag wurde gestellt, und eine Antwort wurde im Dezember erwartet. Falls die Antwort positiv ist, besteht eine Möglichkeit darin, das Gelände zunächst zu mieten und auszuprobieren, was für die barrios und die Organisation viel Arbeit bedeuten würde. Es wurde keine Entscheidung getroffen; die Genehmigung steht noch aus.</p>
+
+                        <h2>2. Organisationsstruktur: Ergebnisse der Abstimmung (Anna T)</h2>
+                        <p><strong>Anna T</strong> stellte die Ergebnisse vor, die auf der Website veröffentlicht sind. Die Arbeitsgruppe führte zuerst eine Umfrage durch, entwickelte den Vorschlag beim ALM mit Beiträgen vieler Personen weiter und stellte ihn dann zur Abstimmung. <strong>55 Personen</strong> stimmten ab, viele mit Kommentaren. Alles im Vorschlag bis auf einen Teil nahm die vereinbarte <strong>Zweidrittel</strong>-Hürde:</p>
+                        <ul>
+                            <li><strong>Die Gesamtstruktur</strong> wurde von 87 % unterstützt und wird nun umgesetzt.</li>
+                            <li><strong>Auswahl, Abwahl und Anliegen</strong> wurden von 95 % unterstützt.</li>
+                            <li><strong>Die Rollen im Projektmanagement</strong>, also bezahlte Rollen, überwiegend während der Veranstaltung und teilweise in der Vorbereitung darauf, wurden von 80 % unterstützt.</li>
+                            <li><strong>Die Bezahlung von Personen aus der Community für bestimmte Rollen</strong> erreichte keine Zweidrittelmehrheit. Es ist eine Idee, die weiterentwickelt werden muss, mit Komplikationen rund um Arbeitserlaubnisse und darum, was für eine Organisation der Verein ist; sie wird daher nicht weiterverfolgt.</li>
+                            <li><strong>Die Reisekostenerstattungen für Aufbau und Abbau</strong> werden mehr oder weniger wie 2026 funktionieren.</li>
+                        </ul>
+                        <p>Die Umsetzung geht nun an die <strong>Arbeitsgruppe Humans</strong>. Um ihre eigene Arbeit abzuschließen, wird die Arbeitsgruppe Organisationsstruktur ein <strong>Orientierungsvideo</strong> erstellen, das die Struktur Personen erklärt, die als Freiwillige dazukommen, und möglicherweise eine Grafik. Anna T erklärte, die Struktur sei bewusst nicht einer Generalversammlung zur Abstimmung vorgelegt worden, damit sie nicht starr wird: Was abgestimmt wurde, wird wie abgestimmt umgesetzt, aber wenn sich Teile in der Praxis als nicht funktionierend erweisen, zum Beispiel wenn der Wechsel in Rollen für die Menschen zu langsam ist, wird die Community erneut befragt.</p>
+                        <p><strong>Pablo V</strong> begrüßte es, dass Grundsätze wie Auswahl und Abwahl zusammen mit den Ansichten der Community schriftlich festgehalten werden, wo Angelegenheiten zuvor von Fall zu Fall entschieden wurden.</p>
+
+                        <h3>Mediationsteam</h3>
+                        <p>Im Rahmen des Verfahrens für Anliegen wird ein <strong>Mediationsteam</strong> aufgebaut, das Personen unterstützt, wenn es Spannungen innerhalb von Abteilungen oder zwischen ihnen gibt: Menschen dabei helfen, Dinge zu klären, Gespräche moderieren und Werkzeuge und Schulung anbieten. Es ist ein Unterstützungsraum, kein Entscheidungsraum. Das Team hat eine verantwortliche Person und braucht eine <strong>zweite verantwortliche Person</strong>, die hilft, das Verfahren aufzubauen und es dann zu betreiben. Anna T erwartete nicht, dass es viel Zeit kostet, aber es braucht etwas Erfahrung oder Ausbildung in Mediation. Wer interessiert ist oder jemanden kennt, der geeignet wäre, kann Anna T auf Discord kontaktieren.</p>
+
+                        <h2>3. Generalversammlungen am 16. Dezember: Fragen</h2>
+                        <p><strong>Daniel T</strong> eröffnete die Fragerunde zu den Generalversammlungen und zur Wahl und merkte an, dass einige Kandidierende im Call seien und Kandidierende wahrscheinlich auch bei der Versammlung sein würden, wo die asociados ihre Stimme noch ändern können.</p>
+                        <p><strong>Wenn das Budget nicht genehmigt wird.</strong> Auf die Frage von Ellen K, was passiert, wenn nicht genug Personen über das Budget abstimmen, sagte Daniel T, die Satzung verlange, dass die asociados das Budget genehmigen; es müsste daher etwa zwei Wochen später erneut vorgelegt werden, wobei die asociados über die Feiertage abstimmen würden. Pablo V ergänzte, der Verein könne ohne genehmigtes Budget keine größeren Beträge ausgeben, sodass eines beschlossen werden müsse. Daniel T war zuversichtlich, dass ein Budget beschlossen würde.</p>
+                        <p><strong>Kandidierende.</strong> Pablo V dankte allen, die kandidiert hatten, und begrüßte, dass die Wahlen jedes Jahr im Dezember stattfinden, damit niemand lange warten muss, um sich zur Verfügung zu stellen, sowie die Mischung aus erfahrenen Vorstandsmitgliedern und neuen Personen. Daniel T begrüßte als bestehendes Vorstandsmitglied ebenfalls die Kandidierenden und etwas Veränderung. Er sagte, mehr als ein Kandidierender pro Position sei positiv: Wer gewählt wird, hat ein klareres Mandat.</p>
+                        <p><strong>Zwei Versammlungen.</strong> Auf die Frage von Ellen K, warum es zwei Abstimmungen gibt, erklärten Pablo V und Daniel T wie im vorherigen Call, dass die Versammlung zur Besetzung der Vorstandsposten nur diesen einen Punkt auf der Tagesordnung haben kann. Andere Punkte, darunter eine Resolution dazu, wie Abstimmungen durchgeführt werden, kommen deshalb in eine gesonderte Versammlung, die unmittelbar davor stattfindet.</p>
+                        <p><strong>Online-Abstimmung.</strong> Auf die Frage von Cocci, ob die asociados an der Versammlung teilnehmen müssen, bestätigte Daniel T, dass eine frühere Satzungsänderung die elektronische Abstimmung erlaubt: Online-Stimmen zählen, und die asociados müssen nicht persönlich teilnehmen.</p>
+                        <p>Fragen können auch im Wahlkanal auf Discord gestellt werden. Zum Abschluss des Calls bat Daniel T alle asociados, abzustimmen und andere asociados daran zu erinnern.</p>
+
+                        <h2>4. Humans: Aufgaben und Kommunikation (Cupcake)</h2>
+                        <p>Von Daniel T und Ellen K eingeladen, erklärte <strong>Cupcake</strong>, wie sich Humans verändert, um die neue Struktur zu unterstützen. Eine Funktion für <strong>Aufgaben</strong> wurde hinzugefügt (bisher wurden noch keine Aufgaben eingestellt). Ziel ist es, die Schwelle für die Mitarbeit zu senken: Die Abteilungen listen die konkreten Aufgaben auf, die nötig sind, damit die Veranstaltung zustande kommt, und Freiwillige übernehmen sie. Die Struktur legt fest, was von den Abteilungen erwartet wird, etwa eine offene Einladung nach innen und klare Kommunikation nach außen, und Humans soll helfen, dies teamübergreifend einheitlich zu gestalten, während den Teams die Autonomie bleibt, selbst zu entscheiden, wie sie arbeiten.</p>
+                        <p>Auf die Frage von Pablo V, wo die Grenze zwischen einer Aufgabe und der alltäglichen Arbeit verläuft, sagte Cupcake, das entscheiden die Abteilungen. Teams, deren Mitglieder das ganze Jahr dasselbe tun, können bei Rollen bleiben; andere können eine Aufgabe einstellen, um die Last zu verteilen, zum Beispiel einen Community-Call in zwei Wochen zu moderieren. Arbeit während der Produktion der Veranstaltung, die von Anfragen zwischen Abteilungen abhängt, wird in Form von Aufgaben erledigt. Ziel ist auch, Burnout durch die Verteilung der Last zu verhindern, weshalb es keine Rangliste geben wird, wer die meisten Aufgaben erledigt hat.</p>
+                        <p>Cupcake arbeitet außerdem an der Kommunikation zwischen den Abteilungen und mit den barrios und hat Beiträge der Teams zu Schichten, Kommunikation und barrios gesammelt. Eine Bitte an die Abteilungen lautet, dass jede mindestens eine <strong>Kontaktperson</strong> hat, die Nachrichten zuverlässig liest. Die Teams haben auch darum gebeten, Personen in Schichten kontaktieren zu können; deshalb wird erwogen, für Personen mit Schichten eine Telefonnummer oder eine andere Kontaktmöglichkeit vorzuschreiben. Mitglieder erhalten eine Nachricht, wenn die Datenschutzrichtlinie aktualisiert wird, was ebenfalls auf der Liste steht. Pablo V regte eine künftige Anbindung an WhatsApp oder Telegram an, um Personen zu erreichen, die seltener per E-Mail erreichbar sind. Ideen sind im Thread zu Humans und IT-Infrastruktur auf Discord willkommen.</p>
+
+                        <h2>5. Sonstiges</h2>
+                        <p><strong>Ellen K</strong> kündigte ab nächstem Jahr einen monatlichen <strong>Kreativitäts-Call der barrios</strong> an, mit thematischen Community-Calls. Wer ein Projekt hat oder etwas teilen möchte, ist eingeladen, es mitzubringen.</p>
+
+                        <h2>Beschlüsse</h2>
+                        <ul>
+                            <li><strong>In diesem Call wurden keine Beschlüsse gefasst.</strong> Die berichteten Ergebnisse zur Organisationsstruktur stammten aus der bereits durchgeführten Konsultation.</li>
+                        </ul>
+
+                        <h2>Aufgaben</h2>
+                        <table class="action-table">
+                            <tr><th>Aufgabe</th><th>Verantwortlich</th></tr>
+                            <tr><td>Die abgestimmte Organisationsstruktur umsetzen</td><td>Arbeitsgruppe Humans</td></tr>
+                            <tr><td>Ein Orientierungsvideo zur Struktur für neue Freiwillige erstellen, möglicherweise auch eine Grafik</td><td>Arbeitsgruppe Organisationsstruktur</td></tr>
+                            <tr><td>Bei Interesse an einer gemeinsamen Leitung des Mediationsteams Anna T auf Discord kontaktieren</td><td>Alle mit Erfahrung oder Ausbildung in Mediation</td></tr>
+                            <tr><td>Ideen zu Schichten, Kommunikation und barrios an den Thread zu Humans und IT-Infrastruktur auf Discord senden</td><td>Alle</td></tr>
+                            <tr><td>An den Generalversammlungen am 16. Dezember abstimmen und andere asociados daran erinnern</td><td>Asociados</td></tr>
+                        </table>
+
+                        <p><em>Protokoll erstellt auf Grundlage des Google-Meet-Transkripts, abgeglichen mit einer zweiten Aufzeichnung des Calls.</em></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="shared-footer" data-prefix=".."></div>
+    <script src="../footer.js"></script>
+
+    <script src="../script.js"></script>
+    <script>
+    document.querySelectorAll('.lang-toggle button').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+            var lang = this.dataset.lang;
+            document.querySelectorAll('.lang-toggle button').forEach(function(b) { b.classList.remove('active'); });
+            this.classList.add('active');
+            document.querySelectorAll('.lang-content').forEach(function(el) { el.classList.remove('active'); });
+            var target = document.querySelector('.lang-content[data-lang="' + lang + '"]');
+            if (target) target.classList.add('active');
+        });
+    });
+    </script>
+</body>
+</html>

@@ -42,7 +42,7 @@
                             '<li><a href="' + prefix + '/working-groups.html">Working Groups</a></li>' +
                             '<li><a class="nav-subitem" href="' + prefix + '/alm-2026.html">ALM 2026</a></li>' +
                             '<li><a class="nav-subitem" href="' + prefix + '/transparency/wg/assets.html">Assets</a></li>' +
-                            '<li><a class="nav-subitem" href="' + prefix + '/transparency/wg/elections.html">Elections</a></li>' +
+                            '<li><a class="nav-subitem" href="' + prefix + '/transparency/wg/elections.html">Elections<span class="nav-badge">Done</span></a></li>' +
                             '<li><a class="nav-subitem" href="' + prefix + '/transparency/wg/event-dates.html">Event Dates 2027</a></li>' +
                             '<li><a class="nav-subitem" href="' + prefix + '/transparency/wg/finance.html">Finance 2027</a></li>' +
                             '<li><a class="nav-subitem" href="' + prefix + '/transparency/wg/governance.html">Governance</a></li>' +

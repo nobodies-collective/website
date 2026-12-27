@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+
+    <title>Community Meeting - December 17, 2026 | Nobodies Collective</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .meeting-page { padding: 8rem 0 4rem; }
+        .meeting-header { margin-bottom: 2rem; }
+        .meeting-header h1 { margin-bottom: 0.5rem; }
+        .meeting-meta { color: var(--color-text-muted); margin-bottom: 1rem; }
+        .meeting-meta span { margin-right: 1.5rem; }
+        .back-link { display: inline-block; margin-bottom: 2rem; color: var(--color-primary); text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+        .meeting-content { max-width: 800px; }
+        .meeting-content h2 { margin-top: 2.5rem; margin-bottom: 1rem; font-size: 1.5rem; }
+        .meeting-content h3 { margin-top: 2rem; margin-bottom: 0.75rem; font-size: 1.2rem; }
+        .meeting-content p { margin-bottom: 1rem; line-height: 1.7; }
+        .meeting-content ul, .meeting-content ol { margin-bottom: 1rem; padding-left: 1.5rem; }
+        .meeting-content li { margin-bottom: 0.5rem; line-height: 1.6; }
+        .attendees { background: var(--color-bg-secondary); padding: 1rem 1.5rem; border-radius: 8px; margin-bottom: 2rem; }
+        .attendees strong { display: block; margin-bottom: 0.5rem; }
+        .resource-links { background: var(--color-bg-secondary); padding: 1.25rem 1.5rem; border-radius: 8px; margin-bottom: 2rem; }
+        .resource-links h3 { margin: 0 0 0.75rem 0; font-size: 1rem; }
+        .resource-links ul { list-style: none; padding: 0; margin: 0; }
+        .resource-links li { margin-bottom: 0.5rem; }
+        .resource-links a { color: var(--color-accent); font-weight: 500; }
+        .resource-links a:hover { text-decoration: underline; }
+        .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin-bottom: 2rem; border-radius: 8px; }
+        .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 8px; }
+        .action-table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+        .action-table th, .action-table td { text-align: left; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--color-border); }
+        .action-table th { font-weight: 600; }
+        .key-points { background: var(--color-bg-alt); border-left: 4px solid var(--color-accent); border-radius: 0 var(--radius) var(--radius) 0; padding: 1.25rem 1.5rem 0.5rem; margin: 1.5rem 0 2rem; }
+        .key-points h2 { margin-top: 0; font-size: 1.25rem; }
+        .key-points li { margin-bottom: 0.65rem; }
+        .lang-toggle { display: flex; justify-content: center; gap: 0.5rem; margin: 0 0 2rem; flex-wrap: wrap; }
+        .lang-toggle button { padding: 0.75rem 1.5rem; font-family: var(--font-body); font-size: 0.875rem; font-weight: 500; border: 1px solid var(--color-border); background: var(--color-bg-alt); color: var(--color-text-muted); border-radius: var(--radius); cursor: pointer; transition: all 0.2s; }
+        .lang-toggle button.active, .lang-toggle button:hover { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+        .lang-content { display: none; }
+        .lang-content.active { display: block; }
+        .lang-note { font-style: italic; color: var(--color-text-muted); margin-bottom: 2rem; padding: 1rem 1.5rem; background: var(--color-bg-alt); border-radius: var(--radius); font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <div id="shared-header" data-prefix=".."></div>
+    <script src="../header.js"></script>
+
+    <main>
+        <section class="meeting-page">
+            <div class="container">
+                <a href="../transparency.html" class="back-link">&larr; Back to Transparency</a>
+
+                <div class="meeting-header">
+                    <h1>Community Meeting &mdash; General Assemblies Results and the Ticket Price Proposal</h1>
+                    <div class="meeting-meta">
+                        <span><strong>Date:</strong> Thursday 17 December 2026 (~14 min, video call)</span>
+                    </div>
+                </div>
+
+                <div class="lang-toggle">
+                    <button class="active" data-lang="en">English</button>
+                    <button data-lang="es">Espa&ntilde;ol</button>
+                    <button data-lang="fr">Fran&ccedil;ais</button>
+                    <button data-lang="it">Italiano</button>
+                    <button data-lang="de">Deutsch</button>
+                </div>
+
+                <div class="lang-content active" data-lang="en">
+                    <div class="lang-note">In the event of any discrepancy between this version and the Spanish version, the Spanish version shall prevail.</div>
+
+                    <div class="attendees">
+                        <strong>With Cupcake (vocal; host), Ellen K (vocal), Pepe C (secretary), Daniela and Katja</strong>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Full Records</h3>
+                        <ul>
+                            <li><a href="2026-12-17-community-transcript.html">Full transcript (English only)</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>A short community call with no set agenda, the day after the two general assemblies of 16 December. Ellen K opened the call and Cupcake hosted it. Cupcake gave an update on the assemblies and on the latest ticket price proposal. Nothing was decided on the call.</p>
+
+                        <div class="key-points">
+                            <h2>Key points &mdash; at a glance</h2>
+                            <ul>
+                                <li><strong>First general assembly:</strong> all motions passed, including the <strong>budget</strong> and the change to board members&rsquo; terms: those elected now serve a <strong>full two-year term</strong> from their election, so board elections are staggered.</li>
+                                <li><strong>Election assembly:</strong> <strong>Pepe C</strong> was elected secretary, and <strong>Ellen K</strong> and <strong>Cupcake</strong> were elected vocales.</li>
+                                <li><strong>Ticket prices:</strong> Peter D has posted the latest proposal in the Finance working group on Discord, with <strong>ticket waves based on the number of tickets sold</strong> rather than on dates. The aim is to start ticket sales in January. Prices have not been decided; everyone is invited to comment.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. General assemblies of 16 December (Cupcake)</h2>
+                        <p><strong>Cupcake</strong> reported on the two general assemblies held the day before. All the motions of the first assembly passed. Under the change to board members&rsquo; terms, those elected that day serve a full two-year term from their election, rather than the remainder of the current two-year period, so the board now has staggered elections. The budget was also passed. In the election assembly that followed, <strong>Pepe C</strong> was elected secretary and <strong>Ellen K</strong> and <strong>Cupcake</strong> were elected vocales. Katja congratulated them.</p>
+
+                        <h2>2. Ticket price proposal (Cupcake)</h2>
+                        <p>Cupcake said ticketing is an urgent item, as the aim is to start ticket sales in January. <strong>Peter D</strong> has posted the most recent ticket price proposal in the Finance working group on Discord. It uses <strong>ticket waves based on the number of tickets sold</strong> rather than on dates. Members are encouraged to read the proposal on Discord and share thoughts, concerns or other ideas. Katja, who is in the Finance working group, said the group&rsquo;s last meeting had been small. No prices or sale dates were decided on the call.</p>
+
+                        <h2>Decisions</h2>
+                        <ul>
+                            <li><strong>No decisions were taken on this call.</strong></li>
+                        </ul>
+
+                        <h2>Action Items</h2>
+                        <table class="action-table">
+                            <tr><th>Action</th><th>Owner</th></tr>
+                            <tr><td>Read the ticket price proposal in the Finance working group on Discord and share comments</td><td>Everyone</td></tr>
+                        </table>
+
+                        <p><em>Minutes prepared from the Google Meet transcript and Gemini notes.</em></p>
+                    </div>
+                </div>
+
+                <div class="lang-content" data-lang="es">
+                    <div class="attendees">
+                        <strong>Con Cupcake (vocal; conducción de la llamada), Ellen K (vocal), Pepe C (secretario), Daniela y Katja</strong>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Registros completos</h3>
+                        <ul>
+                            <li><a href="2026-12-17-community-transcript.html">Transcripción completa (solo en inglés)</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>Una breve llamada comunitaria sin orden del día fijado, al día siguiente de las dos asambleas generales del 16 de diciembre. Ellen K abrió la llamada y Cupcake la condujo. Cupcake informó sobre las asambleas y sobre la última propuesta de precios de las entradas. En la llamada no se decidió nada.</p>
+
+                        <div class="key-points">
+                            <h2>Puntos clave &mdash; de un vistazo</h2>
+                            <ul>
+                                <li><strong>Primera asamblea general:</strong> se aprobaron todas las mociones, incluidos el <strong>presupuesto</strong> y el cambio en los mandatos de los miembros de la junta: quienes resultan elegidos cumplen ahora un <strong>mandato completo de dos años</strong> desde su elección, de modo que las elecciones de la junta son escalonadas.</li>
+                                <li><strong>Asamblea electoral:</strong> <strong>Pepe C</strong> fue elegido secretario, y <strong>Ellen K</strong> y <strong>Cupcake</strong> fueron elegidos vocales.</li>
+                                <li><strong>Precios de las entradas:</strong> Peter D ha publicado la última propuesta en el grupo de trabajo de Finanzas en Discord, con <strong>oleadas de entradas basadas en el número de entradas vendidas</strong> y no en fechas. El objetivo es empezar la venta de entradas en enero. Los precios no se han decidido; se invita a todas las personas a comentar.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Asambleas generales del 16 de diciembre (Cupcake)</h2>
+                        <p><strong>Cupcake</strong> informó sobre las dos asambleas generales celebradas el día anterior. Se aprobaron todas las mociones de la primera asamblea. Con el cambio en los mandatos de los miembros de la junta, quienes resultaron elegidos ese día cumplen un mandato completo de dos años desde su elección, y no el resto del actual periodo de dos años, por lo que la junta tiene ahora elecciones escalonadas. También se aprobó el presupuesto. En la asamblea electoral que siguió, <strong>Pepe C</strong> fue elegido secretario y <strong>Ellen K</strong> y <strong>Cupcake</strong> fueron elegidos vocales. Katja los felicitó.</p>
+
+                        <h2>2. Propuesta de precios de las entradas (Cupcake)</h2>
+                        <p>Cupcake dijo que la venta de entradas es un asunto urgente, ya que el objetivo es empezar a venderlas en enero. <strong>Peter D</strong> ha publicado la propuesta de precios de las entradas más reciente en el grupo de trabajo de Finanzas en Discord. Utiliza <strong>oleadas de entradas basadas en el número de entradas vendidas</strong> y no en fechas. Se anima a los asociados a leer la propuesta en Discord y a compartir opiniones, preocupaciones u otras ideas. Katja, que forma parte del grupo de trabajo de Finanzas, dijo que la última reunión del grupo había sido reducida. En la llamada no se decidieron precios ni fechas de venta.</p>
+
+                        <h2>Decisiones</h2>
+                        <ul>
+                            <li><strong>En esta llamada no se tomó ninguna decisión.</strong></li>
+                        </ul>
+
+                        <h2>Acciones pendientes</h2>
+                        <table class="action-table">
+                            <tr><th>Acción</th><th>Responsable</th></tr>
+                            <tr><td>Leer la propuesta de precios de las entradas en el grupo de trabajo de Finanzas en Discord y compartir comentarios</td><td>Todos</td></tr>
+                        </table>
+
+                        <p><em>Acta preparada a partir de la transcripción de Google Meet y las notas de Gemini.</em></p>
+                    </div>
+                </div>
+
+                <div class="lang-content" data-lang="fr">
+<div class="lang-note">En cas de divergence entre cette version et la version espagnole, la version espagnole pr&eacute;vaut.</div>
+                    <div class="attendees">
+                        <strong>Avec Cupcake (vocal ; animation de l&rsquo;appel), Ellen K (vocal), Pepe C (secrétaire), Daniela et Katja</strong>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Archives complètes</h3>
+                        <ul>
+                            <li><a href="2026-12-17-community-transcript.html">Transcription complète (en anglais uniquement)</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>Un court appel communautaire sans ordre du jour fixé, le lendemain des deux assemblées générales du 16 décembre. Ellen K a ouvert l&rsquo;appel et Cupcake l&rsquo;a animé. Cupcake a fait le point sur les assemblées et sur la dernière proposition de prix des billets. Rien n&rsquo;a été décidé lors de l&rsquo;appel.</p>
+
+                        <div class="key-points">
+                            <h2>Points clés &mdash; en un coup d&rsquo;&oelig;il</h2>
+                            <ul>
+                                <li><strong>Première assemblée générale :</strong> toutes les motions ont été adoptées, y compris le <strong>budget</strong> et la modification des mandats des membres du conseil : les personnes élues accomplissent désormais un <strong>mandat complet de deux ans</strong> à compter de leur élection, de sorte que les élections du conseil sont échelonnées.</li>
+                                <li><strong>Assemblée électorale :</strong> <strong>Pepe C</strong> a été élu secrétaire, et <strong>Ellen K</strong> et <strong>Cupcake</strong> ont été élus vocales.</li>
+                                <li><strong>Prix des billets :</strong> Peter D a publié la dernière proposition dans le groupe de travail Finances sur Discord, avec des <strong>vagues de billets fondées sur le nombre de billets vendus</strong> plutôt que sur des dates. L&rsquo;objectif est de commencer la vente des billets en janvier. Les prix n&rsquo;ont pas été décidés ; chacun est invité à commenter.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Assemblées générales du 16 décembre (Cupcake)</h2>
+                        <p><strong>Cupcake</strong> a rendu compte des deux assemblées générales tenues la veille. Toutes les motions de la première assemblée ont été adoptées. Avec la modification des mandats des membres du conseil, les personnes élues ce jour-là accomplissent un mandat complet de deux ans à compter de leur élection, et non le reste de la période de deux ans en cours, de sorte que le conseil a désormais des élections échelonnées. Le budget a également été adopté. Lors de l&rsquo;assemblée électorale qui a suivi, <strong>Pepe C</strong> a été élu secrétaire et <strong>Ellen K</strong> et <strong>Cupcake</strong> ont été élus vocales. Katja les a félicités.</p>
+
+                        <h2>2. Proposition de prix des billets (Cupcake)</h2>
+                        <p>Cupcake a dit que la billetterie est un point urgent, car l&rsquo;objectif est de commencer la vente des billets en janvier. <strong>Peter D</strong> a publié la proposition de prix des billets la plus récente dans le groupe de travail Finances sur Discord. Elle repose sur des <strong>vagues de billets fondées sur le nombre de billets vendus</strong> plutôt que sur des dates. Les membres sont encouragés à lire la proposition sur Discord et à partager leurs réflexions, leurs préoccupations ou d&rsquo;autres idées. Katja, qui fait partie du groupe de travail Finances, a dit que la dernière réunion du groupe avait été peu nombreuse. Aucun prix ni aucune date de vente n&rsquo;a été décidé lors de l&rsquo;appel.</p>
+
+                        <h2>Décisions</h2>
+                        <ul>
+                            <li><strong>Aucune décision n&rsquo;a été prise lors de cet appel.</strong></li>
+                        </ul>
+
+                        <h2>Actions à mener</h2>
+                        <table class="action-table">
+                            <tr><th>Action</th><th>Responsable</th></tr>
+                            <tr><td>Lire la proposition de prix des billets dans le groupe de travail Finances sur Discord et partager des commentaires</td><td>Tous</td></tr>
+                        </table>
+
+                        <p><em>Compte rendu établi à partir de la transcription Google Meet et des notes Gemini.</em></p>
+                    </div>
+                </div>
+
+                <div class="lang-content" data-lang="it">
+<div class="lang-note">In caso di discrepanze tra questa versione e la versione spagnola, prevarr&agrave; la versione spagnola.</div>
+                    <div class="attendees">
+                        <strong>Con Cupcake (vocal; conduzione della chiamata), Ellen K (vocal), Pepe C (segretario), Daniela e Katja</strong>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Documentazione completa</h3>
+                        <ul>
+                            <li><a href="2026-12-17-community-transcript.html">Trascrizione completa (solo in inglese)</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>Una breve chiamata della comunità senza ordine del giorno prestabilito, il giorno dopo le due assemblee generali del 16 dicembre. Ellen K ha aperto la chiamata e Cupcake l&rsquo;ha condotta. Cupcake ha fatto il punto sulle assemblee e sull&rsquo;ultima proposta sui prezzi dei biglietti. Nella chiamata non è stato deciso nulla.</p>
+
+                        <div class="key-points">
+                            <h2>Punti chiave &mdash; in sintesi</h2>
+                            <ul>
+                                <li><strong>Prima assemblea generale:</strong> tutte le mozioni sono state approvate, compresi il <strong>bilancio preventivo</strong> e la modifica dei mandati dei membri del consiglio: chi viene eletto ora resta in carica per un <strong>mandato completo di due anni</strong> dalla propria elezione, quindi le elezioni del consiglio sono scaglionate.</li>
+                                <li><strong>Assemblea elettorale:</strong> <strong>Pepe C</strong> è stato eletto segretario, ed <strong>Ellen K</strong> e <strong>Cupcake</strong> sono stati eletti vocales.</li>
+                                <li><strong>Prezzi dei biglietti:</strong> Peter D ha pubblicato l&rsquo;ultima proposta nel gruppo di lavoro Finanze su Discord, con <strong>ondate di biglietti basate sul numero di biglietti venduti</strong> anziché sulle date. L&rsquo;obiettivo è iniziare la vendita dei biglietti a gennaio. I prezzi non sono stati decisi; tutti sono invitati a commentare.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Assemblee generali del 16 dicembre (Cupcake)</h2>
+                        <p><strong>Cupcake</strong> ha riferito sulle due assemblee generali tenute il giorno prima. Tutte le mozioni della prima assemblea sono state approvate. Con la modifica dei mandati dei membri del consiglio, chi è stato eletto quel giorno resta in carica per un mandato completo di due anni dalla propria elezione, anziché per il resto dell&rsquo;attuale periodo di due anni, quindi il consiglio ha ora elezioni scaglionate. È stato approvato anche il bilancio preventivo. Nell&rsquo;assemblea elettorale che è seguita, <strong>Pepe C</strong> è stato eletto segretario ed <strong>Ellen K</strong> e <strong>Cupcake</strong> sono stati eletti vocales. Katja si è congratulata con loro.</p>
+
+                        <h2>2. Proposta sui prezzi dei biglietti (Cupcake)</h2>
+                        <p>Cupcake ha detto che la biglietteria è un punto urgente, poiché l&rsquo;obiettivo è iniziare la vendita dei biglietti a gennaio. <strong>Peter D</strong> ha pubblicato la proposta più recente sui prezzi dei biglietti nel gruppo di lavoro Finanze su Discord. Prevede <strong>ondate di biglietti basate sul numero di biglietti venduti</strong> anziché sulle date. Gli asociados sono invitati a leggere la proposta su Discord e a condividere pensieri, preoccupazioni o altre idee. Katja, che fa parte del gruppo di lavoro Finanze, ha detto che l&rsquo;ultima riunione del gruppo era stata poco numerosa. Nella chiamata non sono stati decisi prezzi né date di vendita.</p>
+
+                        <h2>Decisioni</h2>
+                        <ul>
+                            <li><strong>In questa chiamata non è stata presa alcuna decisione.</strong></li>
+                        </ul>
+
+                        <h2>Azioni da intraprendere</h2>
+                        <table class="action-table">
+                            <tr><th>Azione</th><th>Responsabile</th></tr>
+                            <tr><td>Leggere la proposta sui prezzi dei biglietti nel gruppo di lavoro Finanze su Discord e condividere commenti</td><td>Tutti</td></tr>
+                        </table>
+
+                        <p><em>Verbale redatto a partire dalla trascrizione di Google Meet e dalle note di Gemini.</em></p>
+                    </div>
+                </div>
+
+                <div class="lang-content" data-lang="de">
+<div class="lang-note">Bei Diskrepanzen zwischen dieser Version und der spanischen Version hat die spanische Version Vorrang.</div>
+                    <div class="attendees">
+                        <strong>Mit Cupcake (vocal; Moderation), Ellen K (vocal), Pepe C (Schriftführer), Daniela und Katja</strong>
+                    </div>
+
+                    <div class="resource-links">
+                        <h3>Vollständige Unterlagen</h3>
+                        <ul>
+                            <li><a href="2026-12-17-community-transcript.html">Vollständiges Transkript (nur auf Englisch)</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="meeting-content">
+                        <p>Ein kurzer Community-Call ohne feste Tagesordnung, am Tag nach den beiden Generalversammlungen vom 16. Dezember. Ellen K eröffnete den Call, und Cupcake moderierte ihn. Cupcake berichtete über die Versammlungen und über den neuesten Vorschlag zu den Ticketpreisen. In dem Call wurde nichts beschlossen.</p>
+
+                        <div class="key-points">
+                            <h2>Kernpunkte &mdash; auf einen Blick</h2>
+                            <ul>
+                                <li><strong>Erste Generalversammlung:</strong> Alle Anträge wurden angenommen, darunter das <strong>Budget</strong> und die Änderung der Amtszeiten der Vorstandsmitglieder: Wer gewählt wird, amtiert nun eine <strong>volle zweijährige Amtszeit</strong> ab der Wahl, sodass die Vorstandswahlen gestaffelt sind.</li>
+                                <li><strong>Wahlversammlung:</strong> <strong>Pepe C</strong> wurde zum Schriftführer gewählt, und <strong>Ellen K</strong> und <strong>Cupcake</strong> wurden zu vocales gewählt.</li>
+                                <li><strong>Ticketpreise:</strong> Peter D hat den neuesten Vorschlag in der Arbeitsgruppe Finanzen auf Discord veröffentlicht, mit <strong>Ticketwellen, die sich nach der Zahl der verkauften Tickets richten</strong> statt nach Daten. Ziel ist es, den Ticketverkauf im Januar zu beginnen. Die Preise sind nicht beschlossen; alle sind eingeladen, Kommentare abzugeben.</li>
+                            </ul>
+                        </div>
+
+                        <h2>1. Generalversammlungen vom 16. Dezember (Cupcake)</h2>
+                        <p><strong>Cupcake</strong> berichtete über die beiden Generalversammlungen vom Vortag. Alle Anträge der ersten Versammlung wurden angenommen. Mit der Änderung der Amtszeiten der Vorstandsmitglieder amtieren die an diesem Tag Gewählten eine volle zweijährige Amtszeit ab ihrer Wahl, und nicht für den Rest des laufenden Zwei-Jahres-Zeitraums, sodass der Vorstand nun gestaffelte Wahlen hat. Auch das Budget wurde angenommen. In der anschließenden Wahlversammlung wurde <strong>Pepe C</strong> zum Schriftführer gewählt, und <strong>Ellen K</strong> und <strong>Cupcake</strong> wurden zu vocales gewählt. Katja gratulierte ihnen.</p>
+
+                        <h2>2. Vorschlag zu den Ticketpreisen (Cupcake)</h2>
+                        <p>Cupcake sagte, das Ticketing sei ein dringendes Thema, da das Ziel sei, den Ticketverkauf im Januar zu beginnen. <strong>Peter D</strong> hat den jüngsten Vorschlag zu den Ticketpreisen in der Arbeitsgruppe Finanzen auf Discord veröffentlicht. Er sieht <strong>Ticketwellen vor, die sich nach der Zahl der verkauften Tickets richten</strong> statt nach Daten. Die Mitglieder werden ermutigt, den Vorschlag auf Discord zu lesen und Gedanken, Bedenken oder andere Ideen mitzuteilen. Katja, die in der Arbeitsgruppe Finanzen ist, sagte, das letzte Treffen der Gruppe sei klein gewesen. In dem Call wurden weder Preise noch Verkaufsdaten beschlossen.</p>
+
+                        <h2>Beschlüsse</h2>
+                        <ul>
+                            <li><strong>In diesem Call wurden keine Beschlüsse gefasst.</strong></li>
+                        </ul>
+
+                        <h2>Aufgaben</h2>
+                        <table class="action-table">
+                            <tr><th>Aufgabe</th><th>Verantwortlich</th></tr>
+                            <tr><td>Den Vorschlag zu den Ticketpreisen in der Arbeitsgruppe Finanzen auf Discord lesen und Kommentare teilen</td><td>Alle</td></tr>
+                        </table>
+
+                        <p><em>Protokoll erstellt auf Grundlage des Google-Meet-Transkripts und der Gemini-Notizen.</em></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="shared-footer" data-prefix=".."></div>
+    <script src="../footer.js"></script>
+
+    <script src="../script.js"></script>
+    <script>
+    document.querySelectorAll('.lang-toggle button').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+            var lang = this.dataset.lang;
+            document.querySelectorAll('.lang-toggle button').forEach(function(b) { b.classList.remove('active'); });
+            this.classList.add('active');
+            document.querySelectorAll('.lang-content').forEach(function(el) { el.classList.remove('active'); });
+            var target = document.querySelector('.lang-content[data-lang="' + lang + '"]');
+            if (target) target.classList.add('active');
+        });
+    });
+    </script>
+</body>
+</html>
