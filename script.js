@@ -189,6 +189,8 @@
         if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
         var words = ['ELSEWHERE', 'BURN', 'ELSEWHERE BURN', 'BURN ELSEWHERE'];
+        // Easter egg: the other *wheres. Half the flashes use one of these.
+        var wheres = ['EVERYWHERE', 'ANYWHERE', 'SOMEWHERE', 'UNDERWHERE', 'WOLFWHERE', 'BEWHERE', 'KNITWHERE'];
         var blendModes = ['difference', 'exclusion', 'color-dodge', 'hard-light', 'overlay'];
         var glitchColors = ['#fff', '#0ff', '#f0f', '#ff0', '#fff', '#fff'];
         var glitchStyles = ['', 'glitch-aberration', 'glitch-ghost', 'glitch-scan'];
@@ -302,7 +304,8 @@
         var modes = [modeTeleport, modeDrift, modeFlicker];
 
         function flash() {
-            var text = words[Math.floor(Math.random() * words.length)];
+            var pool = Math.random() < 0.5 ? wheres : words;
+            var text = pool[Math.floor(Math.random() * pool.length)];
             var mode = modes[Math.floor(Math.random() * modes.length)];
             mode(text);
 
