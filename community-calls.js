@@ -12,6 +12,8 @@
     var CALL_END = 21 * 60 + 30; // keep today's card up until 21:30 Madrid time
     // One-off labels for specific dates (YYYYMMDD) — everything else is a plain Community Call.
     var SPECIAL = { '20260903': 'Event Dates Call' };
+    // Thursdays with no call (YYYYMMDD).
+    var SKIP = { '20261231': true };
     var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
     // Current date + time in Europe/Madrid, regardless of the visitor's timezone.
@@ -36,6 +38,11 @@
     var html = '';
     for (var i = 0; i < CALL_COUNT; i++) {
         var ymd = '' + d.getUTCFullYear() + pad(d.getUTCMonth() + 1) + pad(d.getUTCDate());
+        if (SKIP[ymd]) {
+            d.setUTCDate(d.getUTCDate() + 7);
+            i--;
+            continue;
+        }
         var label = SPECIAL[ymd] || 'Community Call';
         var calUrl = 'https://calendar.google.com/calendar/render?action=TEMPLATE' +
             '&text=' + encodeURIComponent('Elsewhere ' + label) +
