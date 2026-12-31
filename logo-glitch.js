@@ -1,10 +1,10 @@
-// The "ELSE" in the homepage wordmark glitches. Five versions (logo-glitch.css);
-// a different one is picked at random every 15 to 30 seconds.
+// The "ELSE" in the homepage wordmark glitches now and then: every 15 to 30
+// seconds one of five effects (logo-glitch.css) is picked at random and plays once.
 // Without JS, with reduced motion, or if a frame fails to load, the plain logo stays.
 (function () {
     'use strict';
 
-    var VERSIONS = 5;
+    var EFFECTS = 5;
     var MIN_MS = 15000;
     var MAX_MS = 30000;
     var FRAMES = ['else', 'signal1', 'signal2', 'scan1', 'scan2', 'torn1', 'torn2', 'blank1', 'blank2', 'where'];
@@ -26,18 +26,21 @@
         });
         Promise.all(loads).then(function () {
             logo.replaceWith(box);
-            play(box, 0);
+            wait(box, 0);
         }).catch(function () { /* keep the plain logo */ });
     }
 
-    function play(box, current) {
-        var next = 1 + Math.floor(Math.random() * (current ? VERSIONS - 1 : VERSIONS));
-        if (current && next >= current) next++;
-        box.className = 'logo-glitch lg-v' + next;
+    // Rest on the plain wordmark, play one effect once, rest again.
+    function wait(box, last) {
         setTimeout(function () {
-            // Let the current loop finish, so the change never cuts a frame short.
-            box.addEventListener('animationiteration', function () { play(box, next); }, { once: true });
-        }, MIN_MS + Math.random() * (MAX_MS - MIN_MS - 6000));
+            var next = 1 + Math.floor(Math.random() * (last ? EFFECTS - 1 : EFFECTS));
+            if (last && next >= last) next++; // never the same one twice in a row
+            box.addEventListener('animationend', function () {
+                box.className = 'logo-glitch';
+                wait(box, next);
+            }, { once: true });
+            box.classList.add('lg-v' + next);
+        }, MIN_MS + Math.random() * (MAX_MS - MIN_MS));
     }
 
     if (document.readyState === 'complete') start();
