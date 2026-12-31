@@ -4,6 +4,10 @@
 .logo-glitch img { position: absolute; left: -6.018%; top: -30.457%; width: 112.036%; max-width: none; height: auto; }
 .logo-glitch .lg-frame { opacity: 0; }
 .logo-glitch .lg-else { opacity: 1; }
+/* Same width as .hero-title-img, so nothing jumps when it swaps in. */
+@media (max-width: 768px) {
+    .logo-glitch { width: clamp(220px, 78vw, 460px); }
+}
 @media (prefers-reduced-motion: no-preference) {
     /* 1. Bad signal */
     @keyframes lg1-else { 0.000% { opacity: 1; transform: translateX(0%); } 38.462% { opacity: 0; transform: translateX(0%); } 41.093% { opacity: 0; transform: translateX(0%); } 43.725% { opacity: 0; transform: translateX(0%); } 45.547% { opacity: 1; transform: translateX(0%); } 59.717% { opacity: 0; transform: translateX(0%); } 61.943% { opacity: 1; transform: translateX(0%); } 92.308% { opacity: 0; transform: translateX(0%); } 94.737% { opacity: 0; transform: translateX(0%); } 97.976% { opacity: 0; transform: translateX(0%); } 100% { opacity: 1; transform: none; } }
