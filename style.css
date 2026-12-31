@@ -1289,6 +1289,10 @@ h4 { font-size: 1.15rem; }
     margin-bottom: 1.75rem;
 }
 
+.ticket-waves.ticket-waves-4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+
 .ticket-wave {
     padding: 1.75rem 1.5rem;
     background: rgba(255, 255, 255, 0.05);
@@ -1546,7 +1550,8 @@ h4 { font-size: 1.15rem; }
 }
 
 @media (max-width: 860px) {
-    .ticket-waves {
+    .ticket-waves,
+    .ticket-waves.ticket-waves-4 {
         grid-template-columns: 1fr;
         gap: 1rem;
     }
