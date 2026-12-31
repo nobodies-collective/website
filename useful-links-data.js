@@ -12,6 +12,13 @@ var USEFUL_LINKS_CATEGORIES = [
             },
             {
                 icon: 'ticket',
+                title: '2027 Dates & Tickets',
+                description: '8–13 June 2027, subject to final permits. Ticket sales aim to open on 15 January 2027.',
+                url: 'event-dates-2027.html',
+                accent: '#7BA68C'
+            },
+            {
+                icon: 'ticket',
                 title: '2026 Archive',
                 description: 'The 2026 edition has finished. Ticket sales and applications are closed; explore its historical information.',
                 url: '2026-archive.html',
