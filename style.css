@@ -474,6 +474,36 @@ h4 { font-size: 1.15rem; }
     text-align: center;
 }
 
+.hero-announce-row {
+    margin-bottom: 1.5rem;
+}
+
+.hero-announce {
+    display: inline-block;
+    padding: 0.85rem 1.75rem 0.95rem;
+    font-size: clamp(1.25rem, 3.2vw, 1.75rem);
+    font-weight: 700;
+    line-height: 1.25;
+    color: #2c1a08;
+    background: #ffb52e;
+    border-radius: 6px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+    text-decoration: none;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.hero-announce:hover,
+.hero-announce:focus-visible {
+    color: #2c1a08;
+    background: #ffc65c;
+    transform: translateY(-2px);
+}
+
+.hero-announce-date {
+    font-weight: 900;
+    white-space: nowrap;
+}
+
 .hero-tag {
     display: inline-block;
     padding: 0.5rem 1.1rem;
